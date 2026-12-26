@@ -1,0 +1,2947 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Word Loop @selami_krdnz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* ==========================================================================
+   SADE & ORİJİNAL WORD LOOP TEMALARI (8 MİNİMAL TEMA)
+   ========================================================================== */
+
+/* 1. Word Loop Orijinal Krem (Fotoğraftaki Orijinal Görünüm - Varsayılan) */
+:root, body[data-theme="wordloop_cream"] {
+  --bg: #f6f1e5;
+  --bg-grad: radial-gradient(circle at center, #fdfaf3 0%, #f7f2e6 55%, #efe8d8 100%);
+  --surface: #ffffff;
+  --surface-soft: rgba(15, 23, 42, .04);
+  --surface-hover: rgba(15, 23, 42, .07);
+  --ink: #0f172a;
+  --ink-soft: #475569;
+  --ink-muted: #94a3b8;
+  --ball-active-bg: #0f172a;
+  --ball-active-fg: #ffffff;
+  --ring: rgba(15, 23, 42, .18);
+  --border: rgba(15, 23, 42, .10);
+  --input-border: #cbd5e1;
+  --input-focus: #10b981;
+  --btn-dark-bg: #475569;
+  --btn-dark-fg: #ffffff;
+  --green: #10b981;
+  --green-text: #059669;
+  --red: #ef4444;
+  --amber: #eab308;
+  --track: rgba(15, 23, 42, .10);
+  --shadow: 0 8px 28px rgba(15, 23, 42, .06);
+}
+
+/* 2. Saf Beyaz Minimal */
+body[data-theme="pure_white"] {
+  --bg: #f8fafc;
+  --bg-grad: radial-gradient(circle at center, #ffffff 0%, #f8fafc 65%, #f1f5f9 100%);
+  --surface: #ffffff;
+  --surface-soft: rgba(15, 23, 42, .035);
+  --surface-hover: rgba(15, 23, 42, .065);
+  --ink: #0f172a;
+  --ink-soft: #475569;
+  --ink-muted: #94a3b8;
+  --ball-active-bg: #0f172a;
+  --ball-active-fg: #ffffff;
+  --ring: rgba(15, 23, 42, .16);
+  --border: rgba(15, 23, 42, .09);
+  --input-border: #cbd5e1;
+  --input-focus: #10b981;
+  --btn-dark-bg: #334155;
+  --btn-dark-fg: #ffffff;
+  --green: #10b981;
+  --green-text: #059669;
+  --red: #e11d48;
+  --amber: #d97706;
+  --track: rgba(15, 23, 42, .08);
+  --shadow: 0 8px 26px rgba(15, 23, 42, .05);
+}
+
+/* 3. Word Loop Gece (Sade Koyu Slate) */
+body[data-theme="wordloop_dark"] {
+  --bg: #0f172a;
+  --bg-grad: radial-gradient(circle at center, #162038 0%, #0f172a 60%, #090e1a 100%);
+  --surface: #1e293b;
+  --surface-soft: rgba(255, 255, 255, .05);
+  --surface-hover: rgba(255, 255, 255, .09);
+  --ink: #f8fafc;
+  --ink-soft: #94a3b8;
+  --ink-muted: #64748b;
+  --ball-active-bg: #f8fafc;
+  --ball-active-fg: #0f172a;
+  --ring: rgba(248, 250, 252, .20);
+  --border: rgba(248, 250, 252, .09);
+  --input-border: rgba(248, 250, 252, .18);
+  --input-focus: #10b981;
+  --btn-dark-bg: #334155;
+  --btn-dark-fg: #f8fafc;
+  --green: #10b981;
+  --green-text: #34d399;
+  --red: #fb7185;
+  --amber: #fbbf24;
+  --track: rgba(255, 255, 255, .10);
+  --shadow: 0 12px 32px rgba(0, 0, 0, .28);
+}
+
+/* 4. SeKa Sade Lacivert */
+body[data-theme="seka_minimal"] {
+  --bg: #111633;
+  --bg-grad: radial-gradient(circle at center, #19214a 0%, #111633 65%, #0c1026 100%);
+  --surface: #1b2348;
+  --surface-soft: rgba(255, 255, 255, .055);
+  --surface-hover: rgba(255, 255, 255, .10);
+  --ink: #f7f8ff;
+  --ink-soft: #a5b4fc;
+  --ink-muted: #6e7ca8;
+  --ball-active-bg: #ffd34e;
+  --ball-active-fg: #111633;
+  --ring: rgba(255, 255, 255, .20);
+  --border: rgba(255, 255, 255, .10);
+  --input-border: rgba(255, 255, 255, .20);
+  --input-focus: #ffd34e;
+  --btn-dark-bg: #303c70;
+  --btn-dark-fg: #ffffff;
+  --green: #34d399;
+  --green-text: #34d399;
+  --red: #ff647c;
+  --amber: #ffd34e;
+  --track: rgba(255, 255, 255, .10);
+  --shadow: 0 12px 32px rgba(5, 8, 24, .32);
+}
+
+/* 5. Adaçayı Minimal (Yumuşak Yeşil Kağıt) */
+body[data-theme="sage"] {
+  --bg: #edf4f0;
+  --bg-grad: radial-gradient(circle at center, #f6fbf8 0%, #edf4f0 60%, #e2ece6 100%);
+  --surface: #ffffff;
+  --surface-soft: rgba(20, 51, 38, .045);
+  --surface-hover: rgba(20, 51, 38, .08);
+  --ink: #132a20;
+  --ink-soft: #3f6254;
+  --ink-muted: #7c9c8e;
+  --ball-active-bg: #132a20;
+  --ball-active-fg: #ffffff;
+  --ring: rgba(19, 42, 32, .18);
+  --border: rgba(19, 42, 32, .10);
+  --input-border: #bfd2c8;
+  --input-focus: #059669;
+  --btn-dark-bg: #2d4f40;
+  --btn-dark-fg: #ffffff;
+  --green: #10b981;
+  --green-text: #059669;
+  --red: #e11d48;
+  --amber: #d97706;
+  --track: rgba(19, 42, 32, .10);
+  --shadow: 0 8px 26px rgba(19, 42, 32, .06);
+}
+
+/* 6. Kumtaşı Latte (Sıcak Toprak) */
+body[data-theme="latte"] {
+  --bg: #f1ebe2;
+  --bg-grad: radial-gradient(circle at center, #faf6f0 0%, #f1ebe2 60%, #e7dfd3 100%);
+  --surface: #fffdfa;
+  --surface-soft: rgba(41, 32, 24, .045);
+  --surface-hover: rgba(41, 32, 24, .08);
+  --ink: #292018;
+  --ink-soft: #665647;
+  --ink-muted: #9c8c7c;
+  --ball-active-bg: #292018;
+  --ball-active-fg: #fffdfa;
+  --ring: rgba(41, 32, 24, .18);
+  --border: rgba(41, 32, 24, .10);
+  --input-border: #d4c8b8;
+  --input-focus: #d97706;
+  --btn-dark-bg: #574739;
+  --btn-dark-fg: #ffffff;
+  --green: #10b981;
+  --green-text: #059669;
+  --red: #dc2626;
+  --amber: #d97706;
+  --track: rgba(41, 32, 24, .10);
+  --shadow: 0 8px 26px rgba(41, 32, 24, .06);
+}
+
+/* 7. OLED Siyah Minimal */
+body[data-theme="oled"] {
+  --bg: #09090b;
+  --bg-grad: #09090b;
+  --surface: #141418;
+  --surface-soft: rgba(255, 255, 255, .05);
+  --surface-hover: rgba(255, 255, 255, .09);
+  --ink: #fafafa;
+  --ink-soft: #a1a1aa;
+  --ink-muted: #52525b;
+  --ball-active-bg: #fafafa;
+  --ball-active-fg: #09090b;
+  --ring: rgba(250, 250, 250, .20);
+  --border: rgba(250, 250, 250, .10);
+  --input-border: rgba(250, 250, 250, .18);
+  --input-focus: #22c55e;
+  --btn-dark-bg: #27272a;
+  --btn-dark-fg: #fafafa;
+  --green: #22c55e;
+  --green-text: #4ade80;
+  --red: #f43f5e;
+  --amber: #eab308;
+  --track: rgba(255, 255, 255, .10);
+  --shadow: 0 12px 32px rgba(0, 0, 0, .45);
+}
+
+/* 8. OBS Şeffaf Sade (Kamera Üstü) */
+body[data-theme="obs_clean"] {
+  --bg: transparent;
+  --bg-grad: none;
+  --surface: rgba(15, 23, 42, .82);
+  --surface-soft: rgba(15, 23, 42, .62);
+  --surface-hover: rgba(15, 23, 42, .78);
+  --ink: #ffffff;
+  --ink-soft: #cbd5e1;
+  --ink-muted: #94a3b8;
+  --ball-active-bg: #ffffff;
+  --ball-active-fg: #0f172a;
+  --ring: rgba(255, 255, 255, .32);
+  --border: rgba(255, 255, 255, .18);
+  --input-border: rgba(255, 255, 255, .28);
+  --input-focus: #34d399;
+  --btn-dark-bg: #334155;
+  --btn-dark-fg: #ffffff;
+  --green: #10b981;
+  --green-text: #34d399;
+  --red: #fb7185;
+  --amber: #fbbf24;
+  --track: rgba(255, 255, 255, .18);
+  --shadow: 0 8px 28px rgba(0, 0, 0, .35);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  background-image: var(--bg-grad);
+  background-attachment: fixed;
+  overflow-x: hidden;
+  overflow-y: auto;
+  transition: background .25s ease, color .2s ease;
+}
+button, input, select, textarea { font: inherit; color: inherit; }
+.mono { font-family: "Space Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+.hidden { display: none !important; }
+
+/* ==========================================================================
+   ÜST EKRAN (100vh): SADECE SOLDA LİDER TABLOSU + ORTADA TEMİZ WORD LOOP
+   ========================================================================== */
+#gameScreen {
+  height: 100vh;
+  min-height: 620px;
+  width: 100%;
+  max-width: 1680px;
+  margin: 0 auto;
+  padding: 16px 22px;
+  display: grid;
+  grid-template-columns: 275px minmax(0, 1fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+body.hide-left-lb #gameScreen {
+  grid-template-columns: minmax(0, 1fr);
+}
+body.hide-left-lb #leftLeaderAside {
+  display: none;
+}
+
+/* Sol Liderlik Tablosu (Sade, Kalıcı) */
+.left-leader {
+  height: 100%;
+  min-height: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  padding: 16px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.leader-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4px 10px;
+  border-bottom: 1px solid var(--border);
+}
+.leader-head h2 {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: .4px;
+  text-transform: uppercase;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.leader-count {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ink-soft);
+  background: var(--surface-soft);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+.leader-list {
+  list-style: none;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding-right: 3px;
+  scrollbar-width: thin;
+}
+.leader-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 11px;
+  background: var(--surface-soft);
+  font-size: 12.5px;
+  font-weight: 700;
+}
+.leader-list li.top-1 { background: rgba(16, 185, 129, .12); border: 1px solid rgba(16, 185, 129, .28); }
+.l-left { display: flex; align-items: center; gap: 8px; min-width: 0; flex: 1; }
+.l-rank {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 11px;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+.l-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.l-pts { font-weight: 800; color: var(--green-text); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.leader-foot-note {
+  font-size: 10.5px;
+  color: var(--ink-muted);
+  text-align: center;
+  padding-top: 6px;
+  border-top: 1px solid var(--border);
+}
+
+/* Sağ / Orta Temiz Word Loop Sahnesi (Fotoğraftaki Gibi Minimal!) */
+.clean-stage {
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 12px 6px;
+  position: relative;
+}
+
+/* Üst Minimal Bar */
+.clean-topbar {
+  width: 100%;
+  max-width: 920px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-shrink: 0;
+}
+.topbar-left, .topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.mini-pill {
+  height: 32px;
+  padding: 0 11px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  color: var(--ink-soft);
+  font-size: 11.5px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: background .18s;
+  white-space: nowrap;
+}
+.mini-pill:hover { background: var(--surface-hover); color: var(--ink); }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--amber); display: inline-block; }
+.dot.online { background: var(--green); box-shadow: 0 0 8px var(--green); }
+.dot.offline { background: var(--red); }
+
+.clean-brand {
+  font-family: "Space Mono", monospace;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -.3px;
+  text-align: center;
+  white-space: nowrap;
+}
+.clean-brand span {
+  font-size: 13px;
+  font-weight: 700;
+  opacity: .68;
+  margin-left: 4px;
+}
+
+.circle-icon-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 0;
+  background: var(--surface-soft);
+  color: var(--ink);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background .18s, transform .15s;
+}
+.circle-icon-btn:hover { background: var(--surface-hover); transform: scale(1.05); }
+.circle-icon-btn.active { background: var(--ball-active-bg); color: var(--ball-active-fg); }
+
+/* Üst Harf Çemberleri + Saat + Yeşil Çubuk (Birebir Orijinal Word Loop) */
+.loop-header-stack {
+  width: 100%;
+  max-width: 760px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+.carousel-viewport {
+  width: 100%;
+  height: 92px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  mask-image: linear-gradient(90deg, transparent 0%, #000 14%, #000 86%, transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 14%, #000 86%, transparent 100%);
+}
+.carousel-track {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  transition: transform .32s cubic-bezier(.22, 1, .36, 1);
+  will-change: transform;
+}
+.carousel-ball {
+  width: 64px;
+  height: 64px;
+  flex: 0 0 64px;
+  border-radius: 50%;
+  border: 2px solid var(--ring);
+  background: transparent;
+  color: var(--ink-soft);
+  font-family: "Space Mono", monospace;
+  font-size: 23px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+  transition: transform .26s ease, background .22s ease, color .22s ease, border-color .22s ease, box-shadow .22s ease;
+}
+.carousel-ball.active {
+  transform: scale(1.24);
+  background: var(--ball-active-bg);
+  border-color: var(--ball-active-bg);
+  color: var(--ball-active-fg);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, .16);
+}
+.carousel-ball.correct {
+  background: var(--green);
+  border-color: var(--green);
+  color: #ffffff;
+}
+.carousel-ball.wrong {
+  background: var(--red);
+  border-color: var(--red);
+  color: #ffffff;
+}
+.carousel-ball.pass {
+  background: var(--amber);
+  border-color: var(--amber);
+  color: #ffffff;
+}
+
+.timer-stack {
+  width: 100%;
+  max-width: 430px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+}
+.timer-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: "Space Mono", monospace;
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.timer-row.paused-solve { color: var(--amber); }
+.timer-row.danger { color: var(--red); }
+.progress-track {
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--track);
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  width: 100%;
+  border-radius: 999px;
+  background: var(--green);
+  transition: width .35s linear, background .25s ease;
+}
+.progress-fill.warn { background: var(--amber); }
+.progress-fill.danger { background: var(--red); }
+
+.like-goal-micro {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+.like-bar { width: 90px; height: 5px; border-radius: 999px; background: var(--track); overflow: hidden; }
+.like-bar i { display: block; height: 100%; width: 0%; background: #f43f5e; transition: width .35s; }
+
+/* Orta Soru Alanı (Sıfır Çakışma, Bol Boşluklu, Ferah) */
+.center-question-zone {
+  flex: 1;
+  width: 100%;
+  max-width: 820px;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 12px 16px;
+  text-align: center;
+}
+.question-meta {
+  font-family: "Space Mono", monospace;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+.clue-text {
+  font-family: "Space Mono", "Inter", sans-serif;
+  font-size: clamp(22px, 2.55vw, 35px);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--ink);
+  max-width: 760px;
+  text-wrap: balance;
+  letter-spacing: -.4px;
+}
+
+/* Harf İpucu Kutuları (Yalnızca İpucu Açılınca veya Ayarlardan İstenirse Görünür) */
+.hint-slots {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.slot {
+  width: 34px;
+  height: 40px;
+  border-radius: 8px;
+  border: 1.5px solid var(--ring);
+  background: var(--surface);
+  display: grid;
+  place-items: center;
+  font-family: "Space Mono", monospace;
+  font-size: 18px;
+  font-weight: 700;
+  color: transparent;
+}
+.slot.space { width: 14px; border: 0; background: transparent; }
+.slot.revealed {
+  color: var(--ink);
+  border-color: var(--green);
+}
+
+/* İlk Bilen Çıktığında 10 Saniye Sayaç Çubuğu (Sade & Şık) */
+.solve-pill-box {
+  width: min(520px, 100%);
+  padding: 11px 16px;
+  border-radius: 14px;
+  background: var(--surface);
+  border: 1.5px solid var(--green);
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.solve-pill-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: 800;
+}
+.solve-pill-count { color: var(--green-text); font-size: 15px; }
+.solve-pill-timer { font-family: "Space Mono", monospace; font-size: 13.5px; color: var(--ink); }
+.solve-pill-sub { font-size: 11.5px; color: var(--ink-soft); font-weight: 600; }
+
+/* 10 Saniye Bitince Açılan Temiz Sonuç Kartı (Sorunun Yerinde Açılır, Asla Üst Üste Binmez!) */
+.clean-reveal-card {
+  width: min(640px, 100%);
+  padding: 18px 20px;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 2px solid var(--green);
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+  animation: fadePop .25s ease-out;
+}
+@keyframes fadePop { from { opacity: 0; transform: translateY(6px) scale(.98); } to { opacity: 1; transform: none; } }
+.clean-reveal-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+.clean-reveal-word {
+  font-family: "Space Mono", monospace;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--green-text);
+}
+.clean-reveal-total { font-size: 12px; font-weight: 700; color: var(--ink-soft); }
+.clean-reveal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+.clean-winner-chip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 9px;
+  background: var(--surface-soft);
+  font-size: 12px;
+  font-weight: 700;
+}
+.clean-winner-chip.first {
+  background: rgba(16, 185, 129, .13);
+  border: 1px solid rgba(16, 185, 129, .35);
+}
+.cw-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cw-pts { color: var(--green-text); font-weight: 800; white-space: nowrap; }
+.clean-reveal-more { font-size: 11.5px; color: var(--ink-soft); font-weight: 700; text-align: center; padding-top: 2px; }
+
+/* Alt Cevap Kutusu ve Doğru/Yanlış/Pas Satırı (Birebir Fotoğraftaki Gibi!) */
+.bottom-dock {
+  width: 100%;
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  padding-bottom: 4px;
+}
+.quizei-input-box {
+  width: 100%;
+  height: 60px;
+  padding: 0 8px 0 10px;
+  border-radius: 14px;
+  background: var(--surface);
+  border: 2px solid var(--input-border);
+  box-shadow: var(--shadow);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: border-color .2s;
+}
+.quizei-input-box:focus-within {
+  border-color: var(--input-focus);
+}
+.dock-left-btn {
+  height: 40px;
+  padding: 0 12px;
+  border-radius: 9px;
+  border: 0;
+  background: var(--green);
+  color: #ffffff;
+  font-family: "Space Mono", monospace;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity .15s;
+}
+.dock-left-btn.icon-only {
+  width: 38px;
+  padding: 0;
+  background: transparent;
+  color: var(--ink-soft);
+  font-size: 17px;
+}
+.dock-left-btn.icon-only:hover { background: var(--surface-soft); color: var(--ink); }
+
+.quizei-input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: 0;
+  outline: none;
+  background: transparent;
+  font-family: "Space Mono", monospace;
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.quizei-input::placeholder { color: var(--ink-muted); font-weight: 700; }
+
+.dock-action-btn {
+  height: 40px;
+  padding: 0 14px;
+  border-radius: 9px;
+  border: 0;
+  background: var(--btn-dark-bg);
+  color: var(--btn-dark-fg);
+  font-family: "Space Mono", monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: filter .15s, background .2s;
+}
+.dock-action-btn:hover { filter: brightness(1.08); }
+.dock-action-btn.send-mode { background: var(--green); color: #ffffff; }
+
+.quizei-counters {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  font-family: "Space Mono", monospace;
+  font-size: 14.5px;
+  font-weight: 700;
+}
+.qc-correct { color: var(--green-text); }
+.qc-wrong { color: var(--red); }
+.qc-pass { color: var(--amber); }
+
+.micro-toast {
+  min-height: 18px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-soft);
+  text-align: center;
+}
+
+/* ==========================================================================
+   SAYFANIN AŞAĞISI: YAYINCI AYARLAR VE BAĞLANTI MERKEZİ (OYUN EKRANINDA GÖRÜNMEZ)
+   ========================================================================== */
+#settingsSection {
+  max-width: 1680px;
+  margin: 0 auto;
+  padding: 28px 22px 60px;
+  border-top: 1px dashed var(--border);
+}
+.settings-topbar {
+  position: sticky;
+  top: 10px;
+  z-index: 25;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 12px 18px;
+  margin-bottom: 20px;
+  border-radius: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+.settings-topbar h2 { font-size: 15px; font-weight: 800; }
+.back-top-btn {
+  height: 38px;
+  padding: 0 16px;
+  border-radius: 10px;
+  border: 0;
+  background: var(--ball-active-bg);
+  color: var(--ball-active-fg);
+  font-size: 12.5px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.settings-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+.s-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.s-card h3 {
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .6px;
+  color: var(--ink);
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+.field { display: flex; flex-direction: column; gap: 5px; }
+.field label { font-size: 11px; font-weight: 800; color: var(--ink-soft); text-transform: uppercase; letter-spacing: .4px; }
+.s-input {
+  width: 100%;
+  min-height: 38px;
+  padding: 8px 11px;
+  border-radius: 10px;
+  border: 1px solid var(--input-border);
+  background: var(--surface-soft);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+  outline: none;
+}
+.s-input:focus { border-color: var(--input-focus); }
+.s-help { font-size: 11.5px; line-height: 1.45; color: var(--ink-soft); }
+.check-line { display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 600; color: var(--ink); cursor: pointer; }
+.check-line input { width: 16px; height: 16px; accent-color: var(--green); cursor: pointer; }
+
+.btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.s-btn {
+  height: 38px;
+  padding: 0 13px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background .15s;
+}
+.s-btn:hover { background: var(--surface-hover); }
+.s-btn.primary { background: var(--green); color: #ffffff; border-color: transparent; }
+.s-btn.dark { background: var(--ball-active-bg); color: var(--ball-active-fg); border-color: transparent; }
+.s-btn.danger { background: rgba(239, 68, 68, .12); color: var(--red); border-color: rgba(239, 68, 68, .28); }
+.s-btn.active-mode { background: var(--ball-active-bg); color: var(--ball-active-fg); border-color: transparent; }
+
+.secret-answer-box {
+  padding: 12px;
+  border-radius: 12px;
+  background: var(--surface-soft);
+  border: 1px dashed var(--ring);
+  text-align: center;
+  font-family: "Space Mono", monospace;
+  font-size: 20px;
+  font-weight: 700;
+}
+.secret-answer-box.blurred span.ans-val { filter: blur(7px); cursor: pointer; }
+.secret-answer-box.blurred:hover span.ans-val { filter: none; }
+
+.conn-stats-mini {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  text-align: center;
+}
+.conn-stats-mini div {
+  padding: 8px 4px;
+  border-radius: 10px;
+  background: var(--surface-soft);
+}
+.conn-stats-mini b { display: block; font-size: 15px; font-weight: 800; }
+.conn-stats-mini span { font-size: 10.5px; color: var(--ink-soft); font-weight: 700; }
+
+.points-table-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.pt-cell {
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.pt-cell small { font-size: 10px; font-weight: 800; color: var(--ink-soft); text-transform: uppercase; }
+.pt-cell input {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  font-family: "Space Mono", monospace;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--green-text);
+  outline: none;
+}
+
+.vip-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.vip-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  font-size: 11.5px;
+  font-weight: 800;
+}
+.vip-chip button { border: 0; background: transparent; cursor: pointer; color: var(--red); font-weight: 900; }
+
+.feed-log {
+  max-height: 180px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 11.5px;
+}
+.feed-log div {
+  padding: 6px 8px;
+  border-radius: 8px;
+  background: var(--surface-soft);
+  color: var(--ink-soft);
+}
+.feed-log div b { color: var(--ink); }
+
+/* Tur Sonu Özet Modalı */
+#fx { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 5000; pointer-events: none; }
+#summaryOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 3600;
+  background: rgba(15, 23, 42, .72);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+}
+.summary-modal {
+  width: min(820px, 100%);
+  max-height: calc(100vh - 36px);
+  overflow-y: auto;
+  padding: 24px;
+  border-radius: 22px;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--border);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .35);
+  text-align: center;
+}
+.summary-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 14px 0; }
+.summary-kpi { padding: 12px; border-radius: 12px; background: var(--surface-soft); }
+.summary-kpi small { display: block; font-size: 10.5px; font-weight: 800; color: var(--ink-soft); }
+.summary-kpi b { font-size: 22px; font-family: "Space Mono", monospace; }
+.word-history-list { display: flex; flex-direction: column; gap: 8px; max-height: 270px; overflow-y: auto; text-align: left; margin-top: 10px; }
+.wh-row { padding: 10px 12px; border-radius: 11px; background: var(--surface-soft); font-size: 12px; line-height: 1.5; }
+
+@media (max-width: 1150px) {
+  .settings-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 860px) {
+  #gameScreen { height: auto; min-height: 100vh; grid-template-columns: 1fr; }
+  .left-leader { order: 2; max-height: 320px; }
+  .clean-stage { order: 1; min-height: 85vh; }
+  .settings-grid { grid-template-columns: 1fr; }
+  .clean-reveal-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body data-theme="wordloop_cream">
+<canvas id="fx"></canvas>
+
+<!-- TUR SONU ÖZET VE TÜM BİLENLER MODALI -->
+<div id="summaryOverlay" class="hidden">
+  <div class="summary-modal">
+    <div style="font-size:40px" id="summaryIcon">🏆</div>
+    <h2 id="summaryTitle" style="font-size:22px;font-weight:900;margin-top:4px">TUR TAMAMLANDI</h2>
+    <p id="summarySub" style="font-size:12.5px;color:var(--ink-soft);margin-top:3px;font-weight:600">26 soruluk Word Loop turu bitti (Genel Liderlik Tablosu korunur)</p>
+
+    <div class="summary-kpis">
+      <div class="summary-kpi"><small>DOĞRU</small><b id="sumCorrect" class="qc-correct">0</b></div>
+      <div class="summary-kpi"><small>YANLIŞ</small><b id="sumWrong" class="qc-wrong">0</b></div>
+      <div class="summary-kpi"><small>PAS / BOŞ</small><b id="sumPass" class="qc-pass">0</b></div>
+      <div class="summary-kpi"><small>KATILIMCI</small><b id="sumPlayers">0</b></div>
+    </div>
+
+    <div style="text-align:left;margin-top:10px">
+      <div style="font-size:11.5px;font-weight:800;text-transform:uppercase;color:var(--ink-soft)">🏅 Bu Turda En Çok Puan Alanlar</div>
+      <div id="mvpList" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:7px;margin-top:7px"></div>
+    </div>
+
+    <div style="text-align:left;margin-top:14px;border-top:1px solid var(--border);padding-top:12px">
+      <div style="font-size:11.5px;font-weight:800;text-transform:uppercase;color:var(--ink-soft)">📜 Kelimeler ve Bilenler (Puanlarıyla)</div>
+      <div id="wordHistoryList" class="word-history-list"></div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px">
+      <button id="summaryCloseBtn" class="s-btn" type="button">👁 Ekranı Gör</button>
+      <button id="summaryNextBtn" class="s-btn primary" type="button">▶ Yeni Tur Başlat</button>
+    </div>
+  </div>
+</div>
+
+<!-- ==========================================================================
+     1. BÖLÜM: OYUN ESNASINDAKİ TERTEMİZ EKRAN (100vh)
+     Solda sadece kalıcı Liderlik Tablosu, sağda sade orijinal Word Loop!
+     ========================================================================== -->
+<div id="gameScreen">
+  <!-- SOL: SADE KALICI LİDERLİK TABLOSU -->
+  <aside id="leftLeaderAside" class="left-leader">
+    <div class="leader-head">
+      <h2>🏆 Liderlik</h2>
+      <span id="leaderCountBadge" class="leader-count">0 Kişi</span>
+    </div>
+    <ul id="leaderboard" class="leader-list"></ul>
+    <div class="leader-foot-note">Siz sıfırlayana kadar puanlar silinmez</div>
+  </aside>
+
+  <!-- ORTA/SAĞ: ORİJİNAL WORD LOOP MİNİMAL SAHNE -->
+  <section class="clean-stage">
+    <!-- Minimal Üst Bar -->
+    <header class="clean-topbar">
+      <div class="topbar-left">
+        <button id="connPillBtn" class="mini-pill" type="button" title="Bağlantı durumunu ve kaynağını gör (Ayarlara git)">
+          <span id="connDot" class="dot"></span>
+          <span id="connLabel">Bağlanıyor...</span>
+        </button>
+        <button id="quickSwitchSourceBtn" class="mini-pill" type="button" title="İnternet / Otomatik / Yerel TikFinity arasında geçiş yap">⇄ Otomatik</button>
+      </div>
+
+      <h1 class="clean-brand">Word Loop<span>@selami_krdnz</span></h1>
+
+      <div class="topbar-right">
+        <button id="accessQuickPill" class="mini-pill" type="button" title="Kimlerin katılabileceğini değiştir">🌍 Herkes</button>
+        <button id="muteBtn" class="circle-icon-btn" type="button" title="Sesi Aç / Kapat">🔊</button>
+        <button id="themeCycleBtn" class="circle-icon-btn" type="button" title="Sade Temalar Arasında Geçiş Yap">◐</button>
+        <button id="scrollSettingsBtn" class="circle-icon-btn" type="button" title="Aşağıdaki Ayarlara İn (ESC)">⚙</button>
+      </div>
+    </header>
+
+    <!-- Harf Döngüsü + Saat + Yeşil İlerleme Çubuğu -->
+    <div class="loop-header-stack">
+      <div id="carouselViewport" class="carousel-viewport">
+        <div id="carouselTrack" class="carousel-track"></div>
+      </div>
+
+      <div class="timer-stack">
+        <div id="timerClock" class="timer-row">🕒 5:00</div>
+        <div class="progress-track">
+          <div id="timerBar" class="progress-fill"></div>
+        </div>
+        <div id="likeGoalBarWrap" class="like-goal-micro hidden">
+          <span>❤️ <b id="likeGoalText">0 / 500</b></span>
+          <span class="like-bar"><i id="likeGoalFill"></i></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ferah Merkez Soru Alanı (Hiçbir Çakışma Olmadan!) -->
+    <div class="center-question-zone">
+      <div id="questionMeta" class="question-meta">HAZIR • 26 SORU</div>
+      <p id="clueText" class="clue-text">Yeni turu başlatmak için aşağıdaki Başlat düğmesine basın</p>
+      <div id="hintSlots" class="hint-slots hidden"></div>
+
+      <!-- İlk Bilen Çıktığında Görünür (10 Sn Soru Özel Sayacı) -->
+      <div id="solveWindowBox" class="solve-pill-box hidden">
+        <div class="solve-pill-top">
+          <span id="solveCountBadge" class="solve-pill-count">🎯 1 kişi bildi!</span>
+          <span id="solveTimerBadge" class="solve-pill-timer">⏳ 10 sn</span>
+        </div>
+        <div class="progress-track" style="height:6px">
+          <div id="solveBarFill" class="progress-fill"></div>
+        </div>
+        <div class="solve-pill-sub">Ana sayaç durdu • Doğru yazan herkes puan alır (İlk 10 yüksek puan!)</div>
+      </div>
+
+      <!-- 10 Sn Bitince 4 Saniyeliğine Sorunun Yerinde Açılan Sonuç Kartı -->
+      <div id="questionRevealCard" class="clean-reveal-card hidden">
+        <div class="clean-reveal-head">
+          <span id="revealWordTitle" class="clean-reveal-word">AMBULANS</span>
+          <span id="revealTotalCount" class="clean-reveal-total">Toplam 1 kişi bildi</span>
+        </div>
+        <div id="revealWinnersList" class="clean-reveal-grid"></div>
+        <div id="revealMoreInfo" class="clean-reveal-more hidden"></div>
+      </div>
+    </div>
+
+    <!-- Alt Giriş Kutusu + Doğru / Yanlış / Pas -->
+    <div class="bottom-dock">
+      <div class="quizei-input-box">
+        <button id="dockLeftBtn" class="dock-left-btn" type="button">▶ Başlat</button>
+        <input id="hostInput" class="quizei-input" type="text" autocomplete="off" spellcheck="false" placeholder="A...">
+        <button id="dockActionBtn" class="dock-action-btn" type="button">⏭ Pas</button>
+      </div>
+
+      <div class="quizei-counters">
+        <span class="qc-correct">Doğru: <b id="cntCorrect">0</b></span>
+        <span class="qc-wrong">Yanlış: <b id="cntWrong">0</b></span>
+        <span class="qc-pass">Pas: <b id="cntPass">0</b></span>
+      </div>
+
+      <div id="microToast" class="micro-toast"></div>
+    </div>
+  </section>
+</div>
+
+<!-- ==========================================================================
+     2. BÖLÜM: SAYFANIN AŞAĞISINDAKİ AYARLAR VE YAYINCI MERKEZİ
+     ========================================================================== -->
+<section id="settingsSection">
+  <div class="settings-topbar">
+    <div>
+      <h2>⚙ Yayıncı Ayarları & Bağlantı Merkezi — Word Loop @selami_krdnz</h2>
+      <div class="s-help">Oyun esnasında ekranın tertemiz kalması için tüm kontroller buradadır. <b>ESC</b> tuşuyla oyun ekranı ile ayarlar arasında anında geçiş yapabilirsiniz.</div>
+    </div>
+    <div class="btn-row">
+      <button id="toggleLeftLbBtn" class="s-btn" type="button">🏆 Sol Liderliği Gizle/Göster</button>
+      <button id="backToGameBtn" class="back-top-btn" type="button">⬆ Oyun Ekranına Çık</button>
+    </div>
+  </div>
+
+  <div class="settings-grid">
+    <!-- KART 1: YAYINCI HIZLI KONTROL & GİZLİ CEVAP -->
+    <div class="s-card">
+      <h3>🎮 Yayıncı Kontrolü & Gizli Cevap</h3>
+      <div class="field">
+        <label>Aktif Sorunun Cevabı (Üzerine gelince netleşir)</label>
+        <div id="secretAnswerBox" class="secret-answer-box blurred">
+          <span id="hostAnswer" class="ans-val">-</span>
+          <div id="hostAliases" style="font-size:11px;color:var(--ink-soft);margin-top:4px"></div>
+        </div>
+        <label class="check-line" style="margin-top:4px"><input id="blurAnswerToggle" type="checkbox" checked> Cevabı yayında kazara görünmemesi için bulanık tut</label>
+      </div>
+
+      <div class="btn-row">
+        <button id="startBtn" class="s-btn primary" type="button">▶ Yeni Tur Başlat</button>
+        <button id="pauseBtn" class="s-btn" type="button">⏸ Duraklat</button>
+        <button id="hostHintBtn" class="s-btn" type="button">💡 İpucu Harf Aç (F3)</button>
+        <button id="hostWrongBtn" class="s-btn danger" type="button">❌ Cevabı Göster & Geç (F4)</button>
+        <button id="autoBtn" class="s-btn" type="button">🤖 Otomatik Tur: Kapalı</button>
+        <button id="ttsBtn" class="s-btn" type="button">🗣️ Sesli Soru Okuma: Kapalı</button>
+      </div>
+
+      <div class="field">
+        <label>Tema Seçimi (Sade & Minimal Word Loop Temaları)</label>
+        <select id="themeSelect" class="s-input">
+          <option value="wordloop_cream">📜 Word Loop Orijinal Krem (Varsayılan)</option>
+          <option value="pure_white">⚪ Saf Beyaz Minimal</option>
+          <option value="wordloop_dark">🌙 Word Loop Gece (Koyu Slate)</option>
+          <option value="seka_minimal">🏛️ SeKa Sade Lacivert</option>
+          <option value="sage">🌿 Adaçayı Minimal</option>
+          <option value="latte">☕ Kumtaşı Latte</option>
+          <option value="oled">🖤 OLED Siyah Minimal</option>
+          <option value="obs_clean">🎥 OBS Şeffaf Sade (Kamera Üstü)</option>
+        </select>
+      </div>
+
+      <div class="btn-row">
+        <button id="simBtn" class="s-btn dark" style="width:100%" type="button">🧪 12 Kişilik Yeni Puanlama Sistemini Canlı Test Et</button>
+      </div>
+    </div>
+
+    <!-- KART 2: ÖNCELİKLİ İNTERNET + YEREL TİKFİNİTY OTOMATİK GEÇİŞ MERKEZİ -->
+    <div class="s-card">
+      <h3>🌐 İnternet Canlı Veri & Yerel TikFinity Yedekleme</h3>
+      <div class="s-help">
+        Öncelikli olarak yorum, beğeni ve hediyeleri <b>internetten doğrudan</b> çeker; internet kaynağında hata/kesinti olursa kesintisiz biçimde <b>Yerel TikFinity</b> bağlantısına döner.
+      </div>
+
+      <div class="field">
+        <label>Bağlantı Geçiş Modu (Otomatik / Manuel)</label>
+        <div class="btn-row" id="failoverModeBtns">
+          <button type="button" class="s-btn active-mode" data-fmode="auto">🔄 Otomatik (Önce İnternet ➔ TikFinity)</button>
+          <button type="button" class="s-btn" data-fmode="internet">🌐 Sadece İnternet</button>
+          <button type="button" class="s-btn" data-fmode="local">💻 Sadece TikFinity</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>TikTok Kullanıcı Adın (@uniqueId)</label>
+        <div style="display:grid;grid-template-columns:1fr auto;gap:6px">
+          <input id="tiktokUsername" class="s-input" value="selami_krdnz" placeholder="selami_krdnz">
+          <button id="connectNowBtn" class="s-btn primary" type="button">🔌 Bağlan</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>İnternet Veri Çekme Altyapısı</label>
+        <select id="internetProvider" class="s-input">
+          <option value="euler">☁️ EulerStream Bulut WebSocket (wss://ws.eulerstream.com)</option>
+          <option value="bridge">🌉 Özel İnternet Köprü Sunucusu (Ücretsiz Node.js / WSS)</option>
+        </select>
+      </div>
+
+      <div id="eulerKeyGroup" class="field">
+        <label>EulerStream API Key veya JWT Key</label>
+        <input id="eulerApiKey" class="s-input" type="password" placeholder="EulerStream anahtarınız (Yoksa Otomatik mod TikFinity'ye geçer)">
+        <div class="s-help">Tarayıcıdan programsız doğrudan TikTok LIVE verisi çekmek için EulerStream WebSocket anahtarı girin veya aşağıdaki ücretsiz köprü sunucusunu kullanın.</div>
+      </div>
+
+      <div id="bridgeUrlGroup" class="field hidden">
+        <label>İnternet Köprü WebSocket Adresi (ws:// veya wss://)</label>
+        <input id="bridgeWsUrl" class="s-input" value="ws://127.0.0.1:8081" placeholder="wss://senin-sunucun.onrender.com">
+        <button id="copyBridgeCodeBtn" class="s-btn" style="margin-top:4px" type="button">📋 Ücretsiz Köprü Sunucu Kodunu Kopyala (server.js)</button>
+      </div>
+
+      <div class="field">
+        <label>Yedek Yerel TikFinity Adresi</label>
+        <input id="localTikfinityUrl" class="s-input" value="ws://127.0.0.1:21213/">
+      </div>
+
+      <div class="conn-stats-mini">
+        <div><b id="stViewers">-</b><span>İzleyici</span></div>
+        <div><b id="stComments">0</b><span>Yorum</span></div>
+        <div><b id="stLikes">0</b><span>Beğeni</span></div>
+        <div><b id="stDiamonds">0</b><span>Jeton</span></div>
+      </div>
+    </div>
+
+    <!-- KART 3: YENİ PUANLAMA SİSTEMİ & 10 SN SORU SAYACI -->
+    <div class="s-card">
+      <h3>🏅 Yeni Kademeli Puanlama & Soru Sayacı</h3>
+      <div class="s-help">
+        Soruyu doğru bilen <b>herkes</b> puan alır! İlk 10 kişi yüksek kademeli puan alır, 11. sıradan itibaren bilen herkes taban puan alır. <b>👑 Ayrıcalıklı (@) kullanıcılar kaçıncı sırada bilirse bilsin her zaman en yüksek puanı alır!</b>
+      </div>
+
+      <div class="points-table-grid">
+        <div class="pt-cell"><small>🥇 1. Bilen (& 👑 VIP)</small><input id="pt1" type="number" min="1" max="1000" value="50"></div>
+        <div class="pt-cell"><small>🥈 2. Bilen</small><input id="pt2" type="number" min="1" max="1000" value="40"></div>
+        <div class="pt-cell"><small>🥉 3. Bilen</small><input id="pt3" type="number" min="1" max="1000" value="30"></div>
+        <div class="pt-cell"><small>4. ve 5. Bilen</small><input id="pt4_5" type="number" min="1" max="1000" value="20"></div>
+        <div class="pt-cell"><small>6. – 10. Bilen</small><input id="pt6_10" type="number" min="1" max="1000" value="10"></div>
+        <div class="pt-cell"><small>11+ Tüm Bilenler</small><input id="ptRest" type="number" min="1" max="1000" value="5"></div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+        <div class="field">
+          <label>İlk Bilen Sonrası Sayaç (Sn)</label>
+          <input id="solveWindowSec" class="s-input" type="number" min="3" max="30" value="10">
+        </div>
+        <div class="field">
+          <label>Bilenleri Gösterme Zamanı</label>
+          <select id="revealTiming" class="s-input">
+            <option value="both" selected>Hem 10 sn bitince hem Tur Sonu</option>
+            <option value="end_only">Sadece Tur Sonunda Göster</option>
+          </select>
+        </div>
+      </div>
+
+      <label class="check-line"><input id="alwaysShowSlots" type="checkbox"> Harf kutularını ipucu açılmadan da her zaman göster</label>
+    </div>
+
+    <!-- KART 4: HAYRAN SEVİYESİ & AYRICALIKLI @KULLANICI_ADI SİSTEMİ -->
+    <div class="s-card">
+      <h3>👥 Katılım Filtresi & 👑 Ayrıcalıklı (@) Kullanıcılar</h3>
+
+      <div class="field">
+        <label>Kimler Oynayabilir?</label>
+        <select id="accessMode" class="s-input">
+          <option value="everyone">🌍 Herkese Açık</option>
+          <option value="followers">➕ Sadece Takipçiler</option>
+          <option value="fanlevel">🧡 Hayran Kulübü Seviyesine Göre</option>
+          <option value="subs">⭐ Sadece Abone ve Moderatörler</option>
+          <option value="viponly">👑 Sadece Ayrıcalıklı (@) Listesi</option>
+        </select>
+      </div>
+
+      <div id="fanLevelSettingGroup" class="field hidden">
+        <label>Minimum Hayran Kulübü (Takım) Seviyesi</label>
+        <input id="minFanLevel" class="s-input" type="number" min="1" max="50" value="5">
+      </div>
+
+      <label class="check-line"><input id="modsBypass" type="checkbox" checked> Moderatör ve Aboneler seviye şartından muaf olsun</label>
+      <label class="check-line"><input id="countGifterLevel" type="checkbox"> Hediye seviyesini de (Gifter Lv) hayran seviyesi say</label>
+      <label class="check-line"><input id="prefixFilter" type="checkbox" checked> Aktif harfle başlamayan sohbeti yok say (300 kişi kargaşa koruması)</label>
+
+      <div class="field">
+        <label>👑 Ayrıcalıklı Kullanıcılar (@uniqueId — Her Doğruya En Yüksek Puan!)</label>
+        <div style="display:grid;grid-template-columns:1fr auto;gap:6px">
+          <input id="vipAddInput" class="s-input" placeholder="Örn: @selami_krdnz">
+          <button id="vipAddBtn" class="s-btn dark" type="button">+ Ekle</button>
+        </div>
+        <div id="vipTagsWrap" class="vip-chips" style="margin-top:6px"></div>
+      </div>
+    </div>
+
+    <!-- KART 5: BEĞENİ HEDEFİ, KUMBARA, SÜRE & ÖZEL SORU EKLEME -->
+    <div class="s-card">
+      <h3>❤️ Beğeni Jokeri, Kumbara & Soru Havuzu</h3>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+        <div class="field">
+          <label>Kategori (417+ Soru)</label>
+          <select id="categoryFilter" class="s-input">
+            <option value="ALL" selected>🎲 Tüm Genel Kültür</option>
+            <option value="DAILY">📅 Günlük Sabit 26 Soru</option>
+            <option value="TARIH_COGRAFYA">🏛️ Tarih & Coğrafya</option>
+            <option value="BILIM_DOGA">🔬 Bilim & Doğa</option>
+            <option value="KULTUR_SANAT_SPOR">🎭 Kültür, Sanat & Spor</option>
+            <option value="GENEL_SOZLUK">📘 Sözlük & Kavramlar</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Ana Oyun Süresi</label>
+          <select id="roundDuration" class="s-input">
+            <option value="180">3 Dakika</option>
+            <option value="300" selected>5 Dakika (4:59)</option>
+            <option value="420">7 Dakika</option>
+            <option value="600">10 Dakika</option>
+            <option value="0">Süresiz</option>
+          </select>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+        <div class="field">
+          <label>❤️ Beğeni Hedefi Jokeri</label>
+          <select id="likeBonusAction" class="s-input">
+            <option value="off">Kapalı</option>
+            <option value="hint" selected>Dolunca 1 Harf Aç</option>
+            <option value="time">Dolunca +15 Sn Süre</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Kaç Beğenide Çalışsın?</label>
+          <input id="likeGoalTarget" class="s-input" type="number" min="50" max="50000" value="500">
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px">
+        <div class="field"><label>Kumbara</label><input id="sharedCoinsDisplay" class="s-input" value="0 JTN" readonly></div>
+        <div class="field"><label>+30Sn Maliyet</label><input id="timeCost" class="s-input" type="number" min="1" value="50"></div>
+        <div class="field"><label>İpucu Maliyet</label><input id="hintCost" class="s-input" type="number" min="1" value="15"></div>
+      </div>
+
+      <div class="field" style="border-top:1px solid var(--border);padding-top:8px">
+        <label>➕ Havuza Kendi Sorunu Ekle</label>
+        <div style="display:grid;grid-template-columns:64px 1fr;gap:6px">
+          <select id="customLetter" class="s-input"></select>
+          <input id="customAnswer" class="s-input" placeholder="Cevap (Örn: ADANA)">
+        </div>
+        <div style="display:grid;grid-template-columns:1fr auto;gap:6px;margin-top:5px">
+          <input id="customClue" class="s-input" placeholder="Soru cümlesi...">
+          <button id="addCustomQBtn" class="s-btn primary" type="button">Kaydet</button>
+        </div>
+        <div id="customQInfo" class="s-help">Toplam Havuz: 417 soru</div>
+      </div>
+    </div>
+
+    <!-- KART 6: KALICI LİDERLİK YÖNETİMİ & CANLI AKIŞ -->
+    <div class="s-card">
+      <h3>🏆 Kalıcı Liderlik Yönetimi & Akış</h3>
+      <div class="s-help">Liderlik tablosu yeni turlarda veya sayfa yenilendiğinde <b>asla sıfırlanmaz</b>; yalnızca aşağıdaki sıfırlama düğmesine iki kez bastığınızda temizlenir.</div>
+
+      <div style="display:grid;grid-template-columns:1fr 82px;gap:6px">
+        <input id="scorePlayer" class="s-input" placeholder="@kullanici_adi">
+        <input id="scoreAmount" class="s-input" type="number" min="1" max="5000" value="50">
+      </div>
+      <div class="btn-row">
+        <button id="scorePlus" class="s-btn primary" type="button">+ Puan Ekle</button>
+        <button id="scoreMinus" class="s-btn" type="button">− Puan Düş</button>
+        <button id="exportScoresBtn" class="s-btn" type="button">📥 CSV İndir</button>
+        <button id="clearScoresBtn" class="s-btn danger" type="button">🗑 Liderliği Sıfırla</button>
+      </div>
+
+      <div class="field" style="margin-top:4px">
+        <label>Chat PAS Oylama Eşiği & Otomatik Tur Bekleme (Sn)</label>
+        <div style="display:grid;grid-template-columns:1fr 90px;gap:6px">
+          <select id="passVoteLimit" class="s-input">
+            <option value="3" selected>3 Farklı Kişi PAS yazarsa</option>
+            <option value="5">5 Farklı Kişi PAS yazarsa</option>
+            <option value="0">Sadece Yayıncı PAS geçebilir</option>
+          </select>
+          <input id="autoDelay" class="s-input" type="number" min="8" max="45" value="15">
+        </div>
+      </div>
+
+      <div class="field">
+        <label>💬 Son Olaylar & Bağlantı Kaydı (Kopya Korumalı)</label>
+        <div id="log" class="feed-log"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+"use strict";
+
+const DEFAULT_VIP_HANDLES = ["selami_krdnz"];
+const LETTERS = ["A","B","C","Ç","D","E","F","G","H","İ","K","L","M","N","O","Ö","P","R","S","Ş","T","U","Ü","V","Y","Z"];
+const BASE_BANK = {"A":[["AMBULANS","Hasta ve yaralıları hastaneye yetiştiren, sirenli ve geçiş üstünlüğüne sahip acil yardım aracı","GENEL_SOZLUK",["CANKURTARAN"]],["ANKARA","13 Ekim 1923 tarihinde Türkiye Cumhuriyeti'nin başkenti ilan edilen ilimiz","TARIH_COGRAFYA"],["ARŞİMET","Suyun kaldırma kuvvetini hamamda keşfedip 'Evreka!' diye haykırmasıyla ünlü antik bilgin","BILIM_DOGA",["ARSIMET"]],["ANTARKTİKA","Güney Kutbu'nu içine alan, penguenlerin doğal yaşam alanı olan buzlarla kaplı kıta","TARIH_COGRAFYA"],["AYASOFYA","Bizans İmparatoru Justinianus döneminde İstanbul'da inşa edilen dünyaca ünlü tarihi mabed","TARIH_COGRAFYA"],["ALTIN","Kimyadaki sembolü 'Au' olan, tarih boyunca mücevher ve para yapımında kullanılan değerli metal","BILIM_DOGA"],["AKDENİZ","Cebelitarık Boğazı ile Atlas Okyanusu'na bağlanan, Türkiye'nin güneyindeki deniz","TARIH_COGRAFYA"],["ASTRONOMİ","Yıldızları, gezegenleri ve galaksileri inceleyen gök bilimi","BILIM_DOGA"],["AMSTERDAM","Kanalları, bisiklet kültürü ve laleleriyle ünlü Hollanda başkenti","TARIH_COGRAFYA"],["AKORDEON","Körüklü yapısıyla açılıp kapanarak çalınan tuşlu müzik aleti","KULTUR_SANAT_SPOR",["AKORDİYON"]],["ANTOLOJİ","Farklı şair veya yazarların seçilmiş eserlerini bir araya getiren derleme kitap, seçki","KULTUR_SANAT_SPOR"],["ATLETİZM","Koşu, atlama ve atma branşlarını kapsayan, olimpiyatların temeli sayılan spor dalı","KULTUR_SANAT_SPOR"],["ALGORİTMA","Bir problemin çözümü için bilgisayar veya matematikte izlenen sıralı adımlar bütünü","BILIM_DOGA"],["AMFİBİ","Hem karada hem de suda yaşayabilen canlılara verilen ortak ad","BILIM_DOGA"],["ANITKABİR","Ankara Rasattepe'de bulunan, Mustafa Kemal Atatürk'ün ebedi istirahatgahı","TARIH_COGRAFYA"],["ARKEOLOJİ","Toprak ve su altındaki maddi kalıntıları kazılarla ortaya çıkaran kazı bilimi","TARIH_COGRAFYA"]],"B":[["BAKÜ","Hazar Denizi kıyısında yer alan, 'Rüzgarlar Şehri' olarak bilinen Azerbaycan başkenti","TARIH_COGRAFYA"],["BAROMETRE","Açık hava basıncını ölçmek için kullanılan meteoroloji aleti","BILIM_DOGA"],["BEETHOVEN","İşitme yetisini kaybetmesine rağmen Dokuzuncu Senfoni'yi besteleyen Alman müzik dehası","KULTUR_SANAT_SPOR"],["BUKALEMUN","Bulunduğu ortama göre deri rengini değiştirebilmesiyle ünlü sürüngen","BILIM_DOGA"],["BOĞAZİÇİ","Karadeniz ile Marmara Denizi'ni birbirine bağlayan İstanbul su yolu","TARIH_COGRAFYA"],["BADMİNTON","Kaz tüyünden yapılmış özel bir top ve raketlerle file üzerinden oynanan spor","KULTUR_SANAT_SPOR"],["BİYOGRAFİ","Tanınmış bir kişinin hayatını belgelere dayanarak anlatan yazı veya kitap türü, yaşam öyküsü","KULTUR_SANAT_SPOR"],["BRONZ","Bakır ve kalayın karıştırılmasıyla elde edilen, üçüncülük madalyasına da adını veren alaşım","BILIM_DOGA",["TUNÇ"]],["BURSA","Osmanlı Devleti'ne başkentlik yapmış, Uludağ ve İskender kebabıyla ünlü ilimiz","TARIH_COGRAFYA"],["BAĞLAMA","Türk halk müziğinin en yaygın kullanılan, mızrap veya parmakla çalınan telli çalgısı","KULTUR_SANAT_SPOR"],["BUMERANG","Avustralya yerlileri Aborjinlerle özdeşleşen, fırlatıldığında sahibine geri dönebilen araç","KULTUR_SANAT_SPOR"],["BİLARDO","Çuha kaplı masada isteka adı verilen sopayla toplara vurularak oynanan oyun","KULTUR_SANAT_SPOR"],["BALIKLIGÖL","Hz. İbrahim'in ateşe atıldığı yer olduğuna inanılan, Şanlıurfa'daki kutsal göl","TARIH_COGRAFYA"],["BONSERVİS","Futbolda bir kulübün sözleşmeli oyuncusunu başka kulübe devretmesi karşılığında aldığı bedel","KULTUR_SANAT_SPOR"],["BUZDAĞI","Büyük bölümü suyun altında kalan, okyanuslarda yüzen dev tatlı su buzu kütlesi","BILIM_DOGA",["AYSBERG"]],["BERLİN","1989 yılında yıkılan utanç duvarıyla yakın tarihe damga vuran Almanya başkenti","TARIH_COGRAFYA"]],"C":[["CEBELİTARIK","Avrupa ile Afrika kıtalarını birbirinden ayıran, Akdeniz'in okyanusa açıldığı boğaz","TARIH_COGRAFYA"],["CİVA","Termometrelerde de kullanılmış olan, oda sıcaklığında sıvı haldeki tek metal element","BILIM_DOGA",["CIVA"]],["CUMHURİYET","29 Ekim 1923'te ilan edilen, egemenliğin kayıtsız şartsız millete ait olduğu yönetim şekli","TARIH_COGRAFYA"],["CİRİT","At üzerinde koşarken rakibe tahta sopa atılarak oynanan geleneksel Türk ata sporu","KULTUR_SANAT_SPOR"],["CEZAYİR","Yüzölçümü bakımından Afrika kıtasının en büyük ülkesi","TARIH_COGRAFYA"],["CAZ","19. yüzyıl sonlarında ABD'nin New Orleans kentinde doğan, doğaçlamaya dayalı müzik türü","KULTUR_SANAT_SPOR",["JAZZ"]],["CEVAHİR","Değerli süs taşları ve mücevherler için kullanılan Arapça kökenli kelime","GENEL_SOZLUK"],["CEMRE","Şubat ve mart aylarında sırasıyla havaya, suya ve toprağa düştüğüne inanılan bahar müjdecisi","GENEL_SOZLUK"],["CANNES","Her yıl mayıs ayında Altın Palmiye ödüllü film festivaline ev sahipliği yapan Fransız kenti","KULTUR_SANAT_SPOR"],["CEBİR","Sayıların yerine harf ve semboller kullanarak denklemleri inceleyen matematik dalı","BILIM_DOGA"],["CİMBOM","Galatasaray spor kulübüyle özdeşleşmiş ünlü tezahürat ve takma ad","KULTUR_SANAT_SPOR"],["CERRAH","Hastalıkları veya yaralanmaları ameliyat yoluyla tedavi eden uzman hekim, operatör","BILIM_DOGA"],["CENEVRE","Birleşmiş Milletler Avrupa Merkezi ve Kızılhaç'ın genel merkezine ev sahipliği yapan İsviçre kenti","TARIH_COGRAFYA"],["CEYLAN","İnce bacakları ve iri güzel gözleriyle Türk edebiyatında zarafet simgesi olan memeli hayvan","BILIM_DOGA"],["CÜMBÜŞ","Zeynel Abidin Cümbüş tarafından icat edilen, gövdesi alüminyumdan yapılmış telli çalgı","KULTUR_SANAT_SPOR"],["CEPHE","Savaşın sürdüğü bölge veya bir binanın ön yüzü anlamlarına gelen kelime","GENEL_SOZLUK"]],"Ç":[["ÇANAKKALE","18 Mart 1915 Deniz Zaferi ile tarihe 'Geçilmez' olarak kazınan boğaz şehrimiz","TARIH_COGRAFYA"],["ÇİTA","Saatte 110 kilometre hıza ulaşabilen, karada yaşayan en hızlı yırtıcı hayvan","BILIM_DOGA"],["ÇATALHÖYÜK","Konya'nın Çumra ilçesinde yer alan, insanlık tarihinin en eski yerleşimlerinden Neolitik kent","TARIH_COGRAFYA"],["ÇELLO","Oturarak bacakların arasında tutulan ve yayla çalınan büyük yaylı çalgı, viyolonsel","KULTUR_SANAT_SPOR"],["ÇERNOBİL","1986 yılında tarihin en büyük nükleer santral kazasının yaşandığı Ukrayna kenti","TARIH_COGRAFYA"],["ÇİNİ","Özellikle İznik ve Kütahya ile özdeşleşen, fırınlanmış sırlı ve desenli seramik sanatı","KULTUR_SANAT_SPOR"],["ÇUKUROVA","Seyhan ve Ceyhan nehirlerinin taşıdığı alüvyonlarla oluşan Türkiye'nin en büyük delta ovası","TARIH_COGRAFYA"],["ÇAVDAR","Buğdaya benzeyen, soğuğa dayanıklı ve koyu renkli diyet ekmeği yapılan tahıl","BILIM_DOGA"],["ÇIĞ","Dağlık ve eğimli arazilerde biriken büyük kar kütlesinin hızla aşağı kaymasıyla oluşan doğal afet","BILIM_DOGA"],["ÇİNGENE","Gaziantep'teki Zeugma Müzesi'nin simgesi olan dünyaca ünlü antik mozaiğin adı (... Kızı)","KULTUR_SANAT_SPOR"],["ÇARŞAMBA","Samsun'un ünlü delta ovasına da adını veren, haftanın dördüncü günü","TARIH_COGRAFYA"],["ÇAYKOVSKİ","'Kuğu Gölü' ve 'Fındıkkıran' balelerinin dünyaca ünlü Rus bestecisi","KULTUR_SANAT_SPOR"],["ÇEKÜL","İnşaatta duvarların dikliğini kontrol etmek için ucuna ağırlık bağlanmış ip düzenek","GENEL_SOZLUK"],["ÇORUH","Bayburt'tan doğup Gürcistan'dan Karadeniz'e dökülen, rafting sporuyla ünlü hızlı nehrimiz","TARIH_COGRAFYA"],["ÇINAR","Yüzyıllarca yaşayabilen, Osmanlı Devleti'ni de simgeleyen geniş yapraklı ulu ağaç","BILIM_DOGA"],["ÇAPA","Gemileri olduğu yerde sabit tutmak için denize bırakılan ağır demir kanca","GENEL_SOZLUK"]],"D":[["DOLMABAHÇE","Atatürk'ün 10 Kasım 1938'de hayata gözlerini yumduğu İstanbul'daki Osmanlı sarayı","TARIH_COGRAFYA"],["DNA","Canlıların genetik bilgilerini taşıyan çift sarmallı molekülün kısaltması","BILIM_DOGA"],["DİCLE","Fırat ile birlikte Mezopotamya'ya hayat veren, Türkiye'den doğup Basra Körfezi'ne ulaşan nehir","TARIH_COGRAFYA"],["DEPREM","Fay hatlarındaki kırılmalar sonucu yer kabuğunda meydana gelen sismik sarsıntı, zelzele","BILIM_DOGA"],["DARÜŞŞAFAKA","1863'ten beri babası veya annesi hayatta olmayan çocuklara parasız yatılı eğitim veren kurum","TARIH_COGRAFYA"],["DERBİ","Aynı şehrin iki büyük spor kulübü arasında oynanan ezeli rekabet karşılaşması","KULTUR_SANAT_SPOR"],["DEDEKTİF","Suçları ve gizemli olayları ipuçlarını takip ederek aydınlatan özel araştırmacı","GENEL_SOZLUK"],["DANİMARKA","Başkenti Kopenhag olan, Grönland adasının da bağlı bulunduğu İskandinav ülkesi","TARIH_COGRAFYA"],["DİYAFRAM","Göğüs boşluğu ile karın boşluğunu ayıran ve solunuma yardımcı olan yassı kas","BILIM_DOGA"],["DESTAN","Milletlerin hayatında derin izler bırakan savaş ve göçleri anlatan uzun manzum eser","KULTUR_SANAT_SPOR"],["DUBLÖR","Sinema filmlerindeki tehlikeli sahnelerde başrol oyuncusunun yerine oynayan kişi","KULTUR_SANAT_SPOR"],["DİPLOMASİ","Ülkeler arasındaki uluslararası ilişkileri barışçıl görüşmelerle yürütme sanatı","GENEL_SOZLUK"],["DİVAN","Osmanlı'da devlet işlerinin görüşüldüğü kurul veya şairlerin şiirlerini topladığı eser","TARIH_COGRAFYA",["DIVAN"]],["DEVALÜASYON","Bir ülkenin ulusal parasının yabancı paralar karşısında resmi olarak değer kaybetmesi","GENEL_SOZLUK"],["DİYAPAZON","Müzikte çalgıları akort etmek için standart 'La' sesini veren çatal biçimli metal alet","KULTUR_SANAT_SPOR"],["DAMLATAŞ","Antalya Alanya'da bulunan, astım hastalarına iyi geldiği bilinen sarkıtlı mağara","TARIH_COGRAFYA"]],"E":[["EDİRNE","Mimar Sinan'ın ustalık eseri Selimiye Camii'ne ve Kırkpınar güreşlerine ev sahipliği yapan ilimiz","TARIH_COGRAFYA"],["EVEREST","8848 metre yüksekliğiyle Dünya'nın deniz seviyesinden en yüksek dağı","TARIH_COGRAFYA"],["EINSTEIN","İzafiyet (Görelilik) Teorisi'ni geliştiren Nobel ödüllü fizikçi","BILIM_DOGA",["EİNSTEİN","AYNŞTAYN"]],["EKVATOR","Dünya'yı Kuzey ve Güney Yarım Küre olarak iki eşit parçaya böldüğü varsayılan hayali çizgi","TARIH_COGRAFYA"],["EBRU","Kitreyle yoğunlaştırılmış su üzerine serpilmiş boyaların kağıda aktarılmasıyla yapılan geleneksel sanat","KULTUR_SANAT_SPOR"],["EFES","İzmir Selçuk'ta yer alan, Celsus Kütüphanesi ve Artemis Tapınağı ile ünlü antik kent","TARIH_COGRAFYA"],["ESKRİM","Özel maske ve koruyucu kıyafet giyilerek flöre, epe veya kılıçla yapılan olimpik spor","KULTUR_SANAT_SPOR"],["EMPATİ","Kişinin kendisini karşısındakinin yerine koyarak onun duygularını anlayabilmesi, duygudaşlık","GENEL_SOZLUK"],["ENDEMİK","Yeryüzünün yalnızca belirli ve dar bir bölgesinde yetişen bitki veya hayvan türü","BILIM_DOGA"],["EROZYON","Toprağın verimli üst tabakasının rüzgar ve akarsularla aşınıp taşınması olayı","BILIM_DOGA"],["ENFLASYON","Fiyatlar genel düzeyinin sürekli artması ve paranın satın alma gücünün düşmesi","GENEL_SOZLUK"],["ERCİYES","Kayseri il sınırlarında bulunan, kış turizmiyle ünlü sönmüş volkanik dağımız","TARIH_COGRAFYA"],["EDİSON","Ticari elektrik ampulünü ve fonografı geliştiren Amerikalı mucit","BILIM_DOGA"],["ETNOGRAFYA","Toplumların kültürlerini, geleneklerini ve günlük yaşam araçlarını inceleyen bilim dalı","TARIH_COGRAFYA"],["ELEKTRON","Atomun çekirdeği çevresinde dönen negatif elektrik yüklü temel parçacık","BILIM_DOGA"],["ERSOY","İstiklal Marşı'mızın yazarı milli şairimiz Mehmet Akif'in soyadı","TARIH_COGRAFYA"]],"F":[["FOTOSENTEZ","Yeşil bitkilerin güneş ışığı yardımıyla karbondioksit ve sudan besin ve oksijen üretmesi","BILIM_DOGA"],["FLAMİNGO","Pembe tüyleri, uzun ince bacakları ve kıvrık gagasıyla Tuz Gölü'nde de görülen su kuşu","BILIM_DOGA",["ALLI TURNA"]],["FİRAVUN","Antik Mısır hükümdarlarına verilen unvan","TARIH_COGRAFYA"],["FABL","Kahramanları çoğunlukla hayvanlar olan, sonunda ders veren manzum hikaye türü","KULTUR_SANAT_SPOR"],["FİNLANDİYA","'Bin Göller Ülkesi' olarak anılan, başkenti Helsinki olan Kuzey Avrupa ülkesi","TARIH_COGRAFYA"],["FOSİL","Jeolojik devirlerde yaşamış canlıların kayaçlar içinde taşlaşarak korunmuş kalıntısı","BILIM_DOGA"],["FİLARMONİ","Klasik batı müziği eserlerini seslendiren büyük senfoni orkestralarına verilen ad","KULTUR_SANAT_SPOR"],["FERMAN","Osmanlı Devleti'nde padişahın tuğrasını taşıyan yazılı emir","TARIH_COGRAFYA"],["FEMUR","İnsan vücudundaki en uzun ve en sağlam kemik olan uyluk kemiği","BILIM_DOGA"],["FAUL","Takım sporlarında rakip oyuncuya yapılan kural dışı hareket","KULTUR_SANAT_SPOR"],["FİYORT","Özellikle Norveç kıyılarında görülen, buzulların oluşturduğu dar ve derin deniz körfezi","TARIH_COGRAFYA"],["FRESK","Islak kireç sıva üzerine doğal boyalarla yapılan duvar resmi sanatı","KULTUR_SANAT_SPOR"],["FİZYOLOJİ","Canlıların hücre, doku ve organlarının nasıl çalıştığını inceleyen bilim dalı","BILIM_DOGA"],["FRAGMAN","Yakında gösterime girecek bir film veya dizinin tanıtımı için hazırlanan kısa video","KULTUR_SANAT_SPOR"],["FİLİGRAN","Kağıt para veya resmi belgelerde ışığa tutulduğunda görülen gizli güvenlik deseni","GENEL_SOZLUK"],["FIRAT","Türkiye'den doğup Suriye ve Irak'tan geçerek Dicle ile birleşen en uzun nehrimiz","TARIH_COGRAFYA"]],"G":[["GÖBEKLİTEPE","Şanlıurfa'da bulunan, 'Tarihin Sıfır Noktası' olarak nitelendirilen 12 bin yıllık tapınak alanı","TARIH_COGRAFYA"],["GALİLEO","Teleskobu gökyüzüne çevirip Jüpiter'in uydularını keşfeden İtalyan bilim insanı","BILIM_DOGA"],["GRÖNLAND","Kuzey Kutbu yakınlarında yer alan, dünyanın en büyük adası","TARIH_COGRAFYA"],["GLADYATÖR","Antik Roma'da arenalarda seyircileri eğlendirmek için dövüşen savaşçı","TARIH_COGRAFYA"],["GARİ","Ege Bölgesi ağızlarında sıkça kullanılan 'artık, bundan sonra' anlamındaki sözcük","GENEL_SOZLUK"],["GRAMOFON","Taş plakları döndürerek iğne ve büyük borusu yardımıyla ses çıkaran nostaljik müzik çalar","KULTUR_SANAT_SPOR"],["GELGİT","Ay ve Güneş'in çekim kuvvetiyle okyanus sularının belirli aralıklarla kabarıp çekilmesi, medcezir","BILIM_DOGA"],["GİRESUN","Kirazın dünyaya yayıldığı yer olarak bilinen ve fındığıyla meşhur Karadeniz ilimiz","TARIH_COGRAFYA"],["GRAVÜR","Ağaç veya metal levhaların oyulup mürekkeplenmesiyle basılan resim sanatı","KULTUR_SANAT_SPOR"],["GLUKOZ","Halk arasında 'kan şekeri' veya 'üzüm şekeri' olarak bilinen temel enerji kaynağı","BILIM_DOGA",["GLİKOZ"]],["GONDOL","İtalya'nın Venedik kentindeki kanallarda kürekle yürütülen geleneksel ince uzun kayık","TARIH_COGRAFYA"],["GÜREŞ","Minderde veya yağlı olarak çayırda yapılan, Türkiye'ye olimpiyatlarda en çok altın kazandıran spor","KULTUR_SANAT_SPOR"],["GALATA","Hezarfen Ahmed Çelebi'nin kanat takarak Üsküdar'a uçtuğu rivayet edilen İstanbul kulesi","TARIH_COGRAFYA"],["GRAFİT","Kurşun kalem uçlarının yapımında kullanılan, karbon elementinin yumuşak formu","BILIM_DOGA"],["GURBET","İnsanın doğup büyüdüğü memleketinden uzakta yaşadığı yabancı yer, sıla karşıtı","GENEL_SOZLUK"],["GAZİANTEP","Baklavası, fıstığı ve Zeugma Mozaik Müzesi ile UNESCO gastronomi listesinde yer alan ilimiz","TARIH_COGRAFYA"]],"H":[["HATTUŞA","Çorum'un Boğazkale ilçesinde bulunan, Hitit İmparatorluğu'nun antik başkenti","TARIH_COGRAFYA",["HATTUŞAŞ"]],["HELYUM","Uçan balonları şişirmede kullanılan, havadan hafif ve yanıcı olmayan soygaz","BILIM_DOGA"],["HİMALAYA","Asya kıtasında yer alan, Everest'i de barındıran dünyanın en yüksek sıradağları","TARIH_COGRAFYA"],["HİPOKRAT","Tıp fakültesinden mezun olan hekimlerin meslek yemini ettiği Antik Yunanlı tıp bilgini","BILIM_DOGA"],["HİYEROGLİF","Antik Mısırlıların kullandığı resim ve sembollere dayalı yazı sistemi","TARIH_COGRAFYA"],["HALİÇ","İstanbul'da tarihi yarımada ile Beyoğlu'nu ayıran ve 'Altın Boynuz' olarak bilinen körfez","TARIH_COGRAFYA"],["HENTBOL","Yedişer kişilik iki takımla topu elle kaleye atarak oynanan salon sporu","KULTUR_SANAT_SPOR"],["HİDROJEN","Periyodik tablonun ilk sırasındaki, atom numarası 1 olan ve evrende en bol bulunan element","BILIM_DOGA"],["HAMLET","'Olmak ya da olmamak, işte bütün mesele bu' tiradıyla ünlü Shakespeare trajedisi","KULTUR_SANAT_SPOR"],["HORON","Kemençe eşliğinde el ele tutuşularak hızlı ayak figürleriyle oynanan Doğu Karadeniz halk oyunu","KULTUR_SANAT_SPOR"],["HACİVAT","Geleneksel Türk gölge oyununda Karagöz'ün bilgili ve kibar konuşan oyun arkadaşı","KULTUR_SANAT_SPOR"],["HİPOTENÜS","Bir dik üçgende doksan derecelik açının karşısında bulunan en uzun kenar","BILIM_DOGA"],["HASANKEYF","Dicle Nehri kıyısında binlerce yıllık mağaraları ve tarihi kalıntılarıyla bilinen Batman ilçesi","TARIH_COGRAFYA"],["HİBERNASYON","Ayı ve kirpi gibi bazı hayvanların soğuk kış aylarını uyuşuk halde geçirdiği kış uykusu","BILIM_DOGA"],["HAT","Arap harfleriyle kamış kalem ve is mürekkebi kullanılarak yapılan güzel yazı sanatı","KULTUR_SANAT_SPOR"],["HOMEROS","Antik Yunan edebiyatının dev eserleri İlyada ve Odysseia destanlarının ozanı","KULTUR_SANAT_SPOR"]],"İ":[["İSTANBUL","Toprakları hem Asya hem Avrupa kıtasında yer alan, Türkiye'nin en kalabalık şehri","TARIH_COGRAFYA"],["İBNİ SİNA","'El-Kanun fi't-Tıb' adlı eseri yüzyıllarca Avrupa üniversitelerinde okutulan büyük İslam hekimi","BILIM_DOGA",["İBN SİNA"]],["İNSÜLİN","Pankreas tarafından salgılanan ve kandaki şeker düzeyini düşüren hormon","BILIM_DOGA"],["İPEKYOLU","Çin'den başlayıp Anadolu üzerinden Avrupa'ya uzanan ünlü tarihi ticaret güzergahı","TARIH_COGRAFYA",["İPEK YOLU"]],["İZLANDA","Ateş ve Buz Ülkesi olarak bilinen, gayzerleri ve yanardağlarıyla ünlü ada ülkesi","TARIH_COGRAFYA"],["İLLÜZYON","Sihirbazların el çabukluğu veya optik yanılsamayla seyircide oluşturduğu göz yanılması","KULTUR_SANAT_SPOR"],["İSTİKLAL","Bağımsızlık anlamına gelen ve milli marşımızın da ilk kelimesi olan sözcük","TARIH_COGRAFYA"],["İÇGÜDÜ","Canlıların öğrenmeye gerek duymadan doğuştan sergilediği karmaşık davranış eğilimi","BILIM_DOGA"],["İZNİK","Tarihte Hristiyanlık konsillerine ev sahipliği yapmış, çinileri ve gölüyle ünlü Bursa ilçesi","TARIH_COGRAFYA"],["İSKANDİNAVYA","Norveç, İsveç ve Danimarka'nın bulunduğu Kuzey Avrupa coğrafi bölgesi","TARIH_COGRAFYA"],["İRONİ","Söylenen sözün tersini kastederek yapılan ince alay, kinaye","KULTUR_SANAT_SPOR"],["İSHAKPAŞA","Ağrı'nın Doğubayazıt ilçesinde bulunan, merkezi ısıtma sistemli tarihi Osmanlı sarayı","TARIH_COGRAFYA",["İSHAK PAŞA"]],["İKLİM","Geniş bir bölgede uzun yıllar boyunca değişmeyen ortalama hava koşulları","BILIM_DOGA"],["İMECE","Köy veya mahallede bir işin el birliğiyle ve sırayla yardımlaşarak yapılması geleneği","GENEL_SOZLUK"],["İSTİRİDYE","İçinde doğal inci oluşabilen çift kabuklu deniz yumuşakçası","BILIM_DOGA"],["İMPARATORLUK","Çeşitli milletleri ve geniş toprakları tek merkezden yöneten büyük devlet biçimi","TARIH_COGRAFYA"]],"K":[["KAPADOKYA","Peri bacaları, yer altı şehirleri ve balon turlarıyla dünyaca ünlü turizm bölgemiz","TARIH_COGRAFYA"],["KIZILIRMAK","Tamamı Türkiye sınırları içinde doğup Karadeniz'e dökülen en uzun akarsuyumuz","TARIH_COGRAFYA"],["KLOROFİL","Bitkilere yeşil rengini veren ve fotosentezde güneş enerjisini soğuran madde","BILIM_DOGA"],["KADEŞ","Hititler ile Mısırlılar arasında MÖ 1280'de imzalanan, tarihin bilinen ilk yazılı barış antlaşması","TARIH_COGRAFYA"],["KARAGÖZ","Şeyh Küşteri Meydanı adı verilen perdede oynatılan geleneksel Türk gölge oyunu","KULTUR_SANAT_SPOR"],["KEHRİBAR","Çamgillerin reçinesinin milyonlarca yılda taşlaşmasıyla oluşan, tespih yapımında ünlü fosil taş","BILIM_DOGA"],["KANGURU","Yavrusunu karnındaki kesede taşıyan, Avustralya kıtasına özgü memeli hayvan","BILIM_DOGA"],["KOLEZYUM","İtalya'nın başkenti Roma'nın simgesi olan dev antik gladyatör arenası","TARIH_COGRAFYA"],["KOREOGRAFİ","Bale veya dans gösterilerinde adımların ve figürlerin sahne düzeni tasarımı","KULTUR_SANAT_SPOR"],["KARANTİNA","Bulaşıcı bir hastalığın yayılmasını önlemek için uygulanan geçici tecrit önlemi","BILIM_DOGA"],["KEMENÇE","Karadeniz müziğinin vazgeçilmezi olan üç telli, yayla çalınan küçük çalgı","KULTUR_SANAT_SPOR"],["KUTUPYILDIZI","Geceleyin daima kuzey yönünü gösteren parlak yıldız, Demirkazık","BILIM_DOGA",["KUTUP YILDIZI"]],["KÜBİZM","Pablo Picasso öncülüğünde nesneleri geometrik biçimlerle resmeden sanat akımı","KULTUR_SANAT_SPOR"],["KARS","Ani Harabeleri, kaşar peyniri ve Doğu Ekspresi'nin son durağı olmasıyla ünlü ilimiz","TARIH_COGRAFYA"],["KRONOMETRE","Yarışlarda süreyi salisesine kadar hassas biçimde ölçmeye yarayan saat","KULTUR_SANAT_SPOR"],["KALİGRAFİ","Harfleri estetik ve süslü biçimde tasarlayarak güzel yazı yazma sanatı","KULTUR_SANAT_SPOR"]],"L":[["LOZAN","24 Temmuz 1923'te Türkiye Cumhuriyeti'nin tapusu niteliğindeki barış antlaşmasının imzalandığı İsviçre kenti","TARIH_COGRAFYA"],["LABİRENT","İçinden çıkılması zor olacak biçimde karmaşık koridorlardan oluşan yapı veya bulmaca","GENEL_SOZLUK"],["LİBRETTO","Opera veya bale gibi sahne eserlerinin sözlerinin yazılı olduğu metin kitabı","KULTUR_SANAT_SPOR"],["LİDYALILAR","Tarihte madeni parayı ilk kez basarak takas ticaretine son veren Anadolu uygarlığı","TARIH_COGRAFYA",["LİDYA"]],["LAV","Yanardağ patlaması sırasında yeryüzüne püsküren erimiş kızgın kaya maddesi","BILIM_DOGA"],["LONDRA","Thames Nehri kıyısında kurulmuş, Big Ben saat kulesiyle ünlü İngiltere başkenti","TARIH_COGRAFYA"],["LOKOMOTİF","Tren vagonlarını raylar üzerinde çeken motorlu ana araç","GENEL_SOZLUK"],["LİTERATÜR","Herhangi bir bilim veya sanat dalında yazılmış eserlerin ve kaynakların tamamı, kaynakça","KULTUR_SANAT_SPOR"],["LAKTOZ","Memelilerin sütünde doğal olarak bulunan süt şekeri","BILIM_DOGA"],["LEJYONER","Antik Roma ordusunun temel askeri birliklerinde görev yapan paralı veya profesyonel asker","TARIH_COGRAFYA"],["LODOS","Güneybatıdan esen, kışın havayı ılımanlaştırıp karları eriten ve deniz ulaşımını aksatan rüzgar","BILIM_DOGA"],["LÜLETAŞI","Eskişehir'den çıkarılan, pipo ve süs eşyası yapımında işlenen beyaz yumuşak taş","TARIH_COGRAFYA",["LÜLE TAŞI"]],["LAZER","Tıptan sanayiye dek kullanılan, tek renkli ve dağılmadan ilerleyen yoğun ışık demeti","BILIM_DOGA"],["LİBERO","Voleybolda arka alanda savunma uzmanlığı yapan ve farklı renk forma giyen oyuncu","KULTUR_SANAT_SPOR"],["LALE","Osmanlı tarihinde 18. yüzyıldaki bir döneme de adını veren kadeh biçimli çiçek","TARIH_COGRAFYA"],["LOUVRE","Mona Lisa tablosunun sergilendiği, Paris'teki cam piramit girişli dünyaca ünlü müze","KULTUR_SANAT_SPOR"]],"M":[["MALAZGİRT","1071 yılında Sultan Alparslan'ın Anadolu'nun kapılarını Türklere açtığı zaferin kazanıldığı yer","TARIH_COGRAFYA"],["MEZOPOTAMYA","Fırat ve Dicle nehirleri arasında kalan, ilk uygarlıkların doğduğu 'İki Nehir Arası' bölge","TARIH_COGRAFYA"],["MİTOKONDRİ","Hücrenin enerji santrali olarak görev yapan organel","BILIM_DOGA"],["MARATON","42 kilometre 195 metrelik mesafede koşulan en uzun olimpik yol yarışı","KULTUR_SANAT_SPOR"],["MARDİN","Taş konakları, Deyrulzafaran Manastırı ve Mezopotamya'ya bakan yamacıyla ünlü ilimiz","TARIH_COGRAFYA"],["MORS","Nokta ve çizgi sinyalleriyle haberleşmeyi sağlayan alfabenin mucidi ve adı","BILIM_DOGA"],["MİMAR SİNAN","Süleymaniye ve Selimiye camilerini inşa eden Osmanlı başmimarı","TARIH_COGRAFYA",["SİNAN"]],["MERİDYEN","Bir kutuptan diğer kutba uzanan ve yerel saat hesaplamalarında kullanılan hayali yarım çember, boylam","TARIH_COGRAFYA"],["MİNYATÜR","Eski el yazması kitapları süslemek için perspektifsiz ve çok ince detaylarla yapılan küçük resim sanatı","KULTUR_SANAT_SPOR"],["MARS","Yüzeyindeki demir oksit nedeniyle 'Kızıl Gezegen' olarak adlandırılan gezegen","BILIM_DOGA"],["METAFOR","Bir kavramı aralarındaki benzerlikten yararlanarak başka bir sözcükle anlatma, mecaz, eğretileme","KULTUR_SANAT_SPOR"],["MONOPOL","Bir malın veya hizmetin üretimini tek başına elinde bulundurma durumu, tekel","GENEL_SOZLUK"],["MOZART","Henüz çocuk yaşta besteler yapan Avusturyalı klasik müzik dehası Wolfgang Amadeus...","KULTUR_SANAT_SPOR"],["MÜZEYYEN","Türk sanat müziğinin 'Cumhuriyet Divası' olarak anılan usta sesi ... Senar","KULTUR_SANAT_SPOR"],["MAGMA","Yer kabuğunun altındaki manto katmanında bulunan erimiş kızgın kayaç kütlesi","BILIM_DOGA"],["MATBAA","Johannes Gutenberg'in hareketli harflerle geliştirerek kitap basımında çığır açtığı basımevi","TARIH_COGRAFYA"]],"N":[["NEMRUT","Adıyaman'da 2150 metre yükseklikte Kommagene Krallığı'na ait dev tanrı heykellerinin bulunduğu dağ","TARIH_COGRAFYA"],["NOBEL","Dinamitin mucidi İsveçli bilim insanının vasiyetiyle her yıl bilim, edebiyat ve barış dalında verilen ödül","KULTUR_SANAT_SPOR"],["NİL","Afrika kıtasında doğup Mısır'dan geçerek Akdeniz'e dökülen dünyanın en uzun nehirlerinden biri","TARIH_COGRAFYA"],["NOSTALJİ","Geçmişte kalan güzel günlere duyulan derin özlem","GENEL_SOZLUK"],["NÖRON","Beyin ve sinir sisteminde elektriksel uyarıları ileten sinir hücresi","BILIM_DOGA"],["NEPTÜN","Güneş Sistemi'nde Güneş'e en uzak sekizinci ve son gezegen","BILIM_DOGA"],["NEY","Kamıştan yapılan, Mevlevi müziğinin baş enstrümanı olan üflemeli çalgı","KULTUR_SANAT_SPOR"],["NAZIM HİKMET","'Memleketimden İnsan Manzaraları' eseriyle tanınan dünyaca ünlü Türk şairi","KULTUR_SANAT_SPOR",["NAZIM"]],["NÜKLEER","Atom çekirdeğinin parçalanması veya birleşmesiyle elde edilen enerji türü","BILIM_DOGA"],["NEVŞEHİR","Ürgüp, Göreme ve Avanos gibi Kapadokya merkezlerini sınırlarında barındıran ilimiz","TARIH_COGRAFYA"],["NAFTALİN","Yünlü giysileri güveden korumak için dolaplara konulan keskin kokulu beyaz madde","GENEL_SOZLUK"],["NARKOZ","Ameliyat sırasında hastanın acı duymaması için uyutulmasını sağlayan genel anestezi","BILIM_DOGA"],["NÜFUS","Sınırları belli bir bölge veya ülkede belirli bir anda yaşayan toplam insan sayısı","TARIH_COGRAFYA"],["NEKTAR","Çiçeklerin arıları ve kelebekleri kendilerine çekmek için salgıladığı tatlı sıvı, bal özü","BILIM_DOGA"],["NOTER","Sözleşme ve vekaletname gibi belgelere resmiyet kazandıran hukuk görevlisi","GENEL_SOZLUK"],["NEWTON","Ağaçtan düşen elmayla kütle çekim yasasını formüle ettiği anlatılan İngiliz bilim insanı","BILIM_DOGA"]],"O":[["OLİMPİYAT","Beş kıtayı simgeleyen iç içe geçmiş beş halkalı bayrağıyla dört yılda bir yapılan spor oyunları","KULTUR_SANAT_SPOR"],["OZON","Atmosferde Güneş'in zararlı morötesi ışınlarını süzen üç oksijen atomlu gaz tabakası","BILIM_DOGA"],["ORHUN","Türk adının geçtiği ilk Türkçe yazılı metinler olan Moğolistan'daki dikili taşlar (... Yazıtları)","TARIH_COGRAFYA",["ORHUN ABİDELERİ"]],["OTOBİYOGRAFİ","Bir yazarın veya sanatçının kendi hayat hikayesini kendisinin kaleme aldığı eser, öz yaşam öyküsü","KULTUR_SANAT_SPOR"],["OFSAYT","Futbolda pas atıldığı anda hücum oyuncusunun son savunma oyuncusundan ileride bulunması kuralı","KULTUR_SANAT_SPOR"],["OBRUK","Yer altındaki kireç taşı mağaralarının tavanının çökmesiyle oluşan, Konya'da sık görülen derin çukur","TARIH_COGRAFYA"],["OSCAR","Amerikan Sinema Sanatları ve Bilimleri Akademisi tarafından verilen ünlü film ödüllerinin adı","KULTUR_SANAT_SPOR"],["ORKA","'Katil balina' olarak da bilinen, siyah-beyaz renkli en iri yunus türü","BILIM_DOGA"],["OPERA","Sözlerinin tamamı orkestra eşliğinde şarkı olarak söylenen kostümlü sahne eseri","KULTUR_SANAT_SPOR"],["OKSİJEN","Havanın yaklaşık yüzde yirmi birini oluşturan, yanma ve solunum için zorunlu element","BILIM_DOGA"],["ORİGAMİ","Makas ve yapıştırıcı kullanmadan yalnızca kağıt katlayarak figürler yapma Japon sanatı","KULTUR_SANAT_SPOR",["ORIGAMI"]],["OSMANCIK","Çorum'un pirinciyle ünlü ilçesi","TARIH_COGRAFYA"],["OBOA","Orkestraların akort sesini veren, çift kamışlı tahta üflemeli çalgı","KULTUR_SANAT_SPOR"],["OPTİK","Fiziğin ışık olaylarını, aynaları ve mercekleri inceleyen alt dalı","BILIM_DOGA"],["OSLO","Nobel Barış Ödülü töreninin her yıl düzenlendiği Norveç başkenti","TARIH_COGRAFYA"],["OKYANUS","Kıtaları birbirinden ayıran Pasifik, Atlas ve Hint gibi dev su kütlelerinin genel adı","TARIH_COGRAFYA"]],"Ö":[["ÖLÜDENİZ","Muğla'nın Fethiye ilçesinde durgun turkuaz lagünü ve Babadağ yamaç paraşütüyle ünlü belde","TARIH_COGRAFYA"],["ÖZGÜRLÜK","New York limanında elinde meşale tutan dev anıta da adını veren kavram, hürriyet","TARIH_COGRAFYA"],["ÖKLİD","'Geometrinin Babası' olarak anılan İskenderiyeli antik matematikçi","BILIM_DOGA"],["ÖYKÜ","Yaşanmış ya da yaşanabilir olayları yer ve zamana bağlayarak kısa biçimde anlatan yazı türü, hikaye","KULTUR_SANAT_SPOR"],["ÖLÇEK","Harita üzerindeki uzunlukların gerçek uzunluklara göre ne kadar küçültüldüğünü belirten oran","TARIH_COGRAFYA"],["ÖZERKLİK","Bir kurum veya bölgenin iç işlerinde kendi kurallarıyla yönetilme hakkı, muhtariyet","GENEL_SOZLUK"],["ÖNSEZİ","Henüz gerçekleşmemiş bir olayı kanıt olmaksızın önceden hissetme yetisi, altıncı his","GENEL_SOZLUK"],["ÖRS","Orta kulakta çekiç ve üzengi ile birlikte ses titreşimlerini ileten küçük kemiklerden biri","BILIM_DOGA"],["ÖDEMİŞ","Bozdağlar eteğinde kurulu, patatesi ve ipek dokumasıyla ünlü İzmir ilçesi","TARIH_COGRAFYA"],["ÖZGÜVEN","İnsanın kendi yeteneklerine, kararlarına ve değerine duyduğu inanç","GENEL_SOZLUK"],["ÖNSÖZ","Bir kitabın başında eserin amacını ve içeriğini tanıtmak için yazılan sunuş yazısı","KULTUR_SANAT_SPOR"],["ÖNLEM","Kötü veya tehlikeli bir durumu önlemek için önceden yapılan hazırlık, tedbir","GENEL_SOZLUK"],["ÖZEL","Yalnızca bir kişiye veya kuruma ait olan, kamuya açık olmayan, hususi","GENEL_SOZLUK"],["ÖBEK","Birbirine benzer şeylerin oluşturduğu küme, grup","GENEL_SOZLUK"],["ÖDENEK","Bir işin veya kurumun giderlerini karşılamak üzere bütçeden ayrılan para, tahsisat","GENEL_SOZLUK"],["ÖZBEKİSTAN","Semerkant ve Buhara gibi tarihi İpek Yolu şehirlerine sahip Orta Asya Türk cumhuriyeti","TARIH_COGRAFYA"]],"P":[["PAMUKKALE","Kalsiyumlu termal suların oluşturduğu bembeyaz travertenleriyle ünlü Denizli doğa harikası","TARIH_COGRAFYA"],["PİRİ REİS","1513 yılında çizdiği Dünya Haritası ve 'Kitab-ı Bahriye' eseriyle tanınan Osmanlı denizcisi","TARIH_COGRAFYA"],["PASTEUR","Kuduz aşısını bulan ve sütü mikroplardan arındırma yöntemine adını veren Fransız bilim insanı","BILIM_DOGA",["PASTÖR"]],["PİSAGOR","Dik üçgende dik kenarların kareleri toplamının hipotenüsün karesine eşit olduğunu gösteren matematikçi","BILIM_DOGA"],["PERİBACASI","Volkanik tüflerin rüzgar ve sel sularıyla aşınması sonucu oluşan Kapadokya kaya oluşumu","TARIH_COGRAFYA",["PERİ BACASI"]],["PANDOMİM","Hiç söz kullanmadan yalnızca yüz ifadeleri ve beden hareketleriyle sergilenen tiyatro sanatı","KULTUR_SANAT_SPOR"],["PİRİNÇ","Bakır ve çinkonun karıştırılmasıyla elde edilen altın sarısı rengindeki metal alaşım","BILIM_DOGA"],["PENALTI","Futbolda kaleye on bir metre uzaklıktaki noktadan sadece kaleciye karşı kullanılan vuruş","KULTUR_SANAT_SPOR"],["PİYANO","Seksen sekiz tuşa sahip, tokmakların tellere vurmasıyla ses çıkaran büyük çalgı","KULTUR_SANAT_SPOR"],["PALANDÖKEN","Erzurum'da yer alan, Türkiye'nin en önemli kış sporları ve kayak merkezlerinden biri","TARIH_COGRAFYA"],["PUSULA","Yeryüzünün manyetik alanıyla etkileşerek daima kuzeyi gösteren yön bulma aracı","BILIM_DOGA"],["PLÜTON","2006 yılında Uluslararası Astronomi Birliği tarafından 'cüce gezegen' sınıfına alınan gök cismi","BILIM_DOGA"],["PORTRE","Bir kişinin yüzünü ve omuzlarını konu alan resim, fotoğraf veya heykel çalışması","KULTUR_SANAT_SPOR"],["PARADOKS","Görünüşte doğru gibi duran ancak kendi içinde çelişki barındıran ifade, çatışkı","GENEL_SOZLUK"],["PERİYODİK","Kimyasal elementlerin atom numaralarına göre sıralandığı Mendeleyev tablosunun adı (... Tablo)","BILIM_DOGA"],["PRAG","Vltava Nehri ve Astronomik Saat Kulesi ile ünlü Çekya başkenti","TARIH_COGRAFYA"]],"R":[["RÖNESANS","15. yüzyılda İtalya'da başlayıp Avrupa'da bilim ve sanatta 'Yeniden Doğuş'u başlatan dönem","TARIH_COGRAFYA"],["RÖNTGEN","X-ışınlarını keşfederek insan vücudunun içinin görüntülenmesini sağlayan Alman fizikçi","BILIM_DOGA"],["RİZE","Kaçkar Dağları, Ayder Yaylası ve Türkiye çay üretiminin merkezi olmasıyla bilinen ilimiz","TARIH_COGRAFYA"],["RİCHTER","Depremlerin büyüklüğünü ölçmek için kullanılan logaritmik ölçeğe adını veren bilim insanı","BILIM_DOGA"],["REPLİK","Tiyatro veya sinema oyuncularının sahnede birbirlerine söyledikleri sözlerin her biri","KULTUR_SANAT_SPOR"],["RESİTAL","Tek bir sanatçının bir çalgıyla veya şanla verdiği solo konser","KULTUR_SANAT_SPOR"],["RÖVEŞATA","Futbolda oyuncunun havadayken sırtı kaleye dönük biçimde makas hareketiyle yaptığı şut","KULTUR_SANAT_SPOR"],["RADAR","Radyo dalgalarının yansımasıyla uçak ve gemilerin yerini ve hızını saptayan cihaz","BILIM_DOGA"],["REKABET","Aynı amaca ulaşmak isteyen kişi veya kuruluşlar arasındaki yarış, çekişme","GENEL_SOZLUK"],["REÇETE","Doktorun hastaya kullanacağı ilaçları ve dozlarını yazdığı resmi belge","GENEL_SOZLUK"],["REYKJAVİK","Dünyanın en kuzeydeki egemen ülke başkenti olan İzlanda başkenti","TARIH_COGRAFYA"],["RETİNA","Göz küresinin arka duvarını kaplayan ve ışığı algılayan ağ tabaka","BILIM_DOGA"],["REFERANDUM","Önemli bir yasa veya anayasa değişikliği için halk oyuna başvurulması işlemi","GENEL_SOZLUK"],["RUBAİ","Özellikle Ömer Hayyam ile özdeşleşen, dört dizeden oluşan klasik doğu şiiri biçimi","KULTUR_SANAT_SPOR"],["RAKIM","Herhangi bir noktanın deniz seviyesine göre metre cinsinden yüksekliği, yükselti","TARIH_COGRAFYA"],["REHABİLİTASYON","Hastalık veya kaza sonrası kaybedilen bedensel ya da ruhsal yetenekleri yeniden kazandırma tedavisi","BILIM_DOGA"]],"S":[["SAFRANBOLU","Tarihi Osmanlı konaklarıyla UNESCO Dünya Mirası Listesi'nde yer alan Karabük ilçesi","TARIH_COGRAFYA"],["SATÜRN","Etrafındaki belirgin ve görkemli buz-kaya halkalarıyla tanınan Güneş Sistemi gezegeni","BILIM_DOGA"],["SÜMELA","Trabzon Maçka'da sarp bir kayalığa oyularak inşa edilmiş tarihi manastır","TARIH_COGRAFYA"],["SİSMOGRAF","Yer sarsıntılarının şiddetini ve süresini kağıt veya dijital ortamda kaydeden cihaz","BILIM_DOGA"],["SENFONİ","Büyük bir orkestra tarafından çalınmak üzere bestelenmiş çok bölümlü uzun müzik eseri","KULTUR_SANAT_SPOR"],["STETOSKOP","Doktorların kalp atışlarını ve akciğer seslerini dinlemek için kullandığı tıbbi alet","BILIM_DOGA"],["SAMSUN","Atatürk'ün 19 Mayıs 1919'da Bandırma Vapuru ile çıkarak Milli Mücadele'yi başlattığı ilimiz","TARIH_COGRAFYA"],["SATRANÇ","Altmış dört kareli tahta üzerinde şahı mat etmek amacıyla oynanan strateji oyunu","KULTUR_SANAT_SPOR"],["SÜMERLER","Mezopotamya'da çivi yazısını ve tekerleği icat ederek tarihi devirleri başlatan uygarlık","TARIH_COGRAFYA",["SÜMER"]],["SARKIT","Mağara tavanlarından damlayan kireçli suların binlerce yılda oluşturduğu buz saçağı benzeri taş","BILIM_DOGA"],["SÜVEYŞ","Akdeniz ile Kızıldeniz'i birbirine bağlayan Mısır topraklarındaki insan yapımı su kanalı","TARIH_COGRAFYA"],["SEMPOZYUM","Bilim insanlarının veya uzmanların belirli bir konuyu çeşitli yönleriyle tartıştığı bilgi şöleni","GENEL_SOZLUK"],["SUİKAST","Önemli bir devlet adamı veya kişiye yönelik planlı öldürme girişimi","GENEL_SOZLUK",["SÜİKAST"]],["SİLÜET","Bir nesnenin veya kişinin yalnızca kenar çizgileriyle tek renkli gölge olarak görünen görüntüsü","KULTUR_SANAT_SPOR",["SİLUET"]],["SALDA","Bembeyaz kumsalı ve Mars yüzeyine benzer mineral yapısıyla ünlü Burdur gölü","TARIH_COGRAFYA"],["SMOKİN","Resmi davetlerde papyon ve kuşakla giyilen saten yakalı erkek gece takım elbisesi","GENEL_SOZLUK"]],"Ş":[["ŞANLIURFA","Göbeklitepe, Balıklıgöl ve sıra geceleriyle ünlü 'Peygamberler Şehri' ilimiz","TARIH_COGRAFYA"],["ŞEBNEM","Sabahları yaprak ve çimenlerin üzerinde oluşan küçük su damlacıkları, çiy","BILIM_DOGA"],["ŞİLİ","Güney Amerika'nın Pasifik kıyısı boyunca ince uzun bir şerit halinde uzanan ülke","TARIH_COGRAFYA"],["ŞAHMERAN","Başı insan, gövdesi yılan biçiminde tasvir edilen Anadolu halk efsanesi figürü","KULTUR_SANAT_SPOR"],["ŞÖVALYE","Orta Çağ Avrupa'sında zırh giyen ve kral ya da derebeyine bağlı atlı soylu savaşçı","TARIH_COGRAFYA"],["ŞİNİTSEL","İnce dövülmüş etin galeta ununa bulanıp kızartılmasıyla yapılan Avusturya kökenli yemek","GENEL_SOZLUK",["ŞNİTZEL"]],["ŞAM","Tarih boyunca Emeviler dahil birçok devlete merkezlik yapmış Suriye başkenti","TARIH_COGRAFYA"],["ŞECERE","Bir ailenin geçmiş kuşaklarını dal budak halinde gösteren soy ağacı","TARIH_COGRAFYA"],["ŞİZOFRENİ","Gerçeklik algısının bozulması ve sanrılarla seyreden ağır psikiyatrik rahatsızlık","BILIM_DOGA"],["ŞANTİYE","Bina, yol veya baraj gibi büyük bir inşaatın sürdüğü çalışma alanı","GENEL_SOZLUK"],["ŞİNASİ","'Şair Evlenmesi' adlı ilk Türkçe tiyatro eserini kaleme alan Tanzimat edebiyatçısı","KULTUR_SANAT_SPOR"],["ŞELALE","Bir akarsuyun yüksek bir kayalıktan dökülerek oluşturduğu çağlayan","TARIH_COGRAFYA"],["ŞAMPİYON","Ulusal veya uluslararası bir turnuvayı birincilikle tamamlayan sporcu ya da takım","KULTUR_SANAT_SPOR"],["ŞİFRE","Gizli bir bilgiyi yalnızca yetkili kişilerin okuyabileceği biçime dönüştüren anahtar, parola","GENEL_SOZLUK"],["ŞEF","Bir orkestrayı baget adı verilen çubukla yöneten müzik yönetmeni veya baş aşçı","KULTUR_SANAT_SPOR"],["ŞERİT","Karayollarında araçların düzenli biçimde art arda gitmesi için çizgilerle ayrılmış yol bölümü","GENEL_SOZLUK"],["ŞARJ","Tükenmiş bir pil veya bataryaya yeniden elektrik enerjisi doldurma işlemi","BILIM_DOGA"]],"T":[["TOPKAPI","Fatih Sultan Mehmed tarafından yaptırılan ve Osmanlı padişahlarına 400 yıl ev sahipliği yapan saray","TARIH_COGRAFYA"],["TSUNAMİ","Okyanus tabanındaki deprem veya volkan patlamasıyla oluşan dev kıyı dalgaları","BILIM_DOGA"],["TRUVA","Çanakkale sınırlarında yer alan, tahta at efsanesi ve Homeros'un İlyada'sıyla ünlü antik kent","TARIH_COGRAFYA",["TROYA"]],["TELESKOP","Uzaktaki yıldız ve gök cisimlerini yakınlaştırarak gözlemlemeye yarayan optik alet","BILIM_DOGA"],["TUNDRA","Kutup altı bölgelerde yılın büyük kısmında toprağı donmuş halde bulunan ağaçsız bitki örtüsü","TARIH_COGRAFYA"],["TİRBUŞON","Mantar tıpalı şişeleri açmak için kullanılan burgu biçimli el aleti","GENEL_SOZLUK"],["TAÇMAHAL","Babür İmparatoru Şah Cihan'ın eşi Mümtaz Mahal anısına Hindistan'da yaptırdığı beyaz mermer anıt","TARIH_COGRAFYA",["TAÇ MAHAL"]],["TRAVERTEN","Kalsiyum karbonatlı termal suların çökelmesiyle oluşan basamaklı beyaz kayaç, Pamukkale taşı","BILIM_DOGA"],["TEKVANDO","Ayak vuruşlarının ön planda olduğu, Güney Kore kökenli olimpik savunma sporu","KULTUR_SANAT_SPOR"],["TUĞRA","Osmanlı padişahlarının ferman ve paralarda kullanılan özel sanatsal imzası","TARIH_COGRAFYA"],["TERMODİNAMİK","Fiziğin ısı, iş, sıcaklık ve enerji dönüşümlerini inceleyen dalı","BILIM_DOGA"],["TRİATLON","Sporcuların ara vermeden sırasıyla yüzme, bisiklet ve koşu etaplarını tamamladığı dayanıklılık sporu","KULTUR_SANAT_SPOR"],["TOKYO","Dünyanın en kalabalık metropollerinden biri olan Japonya başkenti","TARIH_COGRAFYA"],["TEFEKKÜR","Bir konu üzerinde derinlemesine ve kapsamlı biçimde düşünme, fikir yürütme","GENEL_SOZLUK"],["TURNUSOL","Bir çözeltinin asit mi yoksa baz mı olduğunu renk değiştirerek gösteren ayraç kağıdı","BILIM_DOGA"],["TAMBUR","Uzun saplı, yuvarlak gövdeli, klasik Türk müziğinin en temel telli çalgılarından biri","KULTUR_SANAT_SPOR",["TANBUR"]]],"U":[["ULUDAĞ","Bursa'da yer alan, antik çağda 'Olympos' adıyla bilinen Türkiye'nin ünlü kış turizmi dağı","TARIH_COGRAFYA"],["URANÜS","Yörüngesinde yan yatmış bir varil gibi dönmesiyle bilinen Güneş Sistemi'nin yedinci gezegeni","BILIM_DOGA"],["UNESCO","Dünya kültür ve doğa miraslarını koruma altına alan Birleşmiş Milletler eğitim, bilim ve kültür örgütü","KULTUR_SANAT_SPOR"],["URARTULAR","Başkenti Tuşpa (Van) olan, kaleleri ve sulama kanallarıyla ünlü Doğu Anadolu uygarlığı","TARIH_COGRAFYA",["URARTU"]],["UD","Kısa saplı, geniş armudi gövdeli ve perdesiz olan klasik Türk ve Arap müziği çalgısı","KULTUR_SANAT_SPOR",["UT"]],["UFUK","Düzlükte veya denizde gökyüzü ile yeryüzünün birleşmiş gibi göründüğü çizgi","TARIH_COGRAFYA"],["ULAK","Eski dönemlerde haber ve mektupları atla hızla ulaştıran haberci","TARIH_COGRAFYA"],["UZUNGÖL","Vadinin önünün heyelanla kapanması sonucu oluşan, Trabzon Çaykara'daki ünlü turistik göl","TARIH_COGRAFYA"],["UKULELE","Hawaii adalarına özgü, gitara benzeyen dört telli küçük müzik aleti","KULTUR_SANAT_SPOR"],["ULTRASON","İnsan kulağının duyamayacağı yüksek frekanslı ses dalgalarıyla çalışan tıbbi görüntüleme yöntemi","BILIM_DOGA"],["UYAK","Şiirde dize sonlarındaki ses benzerliği, kafiye","KULTUR_SANAT_SPOR"],["UYGARLIK","Bir ülke veya toplumun maddi ve manevi varlıklarının, bilim ve sanat birikiminin bütünü, medeniyet","TARIH_COGRAFYA"],["USTURLAP","Orta Çağ'da gök cisimlerinin yüksekliğini ölçüp yön ve zaman bulmada kullanılan astronomi aleti","BILIM_DOGA"],["UYDU","Bir gezegenin çekim alanında kalarak onun çevresinde dolanan doğal veya yapay cisim, peyk","BILIM_DOGA"],["URUGUAY","1930 yılında düzenlenen ilk FIFA Dünya Kupası'na ev sahipliği yapıp şampiyon olan Güney Amerika ülkesi","KULTUR_SANAT_SPOR"],["UŞAK","Tarihte ilk kez elektriğin kullanıldığı şehirlerimizden biri olan, Karun Hazineleri ve battaniyesiyle ünlü ilimiz","TARIH_COGRAFYA"]],"Ü":[["ÜRGÜP","Üç Güzeller peri bacaları ve taş otelleriyle ünlü Nevşehir ilçesi","TARIH_COGRAFYA"],["ÜZENGİ","At binerken ayağın basıldığı demir halka ve aynı zamanda insan vücudundaki en küçük kulak kemiği","BILIM_DOGA"],["ÜRDÜN","Kaya içine oyulmuş antik Petra kentine ve Lut Gölü kıyılarına sahip Orta Doğu ülkesi","TARIH_COGRAFYA"],["ÜTOPYA","Gerçekleşmesi imkansız görünen, kusursuz ve hayali toplum düzeni tasarımı","KULTUR_SANAT_SPOR"],["ÜNİVERSİTE","Fakülte ve enstitülerden oluşan, bilimsel araştırma ve yükseköğretim yapılan kurum","GENEL_SOZLUK"],["ÜSKÜDAR","Kız Kulesi'nin kıyısında yer aldığı, İstanbul'un Anadolu yakasındaki tarihi ilçe","TARIH_COGRAFYA"],["ÜSLUP","Bir yazarın veya sanatçının dilini, fırçasını ya da anlatımını kullanış biçimi, tarz, stil","KULTUR_SANAT_SPOR"],["ÜÇGEN","İç açılarının toplamı yüz seksen derece olan üç kenarlı geometrik şekil","BILIM_DOGA"],["ÜVERTÜR","Opera veya operetlerde perde açılmadan önce orkestranın çaldığı giriş müziği","KULTUR_SANAT_SPOR",["UVERTÜR"]],["ÜLFET","Yakın dostluk kurma, kaynaşma ve alışma anlamlarına gelen kelime","GENEL_SOZLUK"],["ÜLTİMATOM","Bir devletin başka bir devlete isteklerini kabul ettirmek için süre vererek gönderdiği kesin nota","TARIH_COGRAFYA"],["ÜNVAN","Bir kimsenin mesleği veya makamı dolayısıyla taşıdığı saygı ve tanıtma sanı, san","GENEL_SOZLUK",["UNVAN"]],["ÜLKER","Boğa takımyıldızında çıplak gözle seçilebilen ünlü açık yıldız kümesinin Türkçe adı, Süreyya","BILIM_DOGA"],["ÜZÜM","Bağcılıkla yetiştirilen, pekmezi, sirkesi ve kurusu yapılan salkım meyve","BILIM_DOGA"],["ÜÇADIM","Atletizmde sıçrama, adım ve atlama aşamalarından oluşan uzunluk atlama branşı (... Atlama)","KULTUR_SANAT_SPOR",["ÜÇ ADIM"]],["ÜNİFORMA","Aynı meslek, okul veya askeri birlikte bulunanların giydiği tek tip resmi kıyafet","GENEL_SOZLUK"]],"V":[["VAN","Akdamar Adası, ters lalesi, kedisi ve kahvaltısıyla ünlü Doğu Anadolu ilimiz","TARIH_COGRAFYA"],["VENEDİK","Yüzden fazla küçük ada üzerine kurulu, kanalları ve maskeli karnavalıyla ünlü İtalyan kenti","TARIH_COGRAFYA"],["VENÜS","Yoğun karbondioksit atmosferi nedeniyle Güneş Sistemi'nin en sıcak gezegeni, Çoban Yıldızı","BILIM_DOGA"],["VATİKAN","Roma şehri içinde yer alan, yüzölçümü bakımından dünyanın en küçük bağımsız devleti","TARIH_COGRAFYA"],["VİVALDİ","'Dört Mevsim' adlı keman konçertolarıyla tanınan İtalyan Barok dönem bestecisi","KULTUR_SANAT_SPOR"],["VEZÜV","MS 79 yılında patlayarak antik Pompeii kentini küller altında bırakan İtalya'daki yanardağ","TARIH_COGRAFYA"],["VİYOLONSEL","Çello olarak da bilinen, yaylı çalgılar ailesinin bas-tenor sesli üyesi","KULTUR_SANAT_SPOR"],["VİYANA","Osmanlı tarihinde iki kez kuşatılan, klasik müziğin başkenti sayılan Avusturya başkenti","TARIH_COGRAFYA"],["VATOZ","Yassı gövdesi ve kamçı gibi kuyruğuyla deniz tabanında süzülerek yüzen kıkırdaklı balık","BILIM_DOGA"],["VETO","Bir kurul veya devlet başkanının alınan bir kararı reddetme yetkisi","GENEL_SOZLUK"],["VİYADÜK","Derin vadileri veya nehir yataklarını aşmak için yüksek ayaklar üzerine kurulan uzun köprü","TARIH_COGRAFYA"],["VELODROM","Pist bisikleti yarışlarının yapıldığı eğimli oval spor arenası","KULTUR_SANAT_SPOR"],["VİRÜS","Yalnızca canlı bir konak hücrenin içine girdiğinde çoğalabilen mikroskobik enfeksiyon etkeni","BILIM_DOGA"],["VAKIF","Hayır işleri için bir mal veya mülkün süresiz olarak toplum yararına tahsis edildiği kuruluş","TARIH_COGRAFYA"],["VALS","Üç dörtlük ritimle eşlerin dönerek yaptığı, Viyana ile özdeşleşmiş salon dansı","KULTUR_SANAT_SPOR"],["VERTİGO","İç kulaktaki denge kristallerinin oynaması gibi nedenlerle oluşan şiddetli baş dönmesi rahatsızlığı","BILIM_DOGA"]],"Y":[["YEREBATAN","İstanbul Sultanahmet'te Medusa başlı sütunlarıyla ünlü Bizans su sarnıcı (... Sarnıcı)","TARIH_COGRAFYA"],["YUNUS EMRE","'Sevelim sevilelim, dünya kimseye kalmaz' dizelerinin sahibi büyük Anadolu mutasavvıfı ve halk şairi","KULTUR_SANAT_SPOR"],["YERÇEKİMİ","Gezegenlerin ve kütleli cisimlerin diğer cisimleri merkeze doğru çekme kuvveti","BILIM_DOGA",["YER ÇEKİMİ"]],["YARIMADA","Üç tarafı sularla çevrili, yalnız bir tarafı ana karaya bağlı kara parçası","TARIH_COGRAFYA"],["YEDİGÖLLER","Bolu il sınırlarında yer alan, özellikle sonbahar renkleriyle ünlü milli parkımız","TARIH_COGRAFYA"],["YELPAZE","Sıcak havalarda sallayarak serinlemek için kullanılan katlanabilir el gereci","GENEL_SOZLUK"],["YEŞİLÇAM","Beyoğlu'ndaki bir sokaktan adını alan, Türk sinemasının klasik dönemine verilen ad","KULTUR_SANAT_SPOR"],["YÖRÜNGE","Bir gök cisminin başka bir gök cisminin çekim etkisi altında izlediği elips biçimli yol","BILIM_DOGA"],["YENİÇERİ","Osmanlı Devleti'nde kapıkulu ocaklarının piyade sınıfını oluşturan merkez askeri","TARIH_COGRAFYA"],["YILKI","Doğada başıboş ve özgürce sürü halinde yaşayan yabani atlara Anadolu'da verilen ad","BILIM_DOGA"],["YAPBOZ","Çok sayıda girintili çıkıntılı parçayı birleştirerek bütünü oluşturma bulmacası, puzzle","GENEL_SOZLUK"],["YELKOVAN","Mekanik saatlerde dakikaları gösteren uzun ibre","GENEL_SOZLUK"],["YUNANİSTAN","Antik Olimpiyat Oyunları'nın doğduğu, başkenti Atina olan komşu ülke","TARIH_COGRAFYA"],["YAKAMOZ","Ay ışığının veya uyaranların etkisiyle geceleyin deniz yüzeyinde oluşan biyolüminesans parıltısı","BILIM_DOGA"],["YANKI","Ses dalgalarının sert bir yüzeye çarpıp kaynağa geri dönmesiyle duyulan tekrar sesi, eko","BILIM_DOGA"],["YAZIT","Taş veya mermer üzerine kazınmış tarihi metin, kitabe","TARIH_COGRAFYA"]],"Z":[["ZEUGMA","Gaziantep'in Nizip ilçesinde Fırat kıyısında kurulan, Çingene Kızı mozaiğiyle ünlü antik kent","TARIH_COGRAFYA"],["ZÜMRÜT","Beril mineralinin kromla renklenmiş parlak yeşil ve çok değerli mücevher türü","BILIM_DOGA"],["ZONGULDAK","Türkiye'de taş kömürü yataklarının bulunduğu başlica Batı Karadeniz ilimiz","TARIH_COGRAFYA"],["ZEYBEK","Ege Bölgesi'nde efelerin kollarını kartal kanadı gibi açarak oynadığı ağır ve vakur halk oyunu","KULTUR_SANAT_SPOR"],["ZÜRAFA","Afrika savanlarında yaşayan, yeryüzünün boyu en uzun kara hayvanı","BILIM_DOGA"],["ZODYAK","Gökyüzünde Güneş'in yıl boyunca geçtiği varsayılan on iki takımyıldızlık burçlar kuşağı","BILIM_DOGA"],["ZEMBİL","Saz veya kamış liflerinden örülmüş saplı alışveriş ve taşıma sepeti","GENEL_SOZLUK"],["ZÜRİH","İsviçre'nin bankacılık ve finans merkezi olan en kalabalık şehri","TARIH_COGRAFYA"],["ZANAAT","El ustalığı ve deneyim gerektiren marangozluk, bakırcılık gibi maddi üretim mesleği","GENEL_SOZLUK"],["ZİGON","Birbirinin altına geçecek şekilde boy boy tasarlanmış üçlü veya dörtlü sehpa takımı","GENEL_SOZLUK"],["ZÜBEYDE","Mustafa Kemal Atatürk'ün İzmir Karşıyaka'da anıt mezarı bulunan annesinin adı (... Hanım)","TARIH_COGRAFYA"],["ZEPLİN","İçi hafif gazla doldurulmuş, motorlu ve dümenli puro biçiminde dev hava gemisi","TARIH_COGRAFYA"],["ZENCEFİL","Kış çaylarında ve baharat olarak kullanılan keskin aromalı yumru kök bitki","BILIM_DOGA"],["ZİRVE","Bir dağın en yüksek noktası veya devlet başkanlarının katıldığı üst düzey toplantı, doruk","GENEL_SOZLUK"],["ZIRH","Savaşçıları veya askeri araçları mermi ve darbelerden korumak için yapılan çelik kaplama","TARIH_COGRAFYA"],["ZAMANAŞIMI","Kanunda belirtilen süre geçtikten sonra dava açma veya ceza verme hakkının düşmesi, müruruzaman","GENEL_SOZLUK",["ZAMAN AŞIMI"]]]};
+const THEMES = ["wordloop_cream", "pure_white", "wordloop_dark", "seka_minimal", "sage", "latte", "oled", "obs_clean"];
+
+const STORE = {
+  // Permanent leaderboard key (migrates previous versions automatically, NEVER cleared unless user double-clicks reset!)
+  scores: "wordloop_permanent_leaderboard_v1",
+  theme: "wll4_theme",
+  failoverMode: "wll4_failover_mode",
+  ttUser: "wll4_tt_user",
+  provider: "wll4_provider",
+  eulerKey: "wll4_euler_key",
+  bridgeUrl: "wll4_bridge_url",
+  localUrl: "wll4_local_url",
+  accessMode: "wll4_access_mode",
+  minFanLevel: "wll4_min_fan",
+  vipHandles: "wll4_vip_handles",
+  customQuestions: "wll4_custom_q",
+  coinPool: "wll4_coins",
+  pointsCfg: "wll4_points_cfg"
+};
+
+const $ = id => document.getElementById(id);
+const D = {
+  leftLeaderAside:$("leftLeaderAside"), leaderboard:$("leaderboard"), leaderCountBadge:$("leaderCountBadge"),
+  connPillBtn:$("connPillBtn"), connDot:$("connDot"), connLabel:$("connLabel"), quickSwitchSourceBtn:$("quickSwitchSourceBtn"),
+  accessQuickPill:$("accessQuickPill"), muteBtn:$("muteBtn"), themeCycleBtn:$("themeCycleBtn"), scrollSettingsBtn:$("scrollSettingsBtn"),
+  carouselViewport:$("carouselViewport"), carouselTrack:$("carouselTrack"),
+  timerClock:$("timerClock"), timerBar:$("timerBar"),
+  likeGoalBarWrap:$("likeGoalBarWrap"), likeGoalText:$("likeGoalText"), likeGoalFill:$("likeGoalFill"),
+  questionMeta:$("questionMeta"), clueText:$("clueText"), hintSlots:$("hintSlots"),
+  solveWindowBox:$("solveWindowBox"), solveCountBadge:$("solveCountBadge"), solveTimerBadge:$("solveTimerBadge"), solveBarFill:$("solveBarFill"),
+  questionRevealCard:$("questionRevealCard"), revealWordTitle:$("revealWordTitle"), revealTotalCount:$("revealTotalCount"),
+  revealWinnersList:$("revealWinnersList"), revealMoreInfo:$("revealMoreInfo"),
+  dockLeftBtn:$("dockLeftBtn"), hostInput:$("hostInput"), dockActionBtn:$("dockActionBtn"),
+  cntCorrect:$("cntCorrect"), cntWrong:$("cntWrong"), cntPass:$("cntPass"), microToast:$("microToast"),
+
+  settingsSection:$("settingsSection"), toggleLeftLbBtn:$("toggleLeftLbBtn"), backToGameBtn:$("backToGameBtn"),
+  secretAnswerBox:$("secretAnswerBox"), hostAnswer:$("hostAnswer"), hostAliases:$("hostAliases"), blurAnswerToggle:$("blurAnswerToggle"),
+  startBtn:$("startBtn"), pauseBtn:$("pauseBtn"), hostHintBtn:$("hostHintBtn"), hostWrongBtn:$("hostWrongBtn"),
+  autoBtn:$("autoBtn"), ttsBtn:$("ttsBtn"), themeSelect:$("themeSelect"), simBtn:$("simBtn"),
+
+  tiktokUsername:$("tiktokUsername"), connectNowBtn:$("connectNowBtn"), internetProvider:$("internetProvider"),
+  eulerKeyGroup:$("eulerKeyGroup"), eulerApiKey:$("eulerApiKey"),
+  bridgeUrlGroup:$("bridgeUrlGroup"), bridgeWsUrl:$("bridgeWsUrl"), copyBridgeCodeBtn:$("copyBridgeCodeBtn"),
+  localTikfinityUrl:$("localTikfinityUrl"),
+  stViewers:$("stViewers"), stComments:$("stComments"), stLikes:$("stLikes"), stDiamonds:$("stDiamonds"),
+
+  pt1:$("pt1"), pt2:$("pt2"), pt3:$("pt3"), pt4_5:$("pt4_5"), pt6_10:$("pt6_10"), ptRest:$("ptRest"),
+  solveWindowSec:$("solveWindowSec"), revealTiming:$("revealTiming"), alwaysShowSlots:$("alwaysShowSlots"),
+
+  accessMode:$("accessMode"), fanLevelSettingGroup:$("fanLevelSettingGroup"), minFanLevel:$("minFanLevel"),
+  modsBypass:$("modsBypass"), countGifterLevel:$("countGifterLevel"), prefixFilter:$("prefixFilter"),
+  vipAddInput:$("vipAddInput"), vipAddBtn:$("vipAddBtn"), vipTagsWrap:$("vipTagsWrap"),
+
+  categoryFilter:$("categoryFilter"), roundDuration:$("roundDuration"),
+  likeBonusAction:$("likeBonusAction"), likeGoalTarget:$("likeGoalTarget"),
+  sharedCoinsDisplay:$("sharedCoinsDisplay"), timeCost:$("timeCost"), hintCost:$("hintCost"),
+  customLetter:$("customLetter"), customAnswer:$("customAnswer"), customClue:$("customClue"), addCustomQBtn:$("addCustomQBtn"), customQInfo:$("customQInfo"),
+
+  scorePlayer:$("scorePlayer"), scoreAmount:$("scoreAmount"), scorePlus:$("scorePlus"), scoreMinus:$("scoreMinus"),
+  exportScoresBtn:$("exportScoresBtn"), clearScoresBtn:$("clearScoresBtn"),
+  passVoteLimit:$("passVoteLimit"), autoDelay:$("autoDelay"), log:$("log"),
+
+  fx:$("fx"), summaryOverlay:$("summaryOverlay"), summaryIcon:$("summaryIcon"), summaryTitle:$("summaryTitle"), summarySub:$("summarySub"),
+  sumCorrect:$("sumCorrect"), sumWrong:$("sumWrong"), sumPass:$("sumPass"), sumPlayers:$("sumPlayers"),
+  mvpList:$("mvpList"), wordHistoryList:$("wordHistoryList"), summaryCloseBtn:$("summaryCloseBtn"), summaryNextBtn:$("summaryNextBtn")
+};
+
+// Game & Stream State
+let items = [];
+let currentIndex = 0;
+let totalTime = 300, remainingTime = 300, timerInterval = null;
+let isGameOver = true, isPaused = false, isMuted = false, ttsEnabled = false;
+let solvePhase = "idle"; // "idle" | "collecting" | "revealing"
+let solveWindowTimer = null, solveWindowTick = null, revealCardTimer = null;
+let solveEndTime = 0, solveDurationMs = 10000;
+
+let participantsSet = new Set();
+let seenMsgIds = new Set();
+let userLastGuessAt = {};
+let roundScores = {};
+let recentAnswers = {};
+let customQuestions = {};
+let vipHandles = [...DEFAULT_VIP_HANDLES];
+let scores = {}; // PERMANENT LEADERBOARD
+let sharedCoinBank = 0;
+let likeProgress = 0, totalStreamComments = 0, totalStreamLikes = 0, totalStreamDiamonds = 0;
+let resetConfirmArmed = false, resetConfirmTimer = null;
+
+// Smart Dual-Source Connection State ("auto" | "internet" | "local")
+let failoverMode = "auto";
+let activeSource = "none"; // "internet" | "local" | "none"
+let socket = null, connectTimeout = null, reconnectTimer = null, internetRetryTimer = null, allowReconnect = true;
+let autoEnabled = false, autoTimer = null, autoCountdownTimer = null;
+let audioCtx = null, simTimers = [], toastTimer = null;
+
+// String & Turkish Normalization
+function upper(v) { return String(v ?? "").trim().replace(/\s+/g, " ").toLocaleUpperCase("tr-TR"); }
+function cmp(v) {
+  return upper(v)
+    .replace(/Â/g,"A").replace(/Î/g,"I").replace(/Û/g,"U")
+    .replace(/Ç/g,"C").replace(/Ğ/g,"G").replace(/İ/g,"I").replace(/Ö/g,"O").replace(/Ş/g,"S").replace(/Ü/g,"U")
+    .replace(/[^A-Z0-9 ]/g,"").replace(/\s+/g," ").trim();
+}
+function compactCmp(v) { return cmp(v).replace(/ /g, ""); }
+function escapeHtml(s) { return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[c])); }
+function normalizeHandle(raw) { return String(raw || "").trim().replace(/^@+/, "").replace(/\s+/g, "").toLocaleLowerCase("tr-TR"); }
+
+function toast(msg, ms=3200) {
+  D.microToast.textContent = msg;
+  if (toastTimer) clearTimeout(toastTimer);
+  if (ms > 0) toastTimer = setTimeout(() => { D.microToast.textContent = ""; }, ms);
+}
+function logFeed(tag, htmlMsg) {
+  const d = document.createElement("div");
+  d.innerHTML = `<b>${escapeHtml(tag)}:</b> ${htmlMsg}`;
+  D.log.prepend(d);
+  while (D.log.children.length > 30) D.log.lastElementChild.remove();
+}
+
+// ==========================================================================
+// YENİ KADEMELİ PUANLAMA MOTORU
+// 1.=50, 2.=40, 3.=30, 4-5.=20, 6-10.=10, 11+ (tüm bilenler)=5
+// Ayrıcalıklı (@) kullanıcılar kaçıncı bilirse bilsin her zaman EN YÜKSEK PUAN (50)!
+// ==========================================================================
+function getPointTiers() {
+  const p1 = Math.max(1, Number(D.pt1.value) || 50);
+  const p2 = Math.max(1, Number(D.pt2.value) || 40);
+  const p3 = Math.max(1, Number(D.pt3.value) || 30);
+  const p4_5 = Math.max(1, Number(D.pt4_5.value) || 20);
+  const p6_10 = Math.max(1, Number(D.pt6_10.value) || 10);
+  const pRest = Math.max(1, Number(D.ptRest.value) || 5);
+  const maxPt = Math.max(p1, p2, p3, p4_5, p6_10, pRest);
+  return { p1, p2, p3, p4_5, p6_10, pRest, maxPt };
+}
+
+function calculateSolverPoints(zeroBasedRank, isVip, isHost) {
+  if (isHost) return 0;
+  const t = getPointTiers();
+  if (isVip) return t.maxPt; // Ayrıcalıklı kullanıcı her doğru cevabına en yüksek puanı alır!
+  const rank = zeroBasedRank + 1;
+  if (rank === 1) return t.p1;
+  if (rank === 2) return t.p2;
+  if (rank === 3) return t.p3;
+  if (rank === 4 || rank === 5) return t.p4_5;
+  if (rank >= 6 && rank <= 10) return t.p6_10;
+  return t.pRest; // 11-50 ve sonraki tüm doğru bilenler 5'er puan alır!
+}
+
+function savePointsConfig() {
+  try { localStorage.setItem(STORE.pointsCfg, JSON.stringify(getPointTiers())); } catch {}
+}
+function loadPointsConfig() {
+  try {
+    const c = JSON.parse(localStorage.getItem(STORE.pointsCfg) || "null");
+    if (c && typeof c === "object") {
+      if (c.p1) D.pt1.value = c.p1;
+      if (c.p2) D.pt2.value = c.p2;
+      if (c.p3) D.pt3.value = c.p3;
+      if (c.p4_5) D.pt4_5.value = c.p4_5;
+      if (c.p6_10) D.pt6_10.value = c.p6_10;
+      if (c.pRest) D.ptRest.value = c.pRest;
+    }
+  } catch {}
+}
+
+// ==========================================================================
+// KALICI LİDERLİK TABLOSU (SİZ SIFIRLAYANA KADAR ASLA SİLİNMEZ)
+// ==========================================================================
+function loadPermanentScores() {
+  try {
+    const current = JSON.parse(localStorage.getItem(STORE.scores) || "null");
+    if (current && typeof current === "object" && Object.keys(current).length > 0) return current;
+    // Migrate from older versions if present so no past scores are ever lost
+    for (const legacyKey of ["wll3_scores", "wll2_scores", "wll_scores_v1"]) {
+      const old = JSON.parse(localStorage.getItem(legacyKey) || "null");
+      if (old && typeof old === "object" && Object.keys(old).length > 0) {
+        localStorage.setItem(STORE.scores, JSON.stringify(old));
+        return old;
+      }
+    }
+  } catch {}
+  return {};
+}
+
+function savePermanentScores() {
+  try { localStorage.setItem(STORE.scores, JSON.stringify(scores)); } catch {}
+}
+
+function addScore(playerLabel, amount) {
+  const pts = Math.max(0, Math.round(Number(amount) || 0));
+  if (!pts) return;
+  const key = String(playerLabel || "İzleyici").trim();
+  scores[key] = (Number(scores[key]) || 0) + pts;
+  savePermanentScores();
+  renderScores();
+}
+
+function renderScores() {
+  D.leaderboard.innerHTML = "";
+  const entries = Object.entries(scores)
+    .filter(([, s]) => Number(s) > 0)
+    .sort((a, b) => Number(b[1]) - Number(a[1]) || a[0].localeCompare(b[0], "tr-TR"));
+
+  D.leaderCountBadge.textContent = `${entries.length} Kişi`;
+
+  if (!entries.length) {
+    const li = document.createElement("li");
+    li.style.justifyContent = "center";
+    li.style.color = "var(--ink-muted)";
+    li.textContent = "Henüz puan kazanan yok";
+    D.leaderboard.append(li);
+    return;
+  }
+
+  entries.slice(0, 100).forEach(([name, pts], idx) => {
+    const li = document.createElement("li");
+    if (idx === 0) li.className = "top-1";
+    const vip = isPrivilegedHandle(name, name);
+    li.innerHTML = `
+      <span class="l-left">
+        <span class="l-rank">${idx + 1}</span>
+        <span class="l-name">${escapeHtml(name)}${vip ? " 👑" : ""}</span>
+      </span>
+      <span class="l-pts">${pts}</span>
+    `;
+    D.leaderboard.append(li);
+  });
+}
+
+function handleDoubleConfirmReset() {
+  if (!resetConfirmArmed) {
+    resetConfirmArmed = true;
+    D.clearScoresBtn.textContent = "⚠️ Emin misin? Silmek için tekrar bas!";
+    resetConfirmTimer = setTimeout(() => {
+      resetConfirmArmed = false;
+      D.clearScoresBtn.textContent = "🗑 Liderliği Sıfırla";
+    }, 4000);
+    return;
+  }
+  clearTimeout(resetConfirmTimer);
+  resetConfirmArmed = false;
+  D.clearScoresBtn.textContent = "🗑 Liderliği Sıfırla";
+  scores = {};
+  savePermanentScores();
+  renderScores();
+  toast("🗑 Liderlik tablosu sıfırlandı.");
+  logFeed("SİSTEM", "Kalıcı liderlik tablosu yayıncı tarafından sıfırlandı.");
+}
+
+// ==========================================================================
+// AYRICALIKLI @KULLANICI_ADI SİSTEMİ & KATILIM FİLTRESİ
+// ==========================================================================
+function isPrivilegedHandle(handle, displayName="") {
+  const h = normalizeHandle(handle);
+  const d = normalizeHandle(displayName);
+  return vipHandles.some(v => {
+    const nv = normalizeHandle(v);
+    return nv && (h === nv || (!h && d === nv));
+  });
+}
+
+function loadVipHandles() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORE.vipHandles) || "null");
+    if (Array.isArray(saved) && saved.length) {
+      vipHandles = [...new Set([...DEFAULT_VIP_HANDLES, ...saved.map(normalizeHandle).filter(Boolean)])];
+    } else {
+      vipHandles = [...DEFAULT_VIP_HANDLES];
+    }
+  } catch { vipHandles = [...DEFAULT_VIP_HANDLES]; }
+  renderVipChips();
+}
+
+function saveVipHandles() {
+  try { localStorage.setItem(STORE.vipHandles, JSON.stringify(vipHandles)); } catch {}
+}
+
+function renderVipChips() {
+  D.vipTagsWrap.innerHTML = "";
+  vipHandles.forEach(h => {
+    const sp = document.createElement("span");
+    sp.className = "vip-chip";
+    const locked = h === "selami_krdnz";
+    sp.innerHTML = `👑 @${escapeHtml(h)}${locked ? "" : ' <button type="button" title="Kaldır">✕</button>'}`;
+    if (!locked) {
+      sp.querySelector("button").onclick = () => {
+        vipHandles = vipHandles.filter(x => x !== h);
+        saveVipHandles();
+        renderVipChips();
+        renderScores();
+      };
+    }
+    D.vipTagsWrap.append(sp);
+  });
+}
+
+function extractIdentity(userObj) {
+  const u = userObj || {};
+  const rawUnique = u.uniqueId || u.unique_id || u.username || u.displayId || u.user?.uniqueId || u.user?.username || "";
+  const handle = normalizeHandle(rawUnique);
+  const rawNick = u.nickname || u.nickName || u.displayName || u.user?.nickname || u.user?.nickName || rawUnique || "İzleyici";
+  const displayName = String(rawNick).trim().replace(/^@+/, "") || "İzleyici";
+  const key = handle ? ("@" + handle) : displayName.toLocaleLowerCase("tr-TR");
+  const label = handle ? `@${handle}` : displayName;
+  return { handle, displayName, key, label };
+}
+
+function extractViewerProfile(u) {
+  let fanLevel = 0;
+  const cands = [u.teamMemberLevel, u.fanClubLevel, u.fansLevel, u.clubLevel, u.userDetails?.teamMemberLevel, u.user?.fanClub?.data?.level];
+  for (const v of cands) { const n = Number(v); if (Number.isFinite(n) && n > fanLevel) fanLevel = n; }
+  const badges = u.userBadges || u.badges || u.badgeList || u.user?.badgeList || [];
+  if (Array.isArray(badges)) {
+    for (const b of badges) {
+      if (!b) continue;
+      const bt = String(b.type || b.badgeSceneType || b.name || b.combine?.str || "").toLowerCase();
+      const lv = Number(b.level ?? b.fanClubLevel ?? b.combine?.Middle?.fontSize ?? 0);
+      if (Number.isFinite(lv) && lv > 0 && (bt.includes("fan") || bt.includes("team") || bt.includes("club") || Number(b.badgeSceneType) === 10)) {
+        if (lv > fanLevel) fanLevel = lv;
+      }
+    }
+  }
+  const gifterLvl = Number(u.gifterLevel ?? u.payGrade ?? u.user?.payGrade?.level ?? 0) || 0;
+  if (D.countGifterLevel.checked && gifterLvl > fanLevel) fanLevel = gifterLvl;
+  const isMod = Boolean(u.isModerator || u.isAdmin || u.user?.isModerator);
+  const isSub = Boolean(u.isSubscriber || Number(u.subMonth) > 0 || u.user?.isSubscribe);
+  const isFollower = Boolean(Number(u.followRole) >= 1 || u.isFollower || Number(u.user?.followInfo?.followStatus) >= 1 || fanLevel > 0 || isSub || isMod);
+  return { fanLevel, isMod, isSub, isFollower };
+}
+
+function canViewerPlay(rawEventData, identity) {
+  if (isPrivilegedHandle(identity.handle, identity.displayName)) return true;
+  const mode = D.accessMode.value;
+  if (mode === "viponly") return false;
+  const prof = extractViewerProfile(rawEventData);
+  if (D.modsBypass.checked && (prof.isMod || prof.isSub)) return true;
+  if (mode === "everyone") return true;
+  if (mode === "followers") return prof.isFollower;
+  if (mode === "subs") return prof.isSub || prof.isMod;
+  if (mode === "fanlevel") return prof.fanLevel >= Math.max(1, Number(D.minFanLevel.value) || 1);
+  return true;
+}
+
+// ==========================================================================
+// AKILLI ÇİFT KAYNAKLI BAĞLANTI MOTORU:
+// ÖNCE İNTERNET (EulerStream / WSS Köprü) ➔ HATA OLURSA OTOMATİK YEREL TİKFİNİTY
+// ==========================================================================
+function setConnIndicator(state, text) {
+  D.connDot.className = "dot" + (state ? " " + state : "");
+  D.connLabel.textContent = text;
+}
+
+function syncFailoverButtons() {
+  document.querySelectorAll("[data-fmode]").forEach(b => {
+    b.classList.toggle("active-mode", b.dataset.fmode === failoverMode);
+  });
+  const labels = { auto: "⇄ Otomatik", internet: "🌐 İnternet", local: "💻 TikFinity" };
+  D.quickSwitchSourceBtn.textContent = labels[failoverMode] || "⇄ Otomatik";
+  D.eulerKeyGroup.classList.toggle("hidden", D.internetProvider.value !== "euler");
+  D.bridgeUrlGroup.classList.toggle("hidden", D.internetProvider.value !== "bridge");
+  try {
+    localStorage.setItem(STORE.failoverMode, failoverMode);
+    localStorage.setItem(STORE.ttUser, normalizeHandle(D.tiktokUsername.value) || "selami_krdnz");
+    localStorage.setItem(STORE.provider, D.internetProvider.value);
+    localStorage.setItem(STORE.eulerKey, D.eulerApiKey.value.trim());
+    localStorage.setItem(STORE.bridgeUrl, D.bridgeWsUrl.value.trim());
+    localStorage.setItem(STORE.localUrl, D.localTikfinityUrl.value.trim());
+  } catch {}
+}
+
+function buildInternetWsUrl() {
+  const cleanUser = normalizeHandle(D.tiktokUsername.value) || "selami_krdnz";
+  const provider = D.internetProvider.value;
+  if (provider === "euler") {
+    const key = D.eulerApiKey.value.trim();
+    if (!key) return null; // No key -> triggers automatic fallback to TikFinity in "auto" mode!
+    const paramName = key.split(".").length === 3 ? "jwtKey" : "apiKey";
+    return `wss://ws.eulerstream.com?uniqueId=${encodeURIComponent(cleanUser)}&${paramName}=${encodeURIComponent(key)}&features.bundleEvents=true`;
+  } else {
+    const base = D.bridgeWsUrl.value.trim();
+    if (!/^wss?:\/\//i.test(base)) return null;
+    const sep = base.includes("?") ? "&" : "?";
+    return `${base}${sep}uniqueId=${encodeURIComponent(cleanUser)}`;
+  }
+}
+
+function cleanupSockets() {
+  if (connectTimeout) { clearTimeout(connectTimeout); connectTimeout = null; }
+  if (reconnectTimer) { clearTimeout(reconnectTimer); reconnectTimer = null; }
+  if (socket) {
+    socket.onopen = socket.onmessage = socket.onerror = socket.onclose = null;
+    try { socket.close(); } catch {}
+    socket = null;
+  }
+}
+
+function connectSmart(preferredTarget=null) {
+  cleanupSockets();
+  syncFailoverButtons();
+
+  const target = preferredTarget || (failoverMode === "local" ? "local" : "internet");
+
+  if (target === "internet") {
+    const iUrl = buildInternetWsUrl();
+    if (!iUrl) {
+      if (failoverMode === "auto") {
+        logFeed("OTOMATİK GEÇİŞ", "İnternet anahtarı/adresi boş olduğu için otomatik olarak Yerel TikFinity'ye geçiliyor...");
+        connectLocalTikFinity(true);
+      } else {
+        setConnIndicator("offline", "İnternet Ayarı Eksik");
+        toast("⚠️ İnternet modu için EulerStream anahtarı veya Köprü WSS adresi girin.");
+      }
+      return;
+    }
+    connectInternetStream(iUrl);
+  } else {
+    connectLocalTikFinity(false);
+  }
+}
+
+function connectInternetStream(url) {
+  activeSource = "internet";
+  const user = normalizeHandle(D.tiktokUsername.value) || "selami_krdnz";
+  setConnIndicator("", `İnternet (@${user})...`);
+
+  let opened = false;
+  try {
+    socket = new WebSocket(url);
+  } catch {
+    handleInternetFailure("İnternet WebSocket başlatılamadı");
+    return;
+  }
+
+  connectTimeout = setTimeout(() => {
+    if (!opened) handleInternetFailure("İnternet bağlantısı zaman aşımına uğradı (4.5 sn)");
+  }, 4500);
+
+  socket.onopen = () => {
+    opened = true;
+    clearTimeout(connectTimeout);
+    if (internetRetryTimer) { clearInterval(internetRetryTimer); internetRetryTimer = null; }
+    setConnIndicator("online", `🌐 İnternet (@${user})`);
+    logFeed("BAĞLANTI", `🌐 İnternet üzerinden <b>@${escapeHtml(user)}</b> yayınına bağlanıldı.`);
+    toast(`🌐 İnternet bağlantısı aktif (@${user})`);
+  };
+
+  socket.onmessage = ev => parseUnifiedSocketFrame(ev.data);
+  socket.onerror = () => {};
+  socket.onclose = ev => {
+    clearTimeout(connectTimeout);
+    socket = null;
+    const reason = ev?.code === 4404 ? "Yayıncı şu an canlı yayında değil" : `Kod: ${ev?.code || 0}`;
+    handleInternetFailure(`İnternet bağlantısı kapandı (${reason})`);
+  };
+}
+
+function handleInternetFailure(reasonText) {
+  cleanupSockets();
+  logFeed("UYARI", `${escapeHtml(reasonText)}`);
+  if (!allowReconnect) return;
+
+  if (failoverMode === "auto") {
+    logFeed("OTOMATİK YEDEK", "💻 Yerel TikFinity bağlantısına otomatik geçiş yapılıyor...");
+    connectLocalTikFinity(true);
+    // Periodically check if Internet source becomes available again every 45 seconds
+    if (!internetRetryTimer) {
+      internetRetryTimer = setInterval(() => {
+        if (failoverMode === "auto" && activeSource === "local" && buildInternetWsUrl() && (!socket || socket.readyState !== WebSocket.OPEN)) {
+          connectSmart("internet");
+        }
+      }, 45000);
+    }
+  } else {
+    setConnIndicator("offline", "🌐 İnternet Kesildi");
+    reconnectTimer = setTimeout(() => connectSmart("internet"), 5000);
+  }
+}
+
+function connectLocalTikFinity(isFallback=false) {
+  cleanupSockets();
+  activeSource = "local";
+  const lUrl = D.localTikfinityUrl.value.trim() || "ws://127.0.0.1:21213/";
+  setConnIndicator("", isFallback ? "Yedek: TikFinity..." : "TikFinity...");
+
+  try {
+    socket = new WebSocket(lUrl);
+  } catch {
+    setConnIndicator("offline", "Bağlantı Yok");
+    scheduleLocalReconnect();
+    return;
+  }
+
+  socket.onopen = () => {
+    const label = isFallback ? "💻 TikFinity (Oto-Yedek)" : "💻 TikFinity Aktif";
+    setConnIndicator("online", label);
+    logFeed("BAĞLANTI", `${label} — <b>${escapeHtml(lUrl)}</b> üzerinden veri çekiliyor.`);
+  };
+
+  socket.onmessage = ev => parseUnifiedSocketFrame(ev.data);
+  socket.onerror = () => {};
+  socket.onclose = () => {
+    socket = null;
+    setConnIndicator("offline", "Bağlantı Bekleniyor");
+    scheduleLocalReconnect();
+  };
+}
+
+function scheduleLocalReconnect() {
+  if (!allowReconnect) return;
+  if (reconnectTimer) clearTimeout(reconnectTimer);
+  reconnectTimer = setTimeout(() => {
+    connectSmart(failoverMode === "auto" && buildInternetWsUrl() ? "internet" : "local");
+  }, 4000);
+}
+
+// Unified Parser for EulerStream (bundled messages[]), Bridge, TikLive, and Local TikFinity!
+function parseUnifiedSocketFrame(rawStr) {
+  let packet;
+  try { packet = JSON.parse(rawStr); } catch { return; }
+  if (!packet) return;
+
+  if (packet.roomInfo && Number.isFinite(Number(packet.roomInfo.viewerCount))) {
+    D.stViewers.textContent = Number(packet.roomInfo.viewerCount);
+  }
+
+  // EulerStream bundled array: { messages: [ { type: "WebcastChatMessage", data: ... } ] }
+  if (Array.isArray(packet.messages)) {
+    packet.messages.forEach(m => dispatchNormalizedEvent(m.type || m.event, m.data || m));
+    return;
+  }
+
+  dispatchNormalizedEvent(packet.event || packet.type || "", packet.data ?? packet);
+}
+
+function dispatchNormalizedEvent(rawType, data) {
+  const t = String(rawType || "").toLowerCase();
+  if (!data) return;
+
+  // 1) CHAT / COMMENT
+  if (t === "chat" || t === "comment" || t.includes("chatmessage")) {
+    const merged = {
+      ...(data.user || {}),
+      ...data,
+      comment: data.comment ?? data.message ?? data.text ?? data.content ?? "",
+      msgId: data.msgId || data.messageId || data.common?.msgId || data.id || ""
+    };
+    handleChatEvent(merged);
+    return;
+  }
+
+  // 2) LIKE (BEĞENİ)
+  if (t === "like" || t.includes("likemessage")) {
+    const addLikes = Math.max(1, Number(data.likeCount ?? data.count ?? 1) || 1);
+    handleLikeEvent(addLikes, data.user || data);
+    return;
+  }
+
+  // 3) GIFT (HEDİYE)
+  if (t === "gift" || t.includes("giftmessage")) {
+    // Prevent double counting streakable gifts before streak ends
+    const gType = Number(data.giftType ?? data.giftDetails?.giftType ?? 0);
+    const repEnd = data.repeatEnd ?? data.groupEnd;
+    if (gType === 1 && repEnd === false) return;
+    const unitDiamonds = Number(data.diamondCount ?? data.diamonds ?? data.giftDiamondCount ?? data.giftDetails?.diamondCount ?? 0) || 0;
+    const repeat = Math.max(1, Number(data.repeatCount ?? 1) || 1);
+    const totalD = Math.floor(unitDiamonds * repeat);
+    if (totalD > 0) handleGiftEvent(totalD, data.user || data);
+    return;
+  }
+
+  // 4) VIEWER COUNT
+  if (t === "roomuser" || t.includes("roomuserseq")) {
+    const vc = Number(data.viewerCount ?? data.total ?? data.totalUser ?? 0);
+    if (Number.isFinite(vc) && vc >= 0) D.stViewers.textContent = vc;
+  }
+}
+
+// ==========================================================================
+// OYUN AKIŞI, YORUM, BEĞENİ VE HEDİYE İŞLEYİCİLERİ
+// ==========================================================================
+function playTone(freq, dur=0.11, type="sine", vol=0.07, delay=0) {
+  if (isMuted) return;
+  try {
+    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    if (audioCtx.state === "suspended") audioCtx.resume();
+    const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+    o.type = type;
+    o.frequency.setValueAtTime(freq, audioCtx.currentTime + delay);
+    g.gain.setValueAtTime(vol, audioCtx.currentTime + delay);
+    g.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + delay + dur);
+    o.connect(g); g.connect(audioCtx.destination);
+    o.start(audioCtx.currentTime + delay); o.stop(audioCtx.currentTime + delay + dur);
+  } catch {}
+}
+function sfxFirstHit() { playTone(587,.09,"triangle",.08,0); playTone(880,.14,"triangle",.09,.07); }
+function sfxExtraHit() { playTone(784,.07,"sine",.06,0); }
+function sfxReveal() { [523,659,784,1046].forEach((f,i)=>playTone(f,.13,"triangle",.08,i*.06)); }
+function sfxWrong() { playTone(220,.13,"sawtooth",.05,0); playTone(175,.18,"sawtooth",.05,.09); }
+function sfxPass() { playTone(440,.08,"sine",.05,0); }
+
+function speakQuestion(cur) {
+  if (!ttsEnabled || isMuted || !("speechSynthesis" in window)) return;
+  try {
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(`${cur.letter} harfi. ${cur.clue}`);
+    u.lang = "tr-TR"; u.rate = 1.04;
+    window.speechSynthesis.speak(u);
+  } catch {}
+}
+
+function handleLikeEvent(likeCount, userObj) {
+  totalStreamLikes += likeCount;
+  D.stLikes.textContent = totalStreamLikes;
+
+  const action = D.likeBonusAction.value;
+  if (action === "off" || isGameOver || isPaused) return;
+
+  const target = Math.max(50, Number(D.likeGoalTarget.value) || 500);
+  likeProgress += likeCount;
+  updateLikeGoalUI();
+
+  if (likeProgress >= target) {
+    likeProgress = likeProgress % target;
+    updateLikeGoalUI();
+    if (action === "hint" && solvePhase === "idle") {
+      revealHint("❤️ Beğeni Hedefi", true);
+    } else if (action === "time" && totalTime > 0) {
+      remainingTime += 15;
+      if (remainingTime > totalTime) totalTime = remainingTime;
+      renderTimer();
+      toast("❤️ Beğeni hedefi doldu: +15 saniye eklendi!");
+    }
+  }
+}
+
+function updateLikeGoalUI() {
+  const off = D.likeBonusAction.value === "off" || isGameOver;
+  D.likeGoalBarWrap.classList.toggle("hidden", off);
+  if (off) return;
+  const target = Math.max(50, Number(D.likeGoalTarget.value) || 500);
+  D.likeGoalText.textContent = `${likeProgress} / ${target}`;
+  D.likeGoalFill.style.width = Math.min(100, (likeProgress / target) * 100) + "%";
+}
+
+function handleGiftEvent(diamonds, userObj) {
+  totalStreamDiamonds += diamonds;
+  D.stDiamonds.textContent = totalStreamDiamonds;
+  sharedCoinBank += diamonds;
+  updateCoinUI();
+  const id = extractIdentity(userObj);
+  toast(`🎁 ${id.label} +${diamonds} JTN kumbaraya ekledi!`);
+  logFeed("HEDİYE", `${escapeHtml(id.label)} +${diamonds} JTN`);
+}
+
+function updateCoinUI() {
+  D.sharedCoinsDisplay.value = `${sharedCoinBank} JTN`;
+  try { localStorage.setItem(STORE.coinPool, String(sharedCoinBank)); } catch {}
+}
+
+function handleChatEvent(data) {
+  if (isPaused || !data) return;
+  if (data.msgId) {
+    if (seenMsgIds.has(data.msgId)) return;
+    seenMsgIds.add(data.msgId);
+    if (seenMsgIds.size > 2000) seenMsgIds.clear();
+  }
+
+  const rawMsg = String(data.comment || "").trim();
+  if (!rawMsg) return;
+
+  totalStreamComments++;
+  D.stComments.textContent = totalStreamComments;
+
+  const identity = extractIdentity(data);
+  const isVip = isPrivilegedHandle(identity.handle, identity.displayName);
+
+  if (rawMsg.toLocaleLowerCase("tr-TR") === "!puan") {
+    const sc = scores[identity.label] || scores[identity.displayName] || 0;
+    toast(`🏆 ${identity.label} puanı: ${sc}`);
+    return;
+  }
+
+  if (isGameOver) return;
+  if (!canViewerPlay(data, identity)) return;
+
+  const now = Date.now();
+  if (!isVip && userLastGuessAt[identity.key] && (now - userLastGuessAt[identity.key] < 1200)) return;
+
+  const msgUpper = upper(rawMsg);
+  const cmd = cmp(msgUpper);
+
+  if (cmd === "SURE EKLE") {
+    const cost = Math.max(1, Number(D.timeCost.value) || 50);
+    if (totalTime > 0 && sharedCoinBank >= cost) {
+      sharedCoinBank -= cost; updateCoinUI();
+      remainingTime += 30; if (remainingTime > totalTime) totalTime = remainingTime;
+      renderTimer();
+      toast(`⏱ ${identity.label} kumbaradan +30 sn ekledi!`);
+    }
+    return;
+  }
+  if (cmd === "IPUCU" || cmd === "HARF AC") {
+    const cost = Math.max(1, Number(D.hintCost.value) || 15);
+    if (solvePhase === "idle" && sharedCoinBank >= cost) {
+      sharedCoinBank -= cost; updateCoinUI();
+      revealHint(identity.label, true);
+    }
+    return;
+  }
+  if (cmd === "PAS" || rawMsg.toLowerCase() === "!pas") {
+    passCurrent(identity.label, false, identity.key);
+    return;
+  }
+  if (rawMsg.startsWith("!")) return;
+
+  const cur = items[currentIndex];
+  if (D.prefixFilter.checked && cur && !startsWithAllowedPrefix(msgUpper, cur)) return;
+
+  userLastGuessAt[identity.key] = now;
+  const prof = extractViewerProfile(data);
+  evaluateGuess(rawMsg, identity, prof.fanLevel, isVip, false);
+}
+
+// ==========================================================================
+// SORU HAVUZU, GÖRSEL SAHNE VE 10 SN ÇOKLU KAZANAN SİSTEMİ
+// ==========================================================================
+function hashDate(str) { let h=2166136261; for(let i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619)} return h>>>0; }
+function mulberry32(a) { return function(){ let t=a+=0x6D2B79F5; t=Math.imul(t^t>>>15,t|1); t^=t+Math.imul(t^t>>>7,t|61); return ((t^t>>>14)>>>0)/4294967296; }; }
+
+function buildRoundItems() {
+  const cat = D.categoryFilter.value;
+  const todayStr = new Date().toISOString().slice(0,10);
+  const rand = cat === "DAILY" ? mulberry32(hashDate("WLL_V4_" + todayStr)) : Math.random;
+
+  return LETTERS.map(letter => {
+    const base = BASE_BANK[letter] || [];
+    const cust = customQuestions[letter] || [];
+    const merged = [...cust, ...base];
+    const pool = (cat === "ALL" || cat === "DAILY") ? merged : (merged.filter(q => q[2] === cat).length ? merged.filter(q => q[2] === cat) : merged);
+
+    let choice;
+    if (cat === "DAILY") {
+      choice = pool[Math.floor(rand() * pool.length)];
+    } else {
+      const used = recentAnswers[letter] || [];
+      let avail = pool.filter(q => !used.includes(q[0]));
+      if (!avail.length) { recentAnswers[letter] = []; avail = pool; }
+      choice = avail[Math.floor(rand() * avail.length)];
+      recentAnswers[letter] = [...(recentAnswers[letter] || []), choice[0]];
+      if (recentAnswers[letter].length > Math.max(4, pool.length - 3)) recentAnswers[letter].shift();
+    }
+    const ans = upper(choice[0]);
+    const aliases = (choice[3] || []).map(a => upper(a));
+    return {
+      letter,
+      answer: ans,
+      clue: choice[1],
+      category: choice[2] || "GENEL_SOZLUK",
+      aliases,
+      status: "pending",
+      revealedIndices: new Set([0]),
+      passVotes: new Set(),
+      solvers: [],
+      solverKeys: new Set()
+    };
+  });
+}
+
+function renderCarousel() {
+  D.carouselTrack.innerHTML = "";
+  items.forEach((it, idx) => {
+    const canJump = !isGameOver && solvePhase === "idle" && (it.status === "pending" || it.status === "pass");
+    const b = document.createElement("div");
+    b.className = "carousel-ball" + (it.status !== "pending" ? " " + it.status : "") + (idx === currentIndex && !isGameOver ? " active" : "");
+    b.textContent = it.letter;
+    b.onclick = () => { if (canJump) { currentIndex = idx; renderAll(); speakQuestion(items[currentIndex]); } };
+    D.carouselTrack.append(b);
+  });
+  centerCarousel();
+}
+
+function centerCarousel() {
+  const vpW = D.carouselViewport.clientWidth || 640;
+  const stride = 82; // 64px ball + 18px gap
+  const offset = (vpW / 2) - (currentIndex * stride + 32);
+  D.carouselTrack.style.transform = `translateX(${offset}px)`;
+}
+
+function renderStage() {
+  // Update dock left button & action button cleanly
+  if (isGameOver) {
+    D.dockLeftBtn.className = "dock-left-btn";
+    D.dockLeftBtn.textContent = "▶ Başlat";
+    D.dockLeftBtn.title = "Yeni Tur Başlat";
+    D.hostInput.placeholder = "A...";
+    D.dockActionBtn.className = "dock-action-btn";
+    D.dockActionBtn.textContent = "⏭ Pas";
+    D.solveWindowBox.classList.add("hidden");
+    D.questionRevealCard.classList.add("hidden");
+    D.hintSlots.classList.add("hidden");
+    D.hostAnswer.textContent = "-";
+    D.hostAliases.textContent = "";
+    return;
+  }
+
+  D.dockLeftBtn.className = "dock-left-btn icon-only";
+  D.dockLeftBtn.textContent = "💡";
+  D.dockLeftBtn.title = "İpucu Harf Aç (F3)";
+
+  const cur = items[currentIndex];
+  const letterLen = [...cur.answer].filter(c => c !== " ").length;
+  const wordCnt = cur.answer.split(" ").filter(Boolean).length;
+  D.questionMeta.textContent = `${cur.letter} HARFİ • ${letterLen} HARF${wordCnt > 1 ? " (" + wordCnt + " KELİME)" : ""}`;
+  D.hostInput.placeholder = `${cur.letter}...`;
+
+  // Update dock right button dynamically (Send vs Reveal vs Pass)
+  const hasTyped = D.hostInput.value.trim().length > 0;
+  if (hasTyped) {
+    D.dockActionBtn.className = "dock-action-btn send-mode";
+    D.dockActionBtn.textContent = "Gönder";
+  } else if (solvePhase === "collecting") {
+    D.dockActionBtn.className = "dock-action-btn send-mode";
+    D.dockActionBtn.textContent = "⚡ Açıkla";
+  } else {
+    D.dockActionBtn.className = "dock-action-btn";
+    const limit = Number(D.passVoteLimit.value) || 0;
+    const votes = cur.passVotes.size;
+    D.dockActionBtn.textContent = (limit > 0 && votes > 0) ? `⏭ Pas (${votes}/${limit})` : "⏭ Pas";
+  }
+
+  // Swap cleanly between Question Clue and 4-Second Reveal Card (ZERO OVERLAP!)
+  const isRevealing = solvePhase === "revealing";
+  D.clueText.classList.toggle("hidden", isRevealing);
+  D.questionMeta.classList.toggle("hidden", isRevealing);
+  D.questionRevealCard.classList.toggle("hidden", !isRevealing);
+  D.solveWindowBox.classList.toggle("hidden", solvePhase !== "collecting");
+
+  if (!isRevealing) {
+    D.clueText.textContent = cur.clue;
+  }
+
+  // Hint slots: stay ultra-clean like original Word Loop unless a hint (>1 letter) is opened or toggle is checked
+  const shouldShowSlots = !isRevealing && (D.alwaysShowSlots.checked || cur.revealedIndices.size > 1);
+  D.hintSlots.classList.toggle("hidden", !shouldShowSlots);
+  if (shouldShowSlots) {
+    D.hintSlots.innerHTML = "";
+    [...cur.answer].forEach((ch, i) => {
+      const sp = document.createElement("span");
+      if (ch === " ") { sp.className = "slot space"; D.hintSlots.append(sp); return; }
+      const rev = cur.revealedIndices.has(i);
+      sp.className = "slot" + (rev ? " revealed" : "");
+      sp.textContent = rev ? ch : "";
+      D.hintSlots.append(sp);
+    });
+  }
+
+  // Streamer secret answer below the fold
+  D.hostAnswer.textContent = cur.answer;
+  D.hostAliases.textContent = cur.aliases.length ? `Kabul edilen: ${cur.aliases.join(", ")}` : "";
+}
+
+function renderCounters() {
+  D.cntCorrect.textContent = items.filter(x => x.status === "correct").length;
+  D.cntWrong.textContent = items.filter(x => x.status === "wrong").length;
+  D.cntPass.textContent = items.filter(x => x.status === "pass").length;
+}
+
+function renderTimer() {
+  if (totalTime <= 0) {
+    D.timerClock.textContent = solvePhase !== "idle" ? "⏸ Durdu" : "🕒 Süresiz";
+    D.timerClock.className = "timer-row" + (solvePhase !== "idle" ? " paused-solve" : "");
+    D.timerBar.style.width = "100%";
+    return;
+  }
+  const m = Math.floor(Math.max(0, remainingTime) / 60);
+  const s = Math.max(0, remainingTime) % 60;
+  D.timerClock.textContent = `${solvePhase !== "idle" ? "⏸" : "🕒"} ${m}:${String(s).padStart(2, "0")}`;
+  const pct = Math.max(0, Math.min(100, (remainingTime / totalTime) * 100));
+  D.timerBar.style.width = pct + "%";
+  D.timerClock.className = "timer-row" + (solvePhase !== "idle" ? " paused-solve" : remainingTime <= 20 ? " danger" : "");
+  D.timerBar.className = "progress-fill" + (remainingTime <= 20 ? " danger" : remainingTime <= 60 ? " warn" : "");
+}
+
+function renderAll() {
+  renderCarousel();
+  renderStage();
+  renderCounters();
+  renderTimer();
+  updateLikeGoalUI();
+}
+
+function clearQuestionTimers() {
+  if (solveWindowTimer) { clearTimeout(solveWindowTimer); solveWindowTimer = null; }
+  if (solveWindowTick) { clearInterval(solveWindowTick); solveWindowTick = null; }
+  if (revealCardTimer) { clearTimeout(revealCardTimer); revealCardTimer = null; }
+  solvePhase = "idle";
+}
+
+function startsWithAllowedPrefix(msgUpper, cur) {
+  const f = cmp(msgUpper).charAt(0);
+  if (!f) return false;
+  const allowed = new Set([cmp(cur.letter).charAt(0), cmp(cur.answer).charAt(0), ...cur.aliases.map(a => cmp(a).charAt(0))]);
+  return allowed.has(f);
+}
+
+function evaluateGuess(rawText, identity, fanLevel=0, isVip=false, isHost=false) {
+  if (isGameOver || isPaused || !items.length || solvePhase === "revealing") return;
+  const cur = items[currentIndex];
+  const g = compactCmp(rawText);
+  if (!g) return;
+
+  const targets = [compactCmp(cur.answer), ...cur.aliases.map(compactCmp)];
+  if (targets.includes(g)) {
+    recordSolverOnCurrent(identity, rawText.trim(), fanLevel, isVip, isHost);
+    return;
+  }
+
+  if (!isHost) {
+    participantsSet.add(identity.key);
+    if (solvePhase === "idle") {
+      logFeed(identity.label, escapeHtml(rawText));
+    }
+  }
+}
+
+function recordSolverOnCurrent(identity, rawWritten, fanLevel=0, isVip=false, isHost=false) {
+  const cur = items[currentIndex];
+  if (!cur || cur.solverKeys.has(identity.key)) return false;
+
+  cur.solverKeys.add(identity.key);
+  if (!isHost) participantsSet.add(identity.key);
+
+  const rankIdx = cur.solvers.length; // 0-based order
+  const pts = calculateSolverPoints(rankIdx, isVip, isHost);
+  const scoreKey = identity.handle ? `@${identity.handle}` : identity.displayName;
+
+  cur.solvers.push({
+    displayName: isHost ? "Yayıncı" : identity.displayName,
+    handle: identity.handle || "",
+    scoreKey,
+    key: identity.key,
+    text: rawWritten,
+    fanLevel,
+    isVip,
+    points: pts,
+    isHost
+  });
+
+  if (isHost) {
+    finalizeQuestionSolvers();
+    return true;
+  }
+
+  if (solvePhase === "idle") {
+    solvePhase = "collecting";
+    const sec = Math.max(3, Math.min(30, Math.round(Number(D.solveWindowSec.value) || 10)));
+    solveDurationMs = sec * 1000;
+    solveEndTime = performance.now() + solveDurationMs;
+    sfxFirstHit();
+
+    D.solveCountBadge.textContent = `🎯 1 kişi bildi!`;
+    renderAll();
+
+    solveWindowTick = setInterval(() => {
+      const leftMs = Math.max(0, solveEndTime - performance.now());
+      const leftSec = Math.ceil(leftMs / 1000);
+      D.solveTimerBadge.textContent = `⏳ ${leftSec} sn`;
+      D.solveBarFill.style.width = ((leftMs / solveDurationMs) * 100) + "%";
+      if (leftSec <= 3 && leftMs > 0) playTone(720, .035, "sine", .03, 0);
+    }, 150);
+
+    solveWindowTimer = setTimeout(finalizeQuestionSolvers, solveDurationMs);
+  } else if (solvePhase === "collecting") {
+    sfxExtraHit();
+    D.solveCountBadge.textContent = `🎯 ${cur.solvers.length} kişi bildi!`;
+  }
+  return true;
+}
+
+function finalizeQuestionSolvers() {
+  if (isGameOver || !items.length) return;
+  if (solveWindowTimer) { clearTimeout(solveWindowTimer); solveWindowTimer = null; }
+  if (solveWindowTick) { clearInterval(solveWindowTick); solveWindowTick = null; }
+
+  const cur = items[currentIndex];
+  cur.status = "correct";
+  sfxReveal();
+
+  // Credit ALL solvers into permanent leaderboard & roundScores!
+  cur.solvers.forEach(w => {
+    if (!w.isHost && w.points > 0) {
+      addScore(w.scoreKey, w.points);
+      roundScores[w.scoreKey] = (roundScores[w.scoreKey] || 0) + w.points;
+    }
+  });
+
+  const logPreview = cur.solvers.slice(0, 5).map((w, i) => `${i+1}. ${w.scoreKey} (+${w.points})`).join(", ");
+  logFeed("DOĞRU", `<b>${escapeHtml(cur.answer)}</b> (${cur.solvers.length} bilen) • ${escapeHtml(logPreview)}`);
+
+  if (D.revealTiming.value === "end_only") {
+    solvePhase = "idle";
+    toast(`✅ ${cur.letter} harfini ${cur.solvers.length} kişi bildi!`);
+    advanceOrFinish();
+    return;
+  }
+
+  solvePhase = "revealing";
+  D.revealWordTitle.textContent = `✅ ${cur.answer}`;
+  D.revealTotalCount.textContent = `${cur.solvers.length} kişi bildi`;
+
+  // Show top 10 high-tier winners cleanly in 2-column grid + summary of remaining (+5p) winners
+  D.revealWinnersList.innerHTML = "";
+  const shown = cur.solvers.slice(0, 10);
+  shown.forEach((w, idx) => {
+    const chip = document.createElement("div");
+    chip.className = "clean-winner-chip" + (idx === 0 ? " first" : "");
+    const crown = w.isVip ? " 👑" : "";
+    const ptsLabel = w.isHost ? "Yayıncı" : `+${w.points} P`;
+    chip.innerHTML = `<span class="cw-name">${idx+1}. ${escapeHtml(w.scoreKey)}${crown}</span><span class="cw-pts">${ptsLabel}</span>`;
+    D.revealWinnersList.append(chip);
+  });
+
+  const extraCount = cur.solvers.length - shown.length;
+  if (extraCount > 0) {
+    const restPts = getPointTiers().pRest;
+    D.revealMoreInfo.textContent = `+ ${extraCount} kişi daha doğru bildi ve +${restPts}'er puan kazandı!`;
+    D.revealMoreInfo.classList.remove("hidden");
+  } else {
+    D.revealMoreInfo.classList.add("hidden");
+  }
+
+  renderAll();
+  revealCardTimer = setTimeout(() => {
+    solvePhase = "idle";
+    advanceOrFinish();
+  }, 4000);
+}
+
+function findNextIndex(fromIdx) {
+  const n = items.length;
+  for (let step = 1; step <= n; step++) {
+    const idx = (fromIdx + step) % n;
+    if (items[idx].status === "pending" || items[idx].status === "pass") return idx;
+  }
+  return -1;
+}
+
+function advanceOrFinish() {
+  clearQuestionTimers();
+  const next = findNextIndex(currentIndex);
+  if (next === -1) {
+    finishRound("all_done");
+    return;
+  }
+  currentIndex = next;
+  renderAll();
+  speakQuestion(items[currentIndex]);
+}
+
+function passCurrent(actorLabel="Yayıncı", isHost=true, key="host") {
+  if (isGameOver || isPaused || !items.length || solvePhase !== "idle") return;
+  const cur = items[currentIndex];
+  if (!isHost) {
+    const limit = Number(D.passVoteLimit.value) || 0;
+    if (limit <= 0 || cur.passVotes.has(key)) return;
+    cur.passVotes.add(key);
+    if (cur.passVotes.size < limit) {
+      renderStage();
+      toast(`⏭ ${actorLabel} PAS oyu verdi (${cur.passVotes.size}/${limit})`);
+      return;
+    }
+  }
+  cur.status = "pass";
+  cur.passVotes.clear();
+  sfxPass();
+  advanceOrFinish();
+}
+
+function revealHint(actorLabel="Yayıncı", allowed=true) {
+  if (!allowed || isGameOver || isPaused || !items.length || solvePhase !== "idle") return;
+  const cur = items[currentIndex];
+  const hidden = [];
+  [...cur.answer].forEach((ch, i) => { if (ch !== " " && !cur.revealedIndices.has(i)) hidden.push(i); });
+  if (!hidden.length) { toast("Tüm harfler zaten açık."); return; }
+  const pick = hidden[Math.floor(Math.random() * hidden.length)];
+  cur.revealedIndices.add(pick);
+  renderStage();
+  toast(`💡 İpucu harfi açıldı (${actorLabel})`);
+}
+
+function markCurrentWrong() {
+  if (isGameOver || isPaused || !items.length) return;
+  if (solvePhase === "collecting" && items[currentIndex].solvers.length > 0) {
+    finalizeQuestionSolvers();
+    return;
+  }
+  clearQuestionTimers();
+  const cur = items[currentIndex];
+  cur.status = "wrong";
+  sfxWrong();
+  toast(`❌ ${cur.letter} geçildi — Cevap: ${cur.answer}`);
+  logFeed("GEÇİLDİ", `${cur.letter}: <b>${escapeHtml(cur.answer)}</b>`);
+  advanceOrFinish();
+}
+
+function finishRound(reason) {
+  if (isGameOver) return;
+  if (solvePhase === "collecting" && items[currentIndex]?.solvers.length > 0) {
+    const cur = items[currentIndex];
+    cur.status = "correct";
+    cur.solvers.forEach(w => {
+      if (!w.isHost && w.points > 0) {
+        addScore(w.scoreKey, w.points);
+        roundScores[w.scoreKey] = (roundScores[w.scoreKey] || 0) + w.points;
+      }
+    });
+  }
+  clearQuestionTimers();
+  isGameOver = true;
+  if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
+  sfxReveal();
+
+  const c = items.filter(x => x.status === "correct").length;
+  const w = items.filter(x => x.status === "wrong").length;
+  const p = items.filter(x => x.status === "pass" || x.status === "pending").length;
+
+  D.sumCorrect.textContent = c;
+  D.sumWrong.textContent = w;
+  D.sumPass.textContent = p;
+  D.sumPlayers.textContent = participantsSet.size;
+  D.summaryTitle.textContent = reason === "timeout" ? "SÜRE DOLDU" : "26 HARF TAMAMLANDI";
+
+  D.mvpList.innerHTML = "";
+  const top = Object.entries(roundScores).sort((a, b) => b[1] - a[1]).slice(0, 6);
+  if (!top.length) {
+    D.mvpList.innerHTML = `<div class="wh-row">Bu turda izleyici puanı oluşmadı.</div>`;
+  } else {
+    top.forEach(([n, s], i) => {
+      const d = document.createElement("div");
+      d.className = "clean-winner-chip" + (i === 0 ? " first" : "");
+      d.innerHTML = `<span class="cw-name">${i+1}. ${escapeHtml(n)}</span><span class="cw-pts">+${s} P</span>`;
+      D.mvpList.append(d);
+    });
+  }
+
+  D.wordHistoryList.innerHTML = "";
+  items.forEach(it => {
+    const row = document.createElement("div");
+    row.className = "wh-row";
+    let bodyHtml = `<span style="opacity:.7">Bilen çıkmadı • ${escapeHtml(it.clue)}</span>`;
+    if (it.solvers.length > 0) {
+      const listStr = it.solvers.slice(0, 12).map((s, idx) =>
+        `<b>${idx+1}. ${escapeHtml(s.scoreKey)}</b> (+${s.points}P${s.isVip ? " 👑" : ""} <i>"${escapeHtml(s.text)}"</i>)`
+      ).join(" · ");
+      const more = it.solvers.length > 12 ? ` <b>+${it.solvers.length - 12} kişi daha (+${getPointTiers().pRest}P)</b>` : "";
+      bodyHtml = listStr + more;
+    }
+    row.innerHTML = `<div style="font-weight:800;margin-bottom:3px">[${it.letter}] ${escapeHtml(it.answer)} — <span class="qc-correct">${it.solvers.length} bilen</span></div><div>${bodyHtml}</div>`;
+    D.wordHistoryList.append(row);
+  });
+
+  D.summaryOverlay.classList.remove("hidden");
+  if (c >= 8) confetti();
+  renderAll();
+  scheduleAutoNextRound();
+}
+
+function startGame() {
+  clearAutoTimers();
+  clearQuestionTimers();
+  simTimers.forEach(clearTimeout); simTimers = [];
+  if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
+
+  // NOTE: Permanent `scores` is NEVER cleared here! Only roundScores resets for the round MVP modal.
+  items = buildRoundItems();
+  currentIndex = 0;
+  totalTime = Number(D.roundDuration.value) || 0;
+  remainingTime = totalTime;
+  isGameOver = false;
+  isPaused = false;
+  participantsSet.clear();
+  roundScores = {};
+  D.summaryOverlay.classList.add("hidden");
+  D.pauseBtn.textContent = "⏸ Duraklat";
+
+  window.scrollTo({ top: 0, behavior: "smooth" });
+  renderAll();
+  speakQuestion(items[0]);
+
+  if (totalTime > 0) {
+    timerInterval = setInterval(() => {
+      if (isPaused || isGameOver || solvePhase !== "idle") return;
+      remainingTime--;
+      if (remainingTime <= 10 && remainingTime > 0) playTone(680, .04, "sine", .035, 0);
+      renderTimer();
+      if (remainingTime <= 0) finishRound("timeout");
+    }, 1000);
+  }
+  toast("🎮 Yeni tur başladı!");
+}
+
+// 12-Player Live Scoring Simulation (Tests 50/40/30/20/10/5 + VIP @selami_krdnz getting 50 even at 7th place!)
+function runScoringSimulation() {
+  if (isGameOver) startGame();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+  if (solvePhase !== "idle") return;
+  const cur = items[currentIndex];
+  if (!cur) return;
+  simTimers.forEach(clearTimeout); simTimers = [];
+
+  const ans = cur.answer;
+  const ansLow = ans.toLocaleLowerCase("tr-TR");
+  const mockPlayers = [
+    ["eda_k", 300, ansLow],        // 1. -> 50 P
+    ["mert_34", 900, ans],         // 2. -> 40 P
+    ["zeynep_tr", 1500, ansLow],   // 3. -> 30 P
+    ["burak_06", 2200, ans],       // 4. -> 20 P
+    ["elif_nur", 2900, ansLow],    // 5. -> 20 P
+    ["kaan_61", 3600, ans],        // 6. -> 10 P
+    ["selami_krdnz", 4300, ansLow],// 7. -> 👑 VIP Ayrıcalıklı olduğu için yine EN YÜKSEK 50 P!
+    ["deniz_x", 5000, ans],        // 8. -> 10 P
+    ["emir_can", 5800, ansLow],    // 9. -> 10 P
+    ["asli_han", 6500, ans],       // 10. -> 10 P
+    ["kerem_11", 7300, ansLow],    // 11. -> 5 P
+    ["ceren_12", 8100, ans]        // 12. -> 5 P
+  ];
+  toast("🧪 12 kişilik kademeli puanlama testi başladı...");
+  mockPlayers.forEach(([uid, delay, text]) => {
+    const t = setTimeout(() => {
+      if (!isGameOver) handleChatEvent({ uniqueId: uid, nickname: uid, teamMemberLevel: 12, followRole: 1, comment: text });
+    }, delay);
+    simTimers.push(t);
+  });
+}
+
+// Copy Ready-to-Use Free Node.js Internet Bridge Code
+function copyBridgeServerCode() {
+  const code = `// Ücretsiz TikTok LIVE İnternet Köprü Sunucusu (Node.js)
+// Kurulum: npm init -y && npm install ws tiktok-live-connector
+// Çalıştırma: node server.js (Render, Railway, VPS veya bilgisayarda çalışır)
+const { WebSocketServer } = require("ws");
+const { WebcastPushConnection } = require("tiktok-live-connector");
+
+const wss = new WebSocketServer({ port: process.env.PORT || 8081 });
+console.log("TikTok LIVE Köprü Sunucusu Hazır (Port 8081)");
+
+wss.on("connection", (ws, req) => {
+  const url = new URL(req.url, "http://localhost");
+  const uniqueId = (url.searchParams.get("uniqueId") || "selami_krdnz").replace(/^@/, "");
+  const tiktok = new WebcastPushConnection(uniqueId);
+
+  const send = (event, data) => ws.readyState === 1 && ws.send(JSON.stringify({ event, data }));
+  tiktok.connect().then(s => send("roomUser", { viewerCount: s.viewerCount || 0 })).catch(() => ws.close());
+
+  tiktok.on("chat", d => send("chat", d));
+  tiktok.on("like", d => send("like", d));
+  tiktok.on("gift", d => send("gift", d));
+  tiktok.on("roomUser", d => send("roomUser", d));
+  ws.on("close", () => tiktok.disconnect());
+});`;
+  navigator.clipboard.writeText(code).then(() => {
+    toast("📋 Köprü sunucusu kodu (server.js) panoya kopyalandı!");
+  }).catch(() => alert(code));
+}
+
+// Auto Round & Confetti
+function clearAutoTimers() { if (autoTimer) clearTimeout(autoTimer); if (autoCountdownTimer) clearInterval(autoCountdownTimer); autoTimer = autoCountdownTimer = null; }
+function scheduleAutoNextRound() {
+  clearAutoTimers(); if (!autoEnabled) return;
+  let rem = Math.min(45, Math.max(8, Math.round(Number(D.autoDelay.value) || 15)));
+  D.summarySub.textContent = `🤖 Otomatik yeni tur ${rem} sn sonra başlıyor...`;
+  autoCountdownTimer = setInterval(() => { rem--; if (rem > 0) D.summarySub.textContent = `🤖 Otomatik yeni tur ${rem} sn sonra başlıyor...`; }, 1000);
+  autoTimer = setTimeout(() => { clearAutoTimers(); if (autoEnabled) startGame(); }, rem * 1000);
+}
+
+function confetti() {
+  const c = D.fx, x = c.getContext("2d"); c.width = innerWidth; c.height = innerHeight;
+  const p = Array.from({length: 110}, () => ({x:Math.random()*c.width,y:-20-Math.random()*c.height*.3,w:5+Math.random()*6,h:8+Math.random()*8,vy:2.6+Math.random()*4,vx:-2+Math.random()*4,r:Math.random()*Math.PI,vr:-.14+Math.random()*.28,hue:Math.random()*360}));
+  const start = performance.now();
+  function frame(now) {
+    x.clearRect(0,0,c.width,c.height);
+    for (const q of p) { q.x += q.vx; q.y += q.vy; q.r += q.vr; x.save(); x.translate(q.x,q.y); x.rotate(q.r); x.fillStyle = `hsl(${q.hue},85%,58%)`; x.fillRect(-q.w/2,-q.h/2,q.w,q.h); x.restore(); }
+    if (now - start < 3500) requestAnimationFrame(frame); else x.clearRect(0,0,c.width,c.height);
+  }
+  requestAnimationFrame(frame);
+}
+
+// Theme & Access Helpers
+function applyTheme(t) {
+  if (!THEMES.includes(t)) t = "wordloop_cream";
+  document.body.dataset.theme = t;
+  D.themeSelect.value = t;
+  try { localStorage.setItem(STORE.theme, t); } catch {}
+}
+
+function syncAccessUI() {
+  const mode = D.accessMode.value;
+  const lvl = Math.max(1, Math.min(50, Math.round(Number(D.minFanLevel.value) || 5)));
+  D.minFanLevel.value = lvl;
+  D.fanLevelSettingGroup.classList.toggle("hidden", mode !== "fanlevel");
+  const map = {
+    everyone: "🌍 Herkes",
+    followers: "➕ Takipçi",
+    fanlevel: `🧡 Sv.${lvl}+`,
+    subs: "⭐ Abone",
+    viponly: "👑 @VIP"
+  };
+  D.accessQuickPill.textContent = map[mode] || "🌍 Herkes";
+  try {
+    localStorage.setItem(STORE.accessMode, mode);
+    localStorage.setItem(STORE.minFanLevel, String(lvl));
+  } catch {}
+}
+
+function loadCustomQuestions() {
+  try { customQuestions = JSON.parse(localStorage.getItem(STORE.customQuestions) || "{}") || {}; } catch { customQuestions = {}; }
+  const total = Object.values(BASE_BANK).reduce((a,b)=>a+b.length,0) + Object.values(customQuestions).reduce((a,b)=>a+b.length,0);
+  D.customQInfo.textContent = `Toplam Havuz: ${total} soru`;
+}
+
+function init() {
+  LETTERS.forEach(l => { const o = document.createElement("option"); o.value = l; o.textContent = l; D.customLetter.append(o); });
+
+  scores = loadPermanentScores();
+  renderScores();
+  loadVipHandles();
+  loadPointsConfig();
+  loadCustomQuestions();
+
+  try {
+    applyTheme(localStorage.getItem(STORE.theme) || "wordloop_cream");
+    const fm = localStorage.getItem(STORE.failoverMode);
+    if (["auto", "internet", "local"].includes(fm)) failoverMode = fm;
+    const tu = localStorage.getItem(STORE.ttUser); if (tu) D.tiktokUsername.value = tu;
+    const pr = localStorage.getItem(STORE.provider); if (pr === "euler" || pr === "bridge") D.internetProvider.value = pr;
+    const ek = localStorage.getItem(STORE.eulerKey); if (ek) D.eulerApiKey.value = ek;
+    const bu = localStorage.getItem(STORE.bridgeUrl); if (bu) D.bridgeWsUrl.value = bu;
+    const lu = localStorage.getItem(STORE.localUrl); if (lu) D.localTikfinityUrl.value = lu;
+    const am = localStorage.getItem(STORE.accessMode); if (am) D.accessMode.value = am;
+    const mf = localStorage.getItem(STORE.minFanLevel); if (mf) D.minFanLevel.value = mf;
+    const cp = Number(localStorage.getItem(STORE.coinPool)); if (Number.isFinite(cp) && cp >= 0) sharedCoinBank = Math.floor(cp);
+  } catch {}
+
+  updateCoinUI();
+  syncAccessUI();
+  syncFailoverButtons();
+
+  // Top Stage Minimal Controls
+  D.scrollSettingsBtn.onclick = () => D.settingsSection.scrollIntoView({ behavior: "smooth" });
+  D.connPillBtn.onclick = () => D.settingsSection.scrollIntoView({ behavior: "smooth" });
+  D.backToGameBtn.onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
+  D.toggleLeftLbBtn.onclick = () => document.body.classList.toggle("hide-left-lb");
+
+  D.quickSwitchSourceBtn.onclick = () => {
+    const order = ["auto", "internet", "local"];
+    failoverMode = order[(order.indexOf(failoverMode) + 1) % order.length];
+    connectSmart();
+  };
+
+  D.accessQuickPill.onclick = () => {
+    const order = ["everyone", "followers", "fanlevel", "subs", "viponly"];
+    D.accessMode.value = order[(order.indexOf(D.accessMode.value) + 1) % order.length];
+    syncAccessUI();
+    toast(`Katılım modu: ${D.accessQuickPill.textContent}`);
+  };
+
+  D.muteBtn.onclick = () => { isMuted = !isMuted; D.muteBtn.textContent = isMuted ? "🔇" : "🔊"; };
+  D.themeCycleBtn.onclick = () => {
+    const cur = document.body.dataset.theme || "wordloop_cream";
+    const next = THEMES[(THEMES.indexOf(cur) + 1) % THEMES.length];
+    applyTheme(next);
+  };
+  D.themeSelect.onchange = () => applyTheme(D.themeSelect.value);
+
+  // Dock Input & Buttons (Exact Word Loop Behavior)
+  D.dockLeftBtn.onclick = () => {
+    if (isGameOver) startGame();
+    else revealHint("Yayıncı", true);
+  };
+  D.hostInput.addEventListener("input", () => renderStage());
+  D.hostInput.addEventListener("keydown", e => {
+    if (e.key === "Enter") D.dockActionBtn.click();
+  });
+  D.dockActionBtn.onclick = () => {
+    const val = D.hostInput.value.trim();
+    if (val) {
+      D.hostInput.value = "";
+      evaluateGuess(val, {handle: "yayinci", displayName: "Yayıncı", key: "host", label: "Yayıncı"}, 99, true, true);
+      renderStage();
+      return;
+    }
+    if (solvePhase === "collecting") {
+      finalizeQuestionSolvers();
+      return;
+    }
+    passCurrent("Yayıncı", true, "host");
+  };
+
+  // Settings Controls
+  D.blurAnswerToggle.onchange = () => D.secretAnswerBox.classList.toggle("blurred", D.blurAnswerToggle.checked);
+  D.startBtn.onclick = startGame;
+  D.summaryNextBtn.onclick = startGame;
+  D.summaryCloseBtn.onclick = () => D.summaryOverlay.classList.add("hidden");
+  D.pauseBtn.onclick = () => {
+    if (isGameOver) return;
+    isPaused = !isPaused;
+    D.pauseBtn.textContent = isPaused ? "▶ Devam Et" : "⏸ Duraklat";
+    toast(isPaused ? "⏸ Oyun duraklatıldı" : "▶ Oyun devam ediyor");
+  };
+  D.hostHintBtn.onclick = () => revealHint("Yayıncı", true);
+  D.hostWrongBtn.onclick = markCurrentWrong;
+  D.autoBtn.onclick = () => {
+    autoEnabled = !autoEnabled; clearAutoTimers();
+    D.autoBtn.textContent = autoEnabled ? "🤖 Otomatik Tur: Açık" : "🤖 Otomatik Tur: Kapalı";
+    D.autoBtn.classList.toggle("active-mode", autoEnabled);
+  };
+  D.ttsBtn.onclick = () => {
+    ttsEnabled = !ttsEnabled;
+    D.ttsBtn.textContent = ttsEnabled ? "🗣️ Sesli Soru Okuma: Açık" : "🗣️ Sesli Soru Okuma: Kapalı";
+    D.ttsBtn.classList.toggle("active-mode", ttsEnabled);
+  };
+  D.simBtn.onclick = runScoringSimulation;
+
+  // Connection Settings
+  document.querySelectorAll("[data-fmode]").forEach(btn => {
+    btn.onclick = () => { failoverMode = btn.dataset.fmode; connectSmart(); };
+  });
+  D.internetProvider.onchange = syncFailoverButtons;
+  D.connectNowBtn.onclick = () => connectSmart();
+  D.copyBridgeCodeBtn.onclick = copyBridgeServerCode;
+
+  // Points & Options
+  [D.pt1, D.pt2, D.pt3, D.pt4_5, D.pt6_10, D.ptRest].forEach(inp => inp.onchange = savePointsConfig);
+  D.alwaysShowSlots.onchange = renderStage;
+  D.likeBonusAction.onchange = updateLikeGoalUI;
+  D.accessMode.onchange = syncAccessUI;
+  D.minFanLevel.oninput = syncAccessUI;
+
+  D.vipAddBtn.onclick = () => {
+    const parts = D.vipAddInput.value.split(/[\s,;]+/).map(normalizeHandle).filter(Boolean);
+    if (!parts.length) return;
+    parts.forEach(p => { if (!vipHandles.includes(p)) vipHandles.push(p); });
+    D.vipAddInput.value = "";
+    saveVipHandles(); renderVipChips(); renderScores();
+  };
+  D.vipAddInput.addEventListener("keydown", e => { if (e.key === "Enter") D.vipAddBtn.click(); });
+
+  D.addCustomQBtn.onclick = () => {
+    const l = D.customLetter.value, ans = upper(D.customAnswer.value), cl = D.customClue.value.trim();
+    if (!ans || ans.length < 2 || !cl) { toast("Cevap ve soru cümlesini girin."); return; }
+    if (ans[0] !== l) { toast(`Cevap "${l}" harfi ile başlamalı!`); return; }
+    if (!customQuestions[l]) customQuestions[l] = [];
+    customQuestions[l].unshift([ans, cl, "GENEL_SOZLUK"]);
+    try { localStorage.setItem(STORE.customQuestions, JSON.stringify(customQuestions)); } catch {}
+    D.customAnswer.value = ""; D.customClue.value = "";
+    loadCustomQuestions();
+    toast(`✅ "${l}" harfine soru eklendi: ${ans}`);
+  };
+
+  // Permanent Leaderboard Manual Controls
+  D.scorePlus.onclick = () => {
+    const raw = D.scorePlayer.value.trim(), amt = Math.max(1, Number(D.scoreAmount.value) || 50);
+    if (!raw) return;
+    const key = raw.startsWith("@") ? ("@" + normalizeHandle(raw)) : raw;
+    addScore(key, amt);
+    toast(`✅ ${key} +${amt} puan eklendi`);
+  };
+  D.scoreMinus.onclick = () => {
+    const raw = D.scorePlayer.value.trim(), amt = Math.max(1, Number(D.scoreAmount.value) || 50);
+    if (!raw) return;
+    const wanted = raw.startsWith("@") ? ("@" + normalizeHandle(raw)) : raw;
+    const key = Object.keys(scores).find(k => k.toLocaleLowerCase("tr-TR") === wanted.toLocaleLowerCase("tr-TR")) || wanted;
+    const next = Math.max(0, (Number(scores[key]) || 0) - amt);
+    if (next === 0) delete scores[key]; else scores[key] = next;
+    savePermanentScores(); renderScores();
+  };
+  D.exportScoresBtn.onclick = () => {
+    const rows = [["Kullanici", "Puan"], ...Object.entries(scores).sort((a,b) => Number(b[1]) - Number(a[1]))];
+    const blob = new Blob(["\ufeff" + rows.map(r => r.join(";")).join("\n")], {type: "text/csv;charset=utf-8"});
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "word-loop-kalici-liderlik.csv";
+    a.click();
+    URL.revokeObjectURL(a.href);
+  };
+  D.clearScoresBtn.onclick = handleDoubleConfirmReset;
+
+  // Keyboard shortcuts (ESC toggles between Clean Top Game Screen and Bottom Settings!)
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape") {
+      e.preventDefault();
+      if (window.scrollY > 120) window.scrollTo({ top: 0, behavior: "smooth" });
+      else D.settingsSection.scrollIntoView({ behavior: "smooth" });
+      return;
+    }
+    if (["input","select","textarea"].includes(e.target?.tagName?.toLowerCase())) return;
+    if (e.key === "F2") { e.preventDefault(); passCurrent("Yayıncı", true, "host"); }
+    if (e.key === "F3") { e.preventDefault(); revealHint("Yayıncı", true); }
+    if (e.key === "F4") { e.preventDefault(); markCurrentWrong(); }
+  });
+
+  window.addEventListener("resize", centerCarousel);
+  window.addEventListener("beforeunload", () => { allowReconnect = false; clearAutoTimers(); clearQuestionTimers(); cleanupSockets(); });
+
+  items = buildRoundItems();
+  renderAll();
+  connectSmart();
+}
+init();
+</script>
+</body>
+</html>
