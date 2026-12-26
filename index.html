@@ -75,7 +75,8 @@
     }
     .hero { padding: 36px 0 18px; }
     .hero h1 { font-size: clamp(1.6rem, 4vw, 2.4rem); margin-bottom: 8px; }
-    .hero p { color: var(--muted); max-width: 620px; }
+    .hero p { color: var(--muted); max-width: 660px; }
+    .hero p a { color: var(--accent-2); text-decoration: none; font-weight: 600; }
     .filters {
       display: flex;
       flex-wrap: wrap;
@@ -166,23 +167,28 @@
       color: var(--muted);
       font-size: 0.88rem;
     }
+    footer a { color: var(--text); text-decoration: none; }
   </style>
 </head>
 <body>
   <header>
     <div class="wrap nav">
       <a class="brand" href="#/"><span class="dot"></span>SeKaGames</a>
-      <a class="btn" href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok Profili</a>
+      <a class="btn" href="https://www.tiktok.com/@selami_krdnz" target="_blank" rel="noopener">TikTok Profili (@selami_krdnz)</a>
     </div>
   </header>
 
   <main class="wrap" id="app"></main>
 
   <footer>
-    <div class="wrap">SeKaGames • Ücretsiz GitHub Pages Oyun Vitrini</div>
+    <div class="wrap">
+      SeKaGames • <a href="https://www.tiktok.com/@selami_krdnz" target="_blank" rel="noopener">@selami_krdnz</a> • Ücretsiz GitHub Pages Oyun Vitrini
+    </div>
   </footer>
 
   <script>
+    const TIKTOK_PROFIL = "https://www.tiktok.com/@selami_krdnz";
+
     const OYUNLAR = [
       {
         id: "refleks-testi",
@@ -191,7 +197,7 @@
         ozet: "TikTok yayınlarında izleyiciyle hız testi yapabileceğiniz örnek oyun.",
         aciklama: "Kendi HTML5 oyununuzu yüklediğinizde bu kutunun içine gömülür. Şimdilik şablon görünümünü test etmek için örnek bir sayfa gösterilir.",
         iframeUrl: "",
-        disLink: ""
+        disLink: TIKTOK_PROFIL
       },
       {
         id: "canli-quiz",
@@ -200,7 +206,7 @@
         ozet: "Sohbet akışına uygun soru-cevap oyun alt sayfası örneği.",
         aciklama: "Bu sayfayı doğrudan TikTok videonuzun açıklamasında veya biyografide paylaşabilirsiniz.",
         iframeUrl: "",
-        disLink: ""
+        disLink: TIKTOK_PROFIL
       },
       {
         id: "kamera-efekti",
@@ -209,7 +215,7 @@
         ozet: "Effect House veya dış indirme bağlantısı bağlamak için hazır kart.",
         aciklama: "İndirme veya TikTok efekt bağlantısını eklediğinizde aşağıdaki buton doğrudan çalışır.",
         iframeUrl: "",
-        disLink: ""
+        disLink: TIKTOK_PROFIL
       }
     ];
 
@@ -236,7 +242,7 @@
       app.innerHTML = `
         <section class="hero">
           <h1>TikTok Oyun Vitrini</h1>
-          <p>Kategorilere göre göz atın veya herhangi bir oyuna tıklayarak doğrudan paylaşılabilir alt sayfasını açın.</p>
+          <p><a href="${TIKTOK_PROFIL}" target="_blank" rel="noopener">@selami_krdnz</a> için hazırlanan oyunları kategorilere göre inceleyin veya herhangi bir oyuna tıklayarak doğrudan paylaşılabilir alt sayfasını açın.</p>
           <div class="filters" id="filters"></div>
         </section>
         <section class="grid" id="grid"></section>
@@ -288,7 +294,7 @@
               </div>
             `}
             <div class="actions">
-              ${oyun.disLink ? `<a class="btn btn-primary" href="${oyun.disLink}" target="_blank" rel="noopener">Oyuna / İndirmeye Git</a>` : ""}
+              ${oyun.disLink ? `<a class="btn btn-primary" href="${oyun.disLink}" target="_blank" rel="noopener">TikTok Profiline Git</a>` : ""}
               <button class="btn" id="copyBtn">Sayfa Linkini Kopyala</button>
             </div>
           </div>
