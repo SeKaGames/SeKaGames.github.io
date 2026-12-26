@@ -1,1 +1,307 @@
-<h1>SeKaGames Yayinda!</h1>
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SeKaGames — TikTok Oyun Vitrini</title>
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --card: #141822;
+      --card-2: #1b2030;
+      --text: #f3f5fa;
+      --muted: #9aa3b8;
+      --accent: #ff2b55;
+      --accent-2: #00f2ea;
+      --border: rgba(255,255,255,0.09);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(12px);
+      background: rgba(11,13,18,0.85);
+      border-bottom: 1px solid var(--border);
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px 0;
+    }
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      color: var(--text);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .dot {
+      width: 10px; height: 10px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--card-2);
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: var(--accent);
+      border-color: transparent;
+      color: #fff;
+    }
+    .hero { padding: 36px 0 18px; }
+    .hero h1 { font-size: clamp(1.6rem, 4vw, 2.4rem); margin-bottom: 8px; }
+    .hero p { color: var(--muted); max-width: 620px; }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 22px 0 24px;
+    }
+    .chip {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--muted);
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    .chip.active {
+      background: var(--text);
+      color: var(--bg);
+      border-color: var(--text);
+      font-weight: 700;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 18px;
+      padding-bottom: 56px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .card:hover { transform: translateY(-3px); border-color: rgba(255,255,255,0.22); }
+    .thumb {
+      aspect-ratio: 16 / 10;
+      background: linear-gradient(135deg, #1d2336, #2b1628);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: var(--accent-2);
+      font-size: 1.05rem;
+    }
+    .card-body { padding: 16px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+    .tag {
+      align-self: flex-start;
+      font-size: 0.76rem;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(0,242,234,0.12);
+      color: var(--accent-2);
+    }
+    .card h2 { font-size: 1.1rem; }
+    .card p { color: var(--muted); font-size: 0.9rem; flex: 1; }
+    .detail { padding: 28px 0 64px; }
+    .detail-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-top: 16px;
+    }
+    .frame-wrap {
+      margin-top: 18px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #000;
+      aspect-ratio: 16 / 9;
+    }
+    iframe { width: 100%; height: 100%; border: 0; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .notice {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: rgba(255,43,85,0.12);
+      border: 1px solid rgba(255,43,85,0.3);
+      font-size: 0.9rem;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#/"><span class="dot"></span>SeKaGames</a>
+      <a class="btn" href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok Profili</a>
+    </div>
+  </header>
+
+  <main class="wrap" id="app"></main>
+
+  <footer>
+    <div class="wrap">SeKaGames • Ücretsiz GitHub Pages Oyun Vitrini</div>
+  </footer>
+
+  <script>
+    const OYUNLAR = [
+      {
+        id: "refleks-testi",
+        ad: "Refleks Testi",
+        kategori: "Mini Oyun",
+        ozet: "TikTok yayınlarında izleyiciyle hız testi yapabileceğiniz örnek oyun.",
+        aciklama: "Kendi HTML5 oyununuzu yüklediğinizde bu kutunun içine gömülür. Şimdilik şablon görünümünü test etmek için örnek bir sayfa gösterilir.",
+        iframeUrl: "",
+        disLink: ""
+      },
+      {
+        id: "canli-quiz",
+        ad: "Canlı Yayın Quiz",
+        kategori: "Canlı Yayın",
+        ozet: "Sohbet akışına uygun soru-cevap oyun alt sayfası örneği.",
+        aciklama: "Bu sayfayı doğrudan TikTok videonuzun açıklamasında veya biyografide paylaşabilirsiniz.",
+        iframeUrl: "",
+        disLink: ""
+      },
+      {
+        id: "kamera-efekti",
+        ad: "Kamera Filtresi Oyunu",
+        kategori: "Efekt",
+        ozet: "Effect House veya dış indirme bağlantısı bağlamak için hazır kart.",
+        aciklama: "İndirme veya TikTok efekt bağlantısını eklediğinizde aşağıdaki buton doğrudan çalışır.",
+        iframeUrl: "",
+        disLink: ""
+      }
+    ];
+
+    let aktifKategori = "Tümü";
+    const app = document.getElementById("app");
+
+    function render() {
+      const hash = location.hash || "#/";
+      if (hash.startsWith("#/oyun/")) {
+        const id = hash.replace("#/oyun/", "");
+        const oyun = OYUNLAR.find(o => o.id === id) || OYUNLAR[0];
+        renderDetay(oyun);
+      } else {
+        renderVitrin();
+      }
+    }
+
+    function renderVitrin() {
+      const kategoriler = ["Tümü", ...new Set(OYUNLAR.map(o => o.kategori))];
+      const filtreli = aktifKategori === "Tümü"
+        ? OYUNLAR
+        : OYUNLAR.filter(o => o.kategori === aktifKategori);
+
+      app.innerHTML = `
+        <section class="hero">
+          <h1>TikTok Oyun Vitrini</h1>
+          <p>Kategorilere göre göz atın veya herhangi bir oyuna tıklayarak doğrudan paylaşılabilir alt sayfasını açın.</p>
+          <div class="filters" id="filters"></div>
+        </section>
+        <section class="grid" id="grid"></section>
+      `;
+
+      const filtersEl = document.getElementById("filters");
+      kategoriler.forEach(kat => {
+        const btn = document.createElement("button");
+        btn.className = "chip" + (kat === aktifKategori ? " active" : "");
+        btn.textContent = kat;
+        btn.onclick = () => { aktifKategori = kat; renderVitrin(); };
+        filtersEl.appendChild(btn);
+      });
+
+      const gridEl = document.getElementById("grid");
+      filtreli.forEach(oyun => {
+        const card = document.createElement("article");
+        card.className = "card";
+        card.innerHTML = `
+          <div class="thumb">${oyun.ad}</div>
+          <div class="card-body">
+            <span class="tag">${oyun.kategori}</span>
+            <h2>${oyun.ad}</h2>
+            <p>${oyun.ozet}</p>
+            <a class="btn btn-primary" href="#/oyun/${oyun.id}">Oyun Sayfasını Aç</a>
+          </div>
+        `;
+        gridEl.appendChild(card);
+      });
+    }
+
+    function renderDetay(oyun) {
+      const isTikTokBrowser = /musical_ly|BytedanceWebview|TikTok/i.test(navigator.userAgent);
+      app.innerHTML = `
+        <section class="detail">
+          <a class="btn" href="#/">← Tüm Oyunlara Dön</a>
+          <div class="detail-box">
+            <span class="tag">${oyun.kategori}</span>
+            <h1 style="margin-top:10px;">${oyun.ad}</h1>
+            <p style="color:var(--muted); margin-top:6px;">${oyun.aciklama}</p>
+            ${isTikTokBrowser ? `<div class="notice">TikTok içi tarayıcıdasınız. Ses veya indirme sorunu yaşarsanız sağ üstteki menüden <strong>Tarayıcıda Aç</strong> seçeneğini kullanın.</div>` : ""}
+            ${oyun.iframeUrl ? `
+              <div class="frame-wrap">
+                <iframe src="${oyun.iframeUrl}" allowfullscreen loading="lazy"></iframe>
+              </div>
+            ` : `
+              <div class="frame-wrap" style="display:flex;align-items:center;justify-content:center;color:var(--muted);padding:20px;text-align:center;">
+                Bu oyun için henüz iframe bağlantısı eklenmedi. Kendi HTML5 oyun klasörünüzü yükleyip <code>iframeUrl</code> alanına yazabilirsiniz.
+              </div>
+            `}
+            <div class="actions">
+              ${oyun.disLink ? `<a class="btn btn-primary" href="${oyun.disLink}" target="_blank" rel="noopener">Oyuna / İndirmeye Git</a>` : ""}
+              <button class="btn" id="copyBtn">Sayfa Linkini Kopyala</button>
+            </div>
+          </div>
+        </section>
+      `;
+      document.getElementById("copyBtn").onclick = () => {
+        navigator.clipboard?.writeText(location.href);
+        alert("Oyun sayfası linki kopyalandı.");
+      };
+    }
+
+    window.addEventListener("hashchange", render);
+    render();
+  </script>
+</body>
+</html>
